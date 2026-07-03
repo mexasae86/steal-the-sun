@@ -1,0 +1,23 @@
+[stage]
+id = "military_science"
+display_name = "Military science pack"
+description = ""
+icon = "steal-the-sun:black_science"
+unlock_message = "&7&lMilitary science pack Unlocked!"
+
+# Granted by the "Military Science Pack" quest (deps: Automation 3 + Kinetic energy distribution 3).
+# Dependency left empty so the FTB Quests gamestage reward can always apply.
+dependency = []
+
+[items]
+locked = [
+    "steal-the-sun:black_science"
+]
+always_unlocked = []
+
+[blocks]
+locked = []
+always_unlocked = []
+
+[dimensions]
+locked = []

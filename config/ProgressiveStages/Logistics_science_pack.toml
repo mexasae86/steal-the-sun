@@ -11,7 +11,10 @@ unlock_message = "&7&lLogistics science pack Unlocked!"
 dependency = []
 
 [items]
-locked = []
+locked = [
+    "steal-the-sun:green_science",
+    "steal-the-sun:green_science_base"
+]
 always_unlocked = []
 
 [blocks]

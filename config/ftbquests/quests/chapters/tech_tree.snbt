@@ -102,6 +102,15 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 40L
+					id: "5B0E76EBD28398E3"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: 5.0d
 		}
@@ -161,6 +170,15 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 10L
+					id: "75CDF8905A6867F4"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+			]
 			x: -4.5d
 			y: 3.5d
 		}
@@ -204,6 +222,15 @@
 					}
 					id: "77FF606C30CC3131"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 10L
+					id: "3D74C8F3A2BF40BD"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: -1.5d
@@ -272,6 +299,15 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 10L
+					id: "1CF27B555F1FF167"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+			]
 			x: -3.0d
 			y: 3.5d
 		}
@@ -336,6 +372,15 @@
 					}
 					id: "7B507017C78D1A13"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 10L
+					id: "62FE9F115DBEA796"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: -6.0d
@@ -481,6 +526,15 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 20L
+					id: "3E9BCF889E9A060B"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+			]
 			x: -4.5d
 			y: 5.0d
 		}
@@ -559,6 +613,15 @@
 					}
 					id: "21192A63649D068B"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 15L
+					id: "06467C0DD8108E26"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: 1.5d
@@ -669,6 +732,15 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 20L
+					id: "79F43A1D5C12FD9B"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+			]
 			x: -3.0d
 			y: 5.0d
 		}
@@ -728,6 +800,22 @@
 					}
 					id: "26B4112011D1B64D"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 25L
+					id: "42A3359CCA9F9F58"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 25L
+					id: "0AB57649B496BE04"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
 				}
 			]
 			x: -6.0d
@@ -799,6 +887,22 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 25L
+					id: "050A10F397FEC9F2"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 25L
+					id: "35DD99E48088D7D3"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+			]
 			x: -3.0d
 			y: 6.5d
 		}
@@ -868,6 +972,22 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 25L
+					id: "5518E02F7B5F2A29"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 25L
+					id: "06052CB49462ACFE"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+			]
 			x: -4.5d
 			y: 6.5d
 		}
@@ -904,6 +1024,22 @@
 					}
 					id: "45DD3C2B6C0A025E"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 35L
+					id: "04E2858E9A885B08"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 35L
+					id: "40BB56846C120F32"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
 				}
 			]
 			x: -3.0d
@@ -956,6 +1092,22 @@
 					}
 					id: "17E8BC520D36DF6C"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 40L
+					id: "2B6DF24F43B1E4A6"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 40L
+					id: "2A348D845932849F"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
 				}
 			]
 			x: -3.0d
@@ -1029,6 +1181,15 @@
 					}
 					id: "5788E3C02E4F91F5"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 15L
+					id: "5A40C454FD5C43EC"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: 4.5d
@@ -1187,6 +1348,22 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 30L
+					id: "7D09E55C30C1F4C2"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 30L
+					id: "7062DBA4AFC885AB"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+			]
 			x: 4.5d
 			y: 6.5d
 		}
@@ -1212,6 +1389,22 @@
 					}
 					id: "44709BEC0CCA9CFC"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 25L
+					id: "586105A5C9B4AE86"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 25L
+					id: "792E029339038E99"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -1280,6 +1473,15 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 15L
+					id: "458003EB803BC2A1"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+			]
 			x: 6.0d
 			y: 3.5d
 		}
@@ -1319,6 +1521,15 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 20L
+					id: "5CEE5C1C05BE5D45"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+			]
 			x: -6.0d
 			y: 5.0d
 		}
@@ -1348,6 +1559,15 @@
 					}
 					id: "1067E32875ADC83D"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 20L
+					id: "5DB35A912B036E59"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: -1.5d
@@ -1423,6 +1643,15 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 25L
+					id: "48223AEF15D9CFE9"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+			]
 			x: 6.0d
 			y: 5.0d
 		}
@@ -1473,6 +1702,15 @@
 					}
 					id: "70A5E79096063D4C"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 25L
+					id: "546901E1D5ADAA88"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: 7.5d
@@ -1544,6 +1782,22 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 35L
+					id: "5CFCE654A148C3DF"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 35L
+					id: "154C6D2C7143B32F"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+			]
 			x: 6.0d
 			y: 6.5d
 		}
@@ -1567,6 +1821,15 @@
 					}
 					id: "527B40EC19CB8036"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 20L
+					id: "24FE27338E8E4EDF"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: 1.5d
@@ -1594,6 +1857,15 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 15L
+					id: "10223A0687339BC6"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+			]
 			x: 3.0d
 			y: 3.5d
 		}
@@ -1616,6 +1888,22 @@
 					}
 					id: "4D0064C537F7F3B8"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 75L
+					id: "04017B3035F47280"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 75L
+					id: "0C1E7AC9635C89C8"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -1682,6 +1970,15 @@
 					}
 					id: "49BC87BEC78F3CD1"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 25L
+					id: "78CC6796A138496F"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: 3.0d
@@ -1782,6 +2079,22 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 35L
+					id: "00F55FAA0FA61FA7"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 35L
+					id: "797DE06F4BDA0505"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+			]
 			x: 3.0d
 			y: 6.5d
 		}
@@ -1811,6 +2124,22 @@
 					}
 					id: "6EF812DD90A567A8"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 40L
+					id: "6686E522ECBD82C8"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 40L
+					id: "4F4011329781D232"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
 				}
 			]
 			x: 3.0d
@@ -1893,6 +2222,29 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 40L
+					id: "56B578A8BD323203"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 40L
+					id: "32B4E9F3DC1A5C3C"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 40L
+					id: "5D7862831672C05F"
+					item: { count: 1, id: "steal-the-sun:blue_science" }
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: 9.5d
 		}
@@ -1915,6 +2267,15 @@
 					id: "6917EDB8C34355B8"
 					stage: "Simple_large_engine"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 30L
+					id: "12293B14D742D693"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: 1.5d
@@ -1942,6 +2303,29 @@
 					}
 					id: "10C3C15C5B70F7A8"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 50L
+					id: "434E054CBF32F2D6"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 50L
+					id: "50A26A68DFF7C4BE"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 50L
+					id: "3950BB3E71BDC588"
+					item: { count: 1, id: "steal-the-sun:blue_science" }
+					type: "item"
 				}
 			]
 			x: 1.5d
@@ -2038,6 +2422,29 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 60L
+					id: "290EB248873159CE"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 60L
+					id: "2E16913CC265D13B"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 60L
+					id: "69AE002AFF712894"
+					item: { count: 1, id: "steal-the-sun:blue_science" }
+					type: "item"
+				}
+			]
 			x: 1.5d
 			y: 12.5d
 		}
@@ -2060,6 +2467,29 @@
 					}
 					id: "11D6998C10E742A9"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 60L
+					id: "7393ED323EEE6191"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 60L
+					id: "4153452DE8F16922"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 60L
+					id: "3241669BF8DC21BE"
+					item: { count: 1, id: "steal-the-sun:blue_science" }
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -2145,6 +2575,22 @@
 					type: "custom"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 30L
+					id: "31B54B926BED8F7D"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 30L
+					id: "16DFBFEC62778AA9"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+			]
 			x: -1.5d
 			y: 6.5d
 		}
@@ -2174,6 +2620,15 @@
 					}
 					id: "434D24D409256177"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 25L
+					id: "21D6E21315B3F346"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
 				}
 			]
 			x: 4.5d
@@ -2292,6 +2747,22 @@
 					}
 					id: "3F80B8D2EFC180F4"
 					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 50L
+					id: "4E7D34FC5C30610E"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 50L
+					id: "6273890100920FEC"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
 				}
 			]
 			x: 7.5d
@@ -2422,6 +2893,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 30L
+					id: "57760D5033874039"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 30L
+					id: "679509FC6C468F51"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 30L
+					id: "375C5C71C518BFFD"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -6.0d
 			y: 9.5d
 		}
@@ -2523,6 +3017,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 40L
+					id: "7864A9FDCD0FE1C7"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 40L
+					id: "3C803E30CFF84212"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 40L
+					id: "27F701EA9F5A76AB"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -6.0d
 			y: 11.0d
 		}
@@ -2583,6 +3100,29 @@
 					id: "45DCAEAE268547B5"
 					stage: "bronze_cannon"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 50L
+					id: "63616328AD3EDD62"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 50L
+					id: "19A56294C417689D"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 50L
+					id: "579FF1ADE6AC5482"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
 				}
 			]
 			x: -6.0d
@@ -2665,6 +3205,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 65L
+					id: "145E2428C824D442"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 65L
+					id: "70A238949FA303D4"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 65L
+					id: "155482741008DE63"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -6.0d
 			y: 14.0d
 		}
@@ -2722,6 +3285,29 @@
 					id: "022926CB05D16FE5"
 					stage: "nethersteel_cannon"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 90L
+					id: "16561A675E2E2F8B"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 90L
+					id: "49F647D7CD3D56A9"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 90L
+					id: "2B3079214DCF000B"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
 				}
 			]
 			x: -6.0d
@@ -2808,6 +3394,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 45L
+					id: "4369B8373088641E"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 45L
+					id: "6A6758C553C83D52"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 45L
+					id: "41B88962D3808BBB"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -4.5d
 			y: 12.5d
 		}
@@ -2847,6 +3456,29 @@
 					id: "336BB62B7B742D88"
 					stage: "bronze_autocannon"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 55L
+					id: "725C022F9F000BDF"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 55L
+					id: "40C69BB1DA4DA834"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 55L
+					id: "05960534E8D7B9B7"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
 				}
 			]
 			x: -4.5d
@@ -2890,6 +3522,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 70L
+					id: "73C93266A7A8534B"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 70L
+					id: "0684DCEE2C741B0F"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 70L
+					id: "2DBC36F733FB63C2"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -4.5d
 			y: 17.0d
 		}
@@ -2929,6 +3584,29 @@
 					ignore_reward_blocking: true
 					stage: "torque_tacz_ca"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 25L
+					id: "183E50CB33DF7CB7"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 25L
+					id: "6171CC16BFF5DF1C"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 25L
+					id: "6136035AD7FE67E7"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
 				}
 			]
 			x: -7.5d
@@ -2972,6 +3650,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 35L
+					id: "3DD4D62AB8CE5559"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 35L
+					id: "5AFB6DECDA9299AC"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 35L
+					id: "449E91B16087E93B"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -7.5d
 			y: 11.0d
 		}
@@ -3010,6 +3711,29 @@
 					id: "046C9976377ECB8E"
 					stage: "m1_tacz_ca"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 35L
+					id: "1B4E157BC4FD37E8"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 35L
+					id: "1DAEB395731AA7E7"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 35L
+					id: "01F652219F757EFB"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
 				}
 			]
 			x: -9.0d
@@ -3053,6 +3777,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 50L
+					id: "2F931E33D824BA46"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 50L
+					id: "57E84192FC045483"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 50L
+					id: "1A7893E2824E0472"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -10.5d
 			y: 17.0d
 		}
@@ -3094,6 +3841,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 45L
+					id: "0CD71C3EFB038256"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 45L
+					id: "074D6121ED5AEC94"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 45L
+					id: "5B3F2E3D4F58CF63"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -7.5d
 			y: 12.5d
 		}
@@ -3133,6 +3903,29 @@
 					ignore_reward_blocking: true
 					stage: "stone_tacz_ca"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 45L
+					id: "084DF4F2920349B4"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 45L
+					id: "6723E4D2E380CA18"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 45L
+					id: "03F987167A5772B4"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
 				}
 			]
 			x: -9.0d
@@ -3188,6 +3981,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 55L
+					id: "4FA6987B3BDAC271"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 55L
+					id: "3BF5B441E61C0471"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 55L
+					id: "081577B2B70A46D6"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -9.0d
 			y: 14.0d
 		}
@@ -3230,6 +4046,29 @@
 					ignore_reward_blocking: true
 					stage: "roller_tacz_ca"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 55L
+					id: "6E113CDE11FA2344"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 55L
+					id: "444E676883E876B4"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 55L
+					id: "417168C1A3BC993A"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
 				}
 			]
 			x: -7.5d
@@ -3285,6 +4124,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 65L
+					id: "6E9B38AE1881035F"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 65L
+					id: "428ADA0F3CB9C390"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 65L
+					id: "28E8CD4E38D34039"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -7.5d
 			y: 15.5d
 		}
@@ -3336,6 +4198,29 @@
 					ignore_reward_blocking: true
 					stage: "devastator_tacz_ca"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 65L
+					id: "341D4A0CFB111CDF"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 65L
+					id: "1C428EC428FCB3A1"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 65L
+					id: "1074F40A9C87FF09"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
 				}
 			]
 			x: -9.0d
@@ -3391,6 +4276,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 75L
+					id: "3748F7580C554634"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 75L
+					id: "72A0C72B081533EE"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 75L
+					id: "1F7F71FE1714D6B0"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -9.0d
 			y: 17.0d
 		}
@@ -3444,6 +4352,29 @@
 					type: "gamestage"
 				}
 			]
+			tasks: [
+				{
+					consume_items: true
+					count: 75L
+					id: "03F12468BDA313B0"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 75L
+					id: "18D026E1B74D5A64"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 75L
+					id: "2DE7C1932CB119D2"
+					item: { count: 1, id: "steal-the-sun:black_science" }
+					type: "item"
+				}
+			]
 			x: -7.5d
 			y: 17.0d
 		}
@@ -3469,6 +4400,22 @@
 					id: "7094671F13E5082F"
 					stage: "military_science"
 					type: "gamestage"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 60L
+					id: "50A79A99CA70D626"
+					item: { count: 1, id: "steal-the-sun:red_science" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 60L
+					id: "4C2EEFA868B1ADA9"
+					item: { count: 1, id: "steal-the-sun:green_science" }
+					type: "item"
 				}
 			]
 			x: -6.0d

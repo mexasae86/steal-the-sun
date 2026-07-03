@@ -11,7 +11,9 @@ unlock_message = "&7&Chemical science pack Unlocked!"
 dependency = ["Fluid_handling_2"]
 
 [items]
-locked = []
+locked = [
+    "steal-the-sun:blue_science"
+]
 always_unlocked = []
 
 [blocks]

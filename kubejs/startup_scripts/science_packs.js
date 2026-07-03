@@ -33,4 +33,30 @@ StartupEvents.registry('item', event => {
   event.create('steal-the-sun:white_science')
     .displayName('White Science Pack')
     .maxStackSize(200)
+
+  // --- Crafting intermediates ---
+
+  // Green science pre-assembly (combined by hand / mechanical crafter, finished via sequenced assembly)
+  event.create('steal-the-sun:green_science_base')
+    .displayName('Unassembled Green Science Pack')
+    .maxStackSize(64)
+
+  // --- Sequenced assembly transitional items ---
+  event.create('steal-the-sun:incomplete_green_science', 'create:sequenced_assembly')
+    .displayName('Incomplete Green Science Pack')
+
+  event.create('steal-the-sun:incomplete_black_science', 'create:sequenced_assembly')
+    .displayName('Incomplete Black Science Pack')
+
+  event.create('steal-the-sun:incomplete_blue_science', 'create:sequenced_assembly')
+    .displayName('Incomplete Blue Science Pack')
+
+  event.create('steal-the-sun:incomplete_purple_science', 'create:sequenced_assembly')
+    .displayName('Incomplete Purple Science Pack')
+
+  event.create('steal-the-sun:incomplete_yellow_science', 'create:sequenced_assembly')
+    .displayName('Incomplete Yellow Science Pack')
+
+  event.create('steal-the-sun:incomplete_white_science', 'create:sequenced_assembly')
+    .displayName('Incomplete White Science Pack')
 })
