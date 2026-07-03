@@ -2356,8 +2356,8 @@
 				id: "0E27131F6ABDCBC5"
 				type: "checkmark"
 			}]
-			x: 18.5d
-			y: 2.0d
+			x: -9.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["7BE99284BFC959B1"]
@@ -2484,8 +2484,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 18.5d
-			y: 3.5d
+			x: -9.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["1CB139A3456E2CA1"]
@@ -2585,8 +2585,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 18.5d
-			y: 5.0d
+			x: -9.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["7B2AD4A3ECD061F0"]
@@ -2647,8 +2647,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 18.5d
-			y: 6.5d
+			x: -9.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["58E7DB3FB5A6628D"]
@@ -2727,8 +2727,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 18.5d
-			y: 8.0d
+			x: -9.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["21D8AC6BE0AABCC4"]
@@ -2786,8 +2786,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 18.5d
-			y: 11.0d
+			x: -9.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["7B2AD4A3ECD061F0"]
@@ -2870,8 +2870,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 20.0d
-			y: 6.5d
+			x: -7.5d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -2911,8 +2911,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 20.0d
-			y: 8.0d
+			x: -7.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2952,8 +2952,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 20.0d
-			y: 9.5d
+			x: -7.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["19FF89C96D18614F"]
@@ -2993,8 +2993,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 17.0d
-			y: 3.5d
+			x: -10.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["3A69DD92F1465786"]
@@ -3034,8 +3034,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 17.0d
-			y: 5.0d
+			x: -10.5d
+			y: 6.5d
 		}
 		{
 			icon: {
@@ -3086,8 +3086,12 @@
 					type: "gamestage"
 				}
 			]
-			x: 17.0d
-			y: 2.0d
+			tasks: [{
+				id: "795BEDEDF3A5109D"
+				type: "checkmark"
+			}]
+			x: -10.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["3A69DD92F1465786"]
@@ -3126,8 +3130,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 15.5d
-			y: 5.0d
+			x: -12.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["2893B3F08C798F04"]
@@ -3167,8 +3171,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 14.0d
-			y: 6.5d
+			x: -13.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5E33177A6E51B4A7"]
@@ -3208,8 +3212,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 17.0d
-			y: 6.5d
+			x: -10.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["2893B3F08C798F04"]
@@ -3249,8 +3253,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 15.5d
-			y: 6.5d
+			x: -12.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["29C9A9B97E660D47"]
@@ -3302,8 +3306,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 15.5d
-			y: 8.0d
+			x: -12.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -3346,8 +3350,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 17.0d
-			y: 8.0d
+			x: -10.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["1FD97D8E338C7993"]
@@ -3399,8 +3403,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 17.0d
-			y: 9.5d
+			x: -10.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["001866ACE6E85390"]
@@ -3452,8 +3456,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 15.5d
-			y: 9.5d
+			x: -12.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["27F2B3452D98F32E"]
@@ -3505,8 +3509,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 15.5d
-			y: 11.0d
+			x: -12.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["2FF25A66B41618FD"]
@@ -3558,8 +3562,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 17.0d
-			y: 11.0d
+			x: -10.5d
+			y: 12.5d
 		}
 	]
 }

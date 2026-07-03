@@ -1,13 +1,13 @@
 name = "[UNOFFICIAL] TaCZ NeoForge Port"
-filename = "tacz-neoforge-1.21.1-1.1.8-hotfix-r1.jar"
+filename = "tacz-neoforge-1.21.1-1.1.8-hotfix-r2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "35e912ce422c8ea41eb9a154b0117334a0c348c7"
+hash = "b83dc3e4008250282883054daeb5c6dfdc31d1ea"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8167430
+file-id = 8318179
 project-id = 1353462
