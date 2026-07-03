@@ -43,6 +43,9 @@
 				"46FD40ECB84EA9E0"
 				"6960652B849131D4"
 			]
+			icon: {
+				id: "steal-the-sun:red_science"
+			}
 			id: "0E9E0B24967C70E5"
 			rewards: [
 				{
@@ -53,7 +56,7 @@
 				}
 				{
 					icon: {
-						id: "minecraft:red_wool"
+						id: "steal-the-sun:red_science"
 					}
 					id: "04A9644CC966544B"
 					type: "custom"
@@ -80,6 +83,9 @@
 		}
 		{
 			dependencies: ["23429E28DFEE3BC2"]
+			icon: {
+				id: "steal-the-sun:green_science"
+			}
 			id: "2614A07F6414C8BE"
 			rewards: [
 				{
@@ -90,7 +96,7 @@
 				}
 				{
 					icon: {
-						id: "minecraft:green_wool"
+						id: "steal-the-sun:green_science"
 					}
 					id: "4C462970C75F3B3F"
 					type: "custom"
@@ -155,7 +161,7 @@
 					type: "custom"
 				}
 			]
-			x: -1.5d
+			x: -4.5d
 			y: 3.5d
 		}
 		{
@@ -200,7 +206,7 @@
 					type: "custom"
 				}
 			]
-			x: -4.5d
+			x: -1.5d
 			y: 3.5d
 		}
 		{
@@ -266,7 +272,7 @@
 					type: "custom"
 				}
 			]
-			x: -6.0d
+			x: -3.0d
 			y: 3.5d
 		}
 		{
@@ -332,7 +338,7 @@
 					type: "custom"
 				}
 			]
-			x: -3.0d
+			x: -6.0d
 			y: 3.5d
 		}
 		{
@@ -475,7 +481,7 @@
 					type: "custom"
 				}
 			]
-			x: -1.5d
+			x: -4.5d
 			y: 5.0d
 		}
 		{
@@ -663,7 +669,7 @@
 					type: "custom"
 				}
 			]
-			x: -6.0d
+			x: -3.0d
 			y: 5.0d
 		}
 		{
@@ -724,7 +730,7 @@
 					type: "custom"
 				}
 			]
-			x: -3.0d
+			x: -6.0d
 			y: 6.5d
 		}
 		{
@@ -793,7 +799,7 @@
 					type: "custom"
 				}
 			]
-			x: -6.0d
+			x: -3.0d
 			y: 6.5d
 		}
 		{
@@ -862,7 +868,7 @@
 					type: "custom"
 				}
 			]
-			x: -1.5d
+			x: -4.5d
 			y: 6.5d
 		}
 		{
@@ -900,7 +906,7 @@
 					type: "custom"
 				}
 			]
-			x: -6.0d
+			x: -3.0d
 			y: 8.0d
 		}
 		{
@@ -952,7 +958,7 @@
 					type: "custom"
 				}
 			]
-			x: -6.0d
+			x: -3.0d
 			y: 9.5d
 		}
 		{
@@ -1158,7 +1164,10 @@
 				}
 				{
 					icon: {
-						id: "drivebywiretypewriter:typewriter_hub"
+						components: {
+							"ftbquests:missing_item": "drivebywiretypewriter:typewriter_hub"
+						}
+						id: "ftbquests:missing_item"
 					}
 					id: "17E13C8B3131D7F9"
 					type: "custom"
@@ -1310,7 +1319,7 @@
 					type: "custom"
 				}
 			]
-			x: -3.0d
+			x: -6.0d
 			y: 5.0d
 		}
 		{
@@ -1341,7 +1350,7 @@
 					type: "custom"
 				}
 			]
-			x: -4.5d
+			x: -1.5d
 			y: 5.0d
 		}
 		{
@@ -1590,13 +1599,25 @@
 		}
 		{
 			dependencies: ["338379D12866952D"]
+			icon: {
+				id: "steal-the-sun:blue_science"
+			}
 			id: "726EE04552C18667"
-			rewards: [{
-				auto: "invisible"
-				id: "3501841C3FCFC0CE"
-				stage: "Chemical_science_pack"
-				type: "gamestage"
-			}]
+			rewards: [
+				{
+					auto: "invisible"
+					id: "3501841C3FCFC0CE"
+					stage: "Chemical_science_pack"
+					type: "gamestage"
+				}
+				{
+					icon: {
+						id: "steal-the-sun:blue_science"
+					}
+					id: "4D0064C537F7F3B8"
+					type: "custom"
+				}
+			]
 			x: 0.0d
 			y: 8.0d
 		}
@@ -2124,7 +2145,7 @@
 					type: "custom"
 				}
 			]
-			x: -4.5d
+			x: -1.5d
 			y: 6.5d
 		}
 		{
@@ -2277,90 +2298,7 @@
 			y: 6.5d
 		}
 		{
-			icon: {
-				id: "createbigcannons:log_cannon_end"
-			}
-			id: "7BE99284BFC959B1"
-			rewards: [
-				{
-					icon: {
-						id: "createbigcannons:log_cannon_end"
-					}
-					id: "5B05DD9D401E8723"
-					type: "custom"
-				}
-				{
-					icon: {
-						id: "createbigcannons:log_cannon_chamber"
-					}
-					id: "168BFF72D83D10EB"
-					type: "custom"
-				}
-				{
-					icon: {
-						id: "createbigcannons:cannon_carriage"
-					}
-					id: "6B736F6BC8E34682"
-					type: "custom"
-				}
-				{
-					icon: {
-						id: "createbigcannons:solid_shot"
-					}
-					id: "23806C107BF16AE9"
-					type: "custom"
-				}
-				{
-					icon: {
-						id: "createbigcannons:ap_shot"
-					}
-					id: "71420951123E29CE"
-					type: "custom"
-				}
-				{
-					icon: {
-						id: "createbigcannons:mortar_stone"
-					}
-					id: "16DC311FBDE67392"
-					type: "custom"
-				}
-				{
-					icon: {
-						id: "createbigcannons:bag_of_grapeshot"
-					}
-					id: "0329D7669543F92A"
-					type: "custom"
-				}
-				{
-					icon: {
-						id: "createbigcannons:ram_rod"
-					}
-					id: "5A5C17BB63A5711B"
-					type: "custom"
-				}
-				{
-					icon: {
-						id: "createbigcannons:worm"
-					}
-					id: "1E265725F196FD06"
-					type: "custom"
-				}
-				{
-					auto: "invisible"
-					id: "22014777218BFB9D"
-					stage: "log_cannon"
-					type: "gamestage"
-				}
-			]
-			tasks: [{
-				id: "0E27131F6ABDCBC5"
-				type: "checkmark"
-			}]
-			x: -9.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["7BE99284BFC959B1"]
+			dependencies: ["0FD49850DF47699E"]
 			icon: {
 				id: "createbigcannons:wrought_iron_cannon_end"
 			}
@@ -2484,8 +2422,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -9.0d
-			y: 5.0d
+			x: -6.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["1CB139A3456E2CA1"]
@@ -2585,8 +2523,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -9.0d
-			y: 6.5d
+			x: -6.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["7B2AD4A3ECD061F0"]
@@ -2647,8 +2585,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -9.0d
-			y: 8.0d
+			x: -6.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["58E7DB3FB5A6628D"]
@@ -2727,8 +2665,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -9.0d
-			y: 9.5d
+			x: -6.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["21D8AC6BE0AABCC4"]
@@ -2786,8 +2724,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -9.0d
-			y: 12.5d
+			x: -6.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["7B2AD4A3ECD061F0"]
@@ -2870,8 +2808,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -7.5d
-			y: 8.0d
+			x: -4.5d
+			y: 12.5d
 		}
 		{
 			dependencies: [
@@ -2911,8 +2849,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -7.5d
-			y: 9.5d
+			x: -4.5d
+			y: 14.0d
 		}
 		{
 			dependencies: [
@@ -2952,11 +2890,11 @@
 					type: "gamestage"
 				}
 			]
-			x: -7.5d
-			y: 11.0d
+			x: -4.5d
+			y: 17.0d
 		}
 		{
-			dependencies: ["19FF89C96D18614F"]
+			dependencies: ["0FD49850DF47699E"]
 			icon: {
 				components: {
 					"minecraft:custom_data": {
@@ -2993,8 +2931,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -10.5d
-			y: 5.0d
+			x: -7.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["3A69DD92F1465786"]
@@ -3034,64 +2972,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -10.5d
-			y: 6.5d
-		}
-		{
-			icon: {
-				components: {
-					"minecraft:custom_data": {
-						GunCurrentAmmoCount: 1
-						GunFireMode: "SEMI"
-						GunId: "create_armorer:special_melee_wrench"
-						HasBulletInBarrel: 1b
-					}
-				}
-				id: "tacz:modern_kinetic_gun"
-			}
-			id: "19FF89C96D18614F"
-			rewards: [
-				{
-					icon: {
-						components: {
-							"minecraft:custom_data": {
-								GunCurrentAmmoCount: 1
-								GunFireMode: "SEMI"
-								GunId: "create_armorer:special_melee_wrench"
-								HasBulletInBarrel: 1b
-							}
-						}
-						id: "tacz:modern_kinetic_gun"
-					}
-					id: "73397DB54460A204"
-					type: "custom"
-				}
-				{
-					icon: {
-						components: {
-							"minecraft:custom_data": {
-								AttachmentId: "create_armorer:muzzle_refit_iron_spike"
-							}
-						}
-						id: "tacz:attachment"
-					}
-					id: "3987D5C272E0BE5F"
-					type: "custom"
-				}
-				{
-					auto: "invisible"
-					id: "70EFF00ED77F1F5E"
-					ignore_reward_blocking: true
-					stage: "wrench_tacz_ca"
-					type: "gamestage"
-				}
-			]
-			tasks: [{
-				id: "795BEDEDF3A5109D"
-				type: "checkmark"
-			}]
-			x: -10.5d
-			y: 3.5d
+			x: -7.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["3A69DD92F1465786"]
@@ -3130,8 +3012,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -12.0d
-			y: 6.5d
+			x: -9.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["2893B3F08C798F04"]
@@ -3171,8 +3053,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -13.5d
-			y: 8.0d
+			x: -10.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["5E33177A6E51B4A7"]
@@ -3212,8 +3094,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -10.5d
-			y: 8.0d
+			x: -7.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["2893B3F08C798F04"]
@@ -3253,8 +3135,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -12.0d
-			y: 8.0d
+			x: -9.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["29C9A9B97E660D47"]
@@ -3306,8 +3188,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -12.0d
-			y: 9.5d
+			x: -9.0d
+			y: 14.0d
 		}
 		{
 			dependencies: [
@@ -3350,8 +3232,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -10.5d
-			y: 9.5d
+			x: -7.5d
+			y: 14.0d
 		}
 		{
 			dependencies: ["1FD97D8E338C7993"]
@@ -3403,8 +3285,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -10.5d
-			y: 11.0d
+			x: -7.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["001866ACE6E85390"]
@@ -3456,8 +3338,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -12.0d
-			y: 11.0d
+			x: -9.0d
+			y: 15.5d
 		}
 		{
 			dependencies: ["27F2B3452D98F32E"]
@@ -3509,8 +3391,8 @@
 					type: "gamestage"
 				}
 			]
-			x: -12.0d
-			y: 12.5d
+			x: -9.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["2FF25A66B41618FD"]
@@ -3562,8 +3444,35 @@
 					type: "gamestage"
 				}
 			]
-			x: -10.5d
-			y: 12.5d
+			x: -7.5d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"61F05D542CD9C9A1"
+				"5943FD71EADF60F2"
+			]
+			icon: {
+				id: "steal-the-sun:black_science"
+			}
+			id: "0FD49850DF47699E"
+			rewards: [
+				{
+					icon: {
+						id: "steal-the-sun:black_science"
+					}
+					id: "162F19965E89294B"
+					type: "custom"
+				}
+				{
+					auto: "invisible"
+					id: "7094671F13E5082F"
+					stage: "military_science"
+					type: "gamestage"
+				}
+			]
+			x: -6.0d
+			y: 8.0d
 		}
 	]
 }

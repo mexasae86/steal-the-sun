@@ -341,6 +341,26 @@ file = "config/chloride-client.json"
 hash = "cb6a71ec22396867e9779e3430f17cef9a7d744743c94388e3721d3eadaa1e3d"
 
 [[files]]
+file = "config/chunky/config.json"
+hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
+
+[[files]]
+file = "config/chunkyborder/borders.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/chunkyborder/config.json"
+hash = "e5fc098dcbb4931738d4a90a0f94fd21fd5828fde1515565903a6135dedf3578"
+
+[[files]]
+file = "config/climbable_ropes-client.toml"
+hash = "35cd0bcbc4b906d318ab55dc8c7cef22c47289042adc21a5511914a0d6620288"
+
+[[files]]
+file = "config/climbable_ropes-server.toml"
+hash = "54c68b969f18965c7fd3c57aa147ef659a89187cedf73d48fb5bfb598ce81242"
+
+[[files]]
 file = "config/coebetterfinder-common.toml"
 hash = "76c8fca98c59609bd5fb1520f977f024c3c9dae279f1dfc608922aeed77f9bc3"
 
@@ -429,6 +449,18 @@ file = "config/emi.css"
 hash = "c98a586dcdf6227f8dc806d5f09352d9f5a01f722638b0df1d77fa93d808798d"
 
 [[files]]
+file = "config/fastbench.cfg"
+hash = "b9f2753df740086016ae47d0f9b69521b1233546fd564bf2797ed93fd5c60efb"
+
+[[files]]
+file = "config/fastsuite.cfg"
+hash = "44198ad591572d87a9f71b0b636229d91508a8c971f9dca907bed3c6d6754193"
+
+[[files]]
+file = "config/ferritecore-mixin.toml"
+hash = "d1403e0740a32154a671d919d03674b27168b3d37353a5c1e365c7069808f920"
+
+[[files]]
 file = "config/flywheel-client.toml"
 hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
 
@@ -454,7 +486,7 @@ hash = "834968e3bae7ab81b9728d2ffa47073ce685657f67d3a129971995687b1b3849"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech_tree.snbt"
-hash = "43e76abc4e9ed8e6a9674ff8f901ed7009705d8cb6e5db9d0d3a949237af0f5a"
+hash = "5149fcdbeadd997229d8de9a431a0394cd130d304fa750442c042c509e4d336b"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -462,7 +494,7 @@ hash = "df92fd6b31e38ecbe9761f6ca2260e1b19eb9bcce38e9116565733ad47078b76"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2f928ffb4e2cc41932bc644bf3fbc644c2a331c378943395db79fad9db54a0e4"
+hash = "8fc5948fa1f82860f65ff40c680c575a7896fb597ce5da9392ebe18f79c0576f"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -482,7 +514,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "d6b01f25513b903e6e1f6570ae5ad504984a90628a191ce0d04c05757d8d3bde"
+hash = "b3cfc5f9fd610348225f476ef2277e976691ccca2c1715521ae54672b4d205bb"
 
 [[files]]
 file = "config/irisflw-client.toml"
@@ -537,6 +569,18 @@ file = "config/jei/recipe-category-sort-order.ini"
 hash = "6dcc7bc8a22ad916918568cc21151c7775955d285ee80616d3eefd6144cc854f"
 
 [[files]]
+file = "config/lithium.properties"
+hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
+
+[[files]]
+file = "config/lithostitched.json"
+hash = "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df"
+
+[[files]]
+file = "config/midgard-common.toml"
+hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
+
+[[files]]
 file = "config/moonlight-client.toml"
 hash = "3f252fefef0345f9aa8a8d3b7eff02f045b8bf565329eeba9ec50c7989a63457"
 
@@ -559,6 +603,14 @@ hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
 [[files]]
 file = "config/offroad-server.toml"
 hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
+
+[[files]]
+file = "config/packetfixer.properties"
+hash = "bfa17341c8d0a5fd4a310589e3dab496c2f7cc669c5aa7e13bdbf4e650dd3601"
+
+[[files]]
+file = "config/placebo.cfg"
+hash = "eb7e9906d126543f03c2257ca98efa4b845d1e7479dc8b069a12b194c86debcf"
 
 [[files]]
 file = "config/ponder-client.toml"
@@ -593,6 +645,18 @@ file = "config/sablejade-client.toml"
 hash = "1207f6ad1ec18c8e63cd8005cce10170512707ea7eb94afa286dccd546aa2d45"
 
 [[files]]
+file = "config/saturn-optimizations.toml"
+hash = "4e71aa46661b461100c7f71fc134213a167ab2b2c9fc5d8f20d46feeb48077b6"
+
+[[files]]
+file = "config/servercore/config.yml"
+hash = "ece6856260993eea937b5a423b6e9b32015e3c90eeb3040e666e043f84cc660b"
+
+[[files]]
+file = "config/servercore/optimizations.yml"
+hash = "63ba7034fdf1f45f1b40798d3212f8d838f7c299fbe5795075fbafe1e2265192"
+
+[[files]]
 file = "config/simulated-client.toml"
 hash = "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
 
@@ -619,6 +683,22 @@ hash = "d8ebc5a26f6f4fc0d27c3746a3aa6ec8d2652873bd3cec6f254be1628f0472f7"
 [[files]]
 file = "config/sodiumextras-client.toml"
 hash = "eaa1dd286378c78d4e62bdb127ce50a6668a73f79161fd3aa95e40c787e29c8a"
+
+[[files]]
+file = "config/spark/activity.json"
+hash = "b114a679f07711733e8b2decfcbfe4febbfe080470630627a69dc8a2fc44755c"
+
+[[files]]
+file = "config/spark/config.json"
+hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
+
+[[files]]
+file = "config/spark/tmp-client/about.txt"
+hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
+
+[[files]]
+file = "config/spark/tmp/about.txt"
+hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
 
 [[files]]
 file = "config/tacz-client-1.toml.bak"
@@ -651,6 +731,10 @@ hash = "e5492f87645292181b422af6b453d6f91a813cfc7d6a6b11ecfb9c2d034d65f8"
 [[files]]
 file = "config/tacz_mechanics-server.toml"
 hash = "ef07fce55cb8f010ee1904368c7c6e0ac2b1c04961bf5dd0cc1d7d917ba386bf"
+
+[[files]]
+file = "config/tectonic.json"
+hash = "88ac9fd71410c3ba66e5a775a4d38ebd3fec819184996f3d6c3091188532adb1"
 
 [[files]]
 file = "config/tfmg-common-1.toml.bak"
@@ -701,12 +785,76 @@ file = "kubejs/assets/kubejs/textures/item/example_item.png"
 hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
+file = "kubejs/assets/steal-the-sun/lang/en_us.json"
+hash = "ce809d62b0deec8b51b98281e1c77defc2ba5d28a935d764bf94ed1fc073d3c0"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/black_science.json"
+hash = "2332f2434864ed016c4cc76b4aab6ce19b27f0c99891a0bee2c5b3509044a109"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/blue_science.json"
+hash = "b48373ca29ed446697062f64982042675f4e372f6399fd40f0e3e84060389da9"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/green_science.json"
+hash = "cd0a3c98fc399fc5c0b836fc18064314b212fa10c81f226e4438cf9cf8694bc2"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/purple_science.json"
+hash = "98650823800d28256fb13165435caeb315c0c6aa51ec308e04030b81542990f2"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/red_science.json"
+hash = "d579158936c905547adc0d0f51371dc2e752d1adea39e9180f8ff7201db288f7"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/white_science.json"
+hash = "9b64ac6162b9f84efea5c3ddc8057f805a925817a478efb91fe4b052daf7d5db"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/yellow_science.json"
+hash = "ae8f0525aa634b78e4690b9046de255ba5a3eaf7612976a4c3cf47a8a2445cf7"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/black_science.png"
+hash = "9b5cbef75e0036f534749eddfd39419e7d383e1a1a4477701c1fa1f1876ef4ed"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/blue_science.png"
+hash = "79d2ca6c18d27a41a9c0fe4c42af2db14944f12760ce2003496437e1ee7d57d9"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/green_science.png"
+hash = "a03694e4737ea4d066803e846abc7005a3a53c3cdfae62ea6e60e2cef2606303"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/purple_science.png"
+hash = "1524ba24e53f0cbbf0e646f1372942a309975e827a9b7568e4fa9ea3fe181f69"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/red_science.png"
+hash = "0d44be0cd081c1d7b04478e80ea0ab07e217fbc27119b010fbee106ed402d284"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/white_science.png"
+hash = "c19231832561c87cdbea6f1bbb7e3cf1c588602679cc856900f3620beb1595f6"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/yellow_science.png"
+hash = "32316ed66809be5e59f9a49ea9e29609ec3f87c41580b4bb67a91c8d6f4a15c9"
+
+[[files]]
+file = "kubejs/client_scripts/jsconfig.json"
+hash = "d2a13306c453d92e9fe31b499b657a16a5083b1471850216a5a22d9876520e17"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "4e5d2a296790c002a5f998d65331079c06aa1332416553ac2877b2f2541c5014"
 
 [[files]]
 file = "kubejs/client_scripts/tacz_hide_items.js"
-hash = "bb1a1e14841affda94f824364ee03490c6c9cac73e6ed906cd3d51759df8c51b"
+hash = "498965f2fdbd2e950829b715dbb3c3e6098004e2f74c650a1535672625b5bff5"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -717,8 +865,20 @@ file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
 [[files]]
+file = "kubejs/config/probe-settings.json"
+hash = "cb662d15f7a6954626248c8e0570d9fd0b83bb496f7370b45f65ef0cc8dd7521"
+
+[[files]]
 file = "kubejs/config/web_server.json"
 hash = "e0c871570bdc5431e311f4e5b382638d869b30260e4bc824078191ac457e346e"
+
+[[files]]
+file = "kubejs/package.json"
+hash = "f312a1006906fb7b7a409715c0567b4fe169a5346cb966143b63b64dc8dc16a6"
+
+[[files]]
+file = "kubejs/server_scripts/jsconfig.json"
+hash = "76baa3d2717a253e959bff6e1468592ebd9ec417e44e7f46846e57a4ca636c79"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -726,23 +886,36 @@ hash = "7c8f3480d6917fc1373f6bc84eb2d7877c9ee4da94de23a1d8dff6931090d511"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/cbc_cannon_welder.js"
-hash = "f6fee461811e1f815f9c4ec32e3bc0d2f0357b337abd2d5d73fc9bd338b0fdb2"
+hash = "44d36bd00f76d24cb8e85b7866cd72ad48fe1c9f2db2eeb207fe9d3d94de6200"
 
 [[files]]
 file = "kubejs/server_scripts/tacz_item_recipes.js"
 hash = "01559bec06a2c51790eb57b473d9544d91ba0ed7e06c35131e60fae677d69241"
 
 [[files]]
+file = "kubejs/startup_scripts/jsconfig.json"
+hash = "c598d8f9710af7a23f92cdd9061894afa84b2380377a66e15d293e769c998f97"
+
+[[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "6e9d76a27bf5e161249ae66713cf51a40e344445a87bb8b9911c6a85995c8f89"
 
 [[files]]
+file = "kubejs/startup_scripts/science_packs.js"
+hash = "238fcc8826e96316d35f43cc7a731dd77b352290fae43954d72f27d2586276d4"
+
+[[files]]
 file = "kubejs/startup_scripts/tacz_default_cleanup.js"
-hash = "0bf6fb8e9a2a0a1ec167b942633192762c779b98effd2310eeaa8d3089dd0d60"
+hash = "da199dbc835595d1b9b76d424ee8301fbcef77e221fc6e1d8d523f59cadb9101"
 
 [[files]]
 file = "mods/almostunified.pw.toml"
 hash = "3e902846339c2bb422d614993ba499fef007f185c9c29cb55804e3270ebb5ef7"
+metafile = true
+
+[[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "571293a6ddb6b5ea7b9c1f5454d0cfc584a5aa50397942bea4906d3b54e02e02"
 metafile = true
 
 [[files]]
@@ -775,6 +948,21 @@ hash = "bee6e80d369d3cbcd9926bdb9a4e45f6606d4de20b70cffda3e92656d0b270af"
 metafile = true
 
 [[files]]
+file = "mods/chunky-border-forge.pw.toml"
+hash = "997d47326220f61abcf0d122145a9b38399d4bb152aeaa1d8e98783bd970e400"
+metafile = true
+
+[[files]]
+file = "mods/chunky-pregenerator-forge.pw.toml"
+hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "2e6a2f8c477128a76ef059dfef7ca8a1befa2ae0ebe7ae2171e716f0c905cd00"
+metafile = true
+
+[[files]]
 file = "mods/copycat-sails-and-compat.pw.toml"
 hash = "6c12054814dd434fce924d9ba00d20c4943f75a4f936046bca2a25db3529ae5b"
 metafile = true
@@ -787,6 +975,16 @@ metafile = true
 [[files]]
 file = "mods/copycats.pw.toml"
 hash = "e3d0e6da51df08d87c9b88fd6b4011de711d95497263b9ecfd1466cbd34b98d5"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-climbable-ropes.pw.toml"
+hash = "5e8821367e4a1d416725b00029b48729db4c7eb22266b06e87d4f1481b04acf7"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-compatability.pw.toml"
+hash = "100f2238e1b1c6548ff80c129706c40548fc0eaf02028920589c67a5d4b333ec"
 metafile = true
 
 [[files]]
@@ -822,6 +1020,11 @@ metafile = true
 [[files]]
 file = "mods/create-industry.pw.toml"
 hash = "6cf57a4d0b0d2f7bc04196d22719ca676286d4c1d4435241b7fe9512313a7332"
+metafile = true
+
+[[files]]
+file = "mods/create-kinetic-grip.pw.toml"
+hash = "9cbc43b7e0d958c45b733f1408ecf477f4fc199ded13ee2c5c85aeed8f20bddb"
 metafile = true
 
 [[files]]
@@ -885,6 +1088,26 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "8491436f99726aff4cd90644496679665f910b51822d9aac38401d0c70dfc61a"
+metafile = true
+
+[[files]]
+file = "mods/fastfurnace.pw.toml"
+hash = "4f7c443c70a28284bfb40e613c835167c9c71f2db257714275041f16e280b6d9"
+metafile = true
+
+[[files]]
+file = "mods/fastsuite.pw.toml"
+hash = "83e60a73e109258def123fbcab5cf606857f36feca621a4c40c9d7c10b285bca"
+metafile = true
+
+[[files]]
+file = "mods/fastworkbench.pw.toml"
+hash = "0d13e70b59a7f4623237f6b03e22368235d123030f36f18312fd20a8f7d2e459"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "dff824171060c79b327a4880c2f0546c727a041a489ef3af643ec2dcd9cd0c48"
 metafile = true
 
 [[files]]
@@ -958,8 +1181,23 @@ hash = "018fd970193f808f8c28f873d8b8c69ac9ba134712c7db27fc8d639cb226c9a6"
 metafile = true
 
 [[files]]
+file = "mods/lithium.pw.toml"
+hash = "fb6171c8f7ff0d83513b3f75ee5d7a98659559c427d79fb69eb0219639af8a37"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "8c48430e5553c00173143180b8067b25a7f1122cfe2668fd376350be3044f580"
+metafile = true
+
+[[files]]
 file = "mods/magnesium-extras.pw.toml"
 hash = "af6b190e42b601eb0e2ca6fd58209f0242ab8c403996f1814956a6699dcd4f86"
+metafile = true
+
+[[files]]
+file = "mods/middgard.pw.toml"
+hash = "82610f18626492ef4e971e1abf7eca87c8885f35a952f12275caa19b3247ee62"
 metafile = true
 
 [[files]]
@@ -973,8 +1211,28 @@ hash = "56a7c2e0893f18bcb34206b85a90b1be84267e5783f53f602320ad40b36e201d"
 metafile = true
 
 [[files]]
+file = "mods/oh-the-trees-youll-grow.pw.toml"
+hash = "966dde29551f96d0cdec76c659bdec9b5a16c4a102ed053cb5a6e1e36860c75a"
+metafile = true
+
+[[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "3db5943419e6b6f4e33946266be8797230434573bc68dbe3a77d72f19001ae0c"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "75d42d0a0bcfbcce376fb229f72b75e3a40592fdff5490b997c19ef439a9c832"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "201e0be56d2d9430843688b4a04dea207732b6d60f8001fb9e6396d48aea287f"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "5b30dafc9e96471978376ee010cec0ddf592377ac94192c9370cb37973e1e95f"
 metafile = true
 
 [[files]]
@@ -1023,13 +1281,28 @@ hash = "56c47f4f4732d86a144c8c86af80411238c3ea74f6b96b0bc5174d2f20073a98"
 metafile = true
 
 [[files]]
+file = "mods/saturn.pw.toml"
+hash = "8a0271e7d5c8f4badd2886fd9a8ca75c5a33868ac90828cf3b5dbe932025a0fa"
+metafile = true
+
+[[files]]
 file = "mods/selene.pw.toml"
 hash = "d318efaa5190d251642c7a6de7f327a35d32a587bc72ec2c180603e72563c9e7"
 metafile = true
 
 [[files]]
+file = "mods/servercore.pw.toml"
+hash = "d317ca83d26b56f8391be44da811fb443bac7f9b49f75e6a2cf48fa95ef22b28"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "2101b996c9699dee405281a69446430dca8e18952335cc89044825610e60cf4a"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "6d9eaf43c14c66465e87bf03cc5cb5ecef57b3f2e8063c52f6332d33689d30be"
 metafile = true
 
 [[files]]
@@ -1063,8 +1336,18 @@ hash = "5e876afbe199b862d75ed48c342a330224675ff9305a3ae63e807bd0e0ae6d72"
 metafile = true
 
 [[files]]
+file = "mods/tectonic.pw.toml"
+hash = "003fc4f0346ef9fc643692f85236055b820830a531bc284275c3cc7a4ce7c8b3"
+metafile = true
+
+[[files]]
 file = "mods/travelers-backpack.pw.toml"
 hash = "ffaea505f04f3b7120d77eea5dd8a12b7e6a30c8976a6103e07b89a1f50f0f19"
+metafile = true
+
+[[files]]
+file = "mods/treeplacer.pw.toml"
+hash = "78abb982cb91ed22da55649bc4ee94d14e808c678fcd4f11d2c6fcd15ff5112c"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Treeplacer"
+filename = "treeplacer-neoforge-1.21.1-2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5ed90699c39687eada291c4997426e5a1ad70c92"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8309348
+project-id = 840202
