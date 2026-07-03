@@ -6,6 +6,11 @@ icon           = "minecraft:wooden_sword"
 unlock_message = "&6&lSpecial Melee Wrench Unlocked!"
 dependency     = ""
 
+[[triggers]]
+type = "craft"
+item = "create:wrench"
+count = 1
+
 [items]
 locked = []
 always_unlocked = []
