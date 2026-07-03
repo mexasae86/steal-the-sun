@@ -6,6 +6,11 @@ icon = "createbigcannons:log_cannon_end"
 unlock_message = "Log Cannon is unlocked! Boom-boom!"
 dependency = ""
 
+[[triggers]]
+	type = "pickup"
+	item = "minecraft:gunpowder"
+	count = 1
+
 [items]
 locked = [
 	"createbigcannons:log_cannon_chamber",
