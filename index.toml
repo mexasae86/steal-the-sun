@@ -337,6 +337,10 @@ file = "config/cbc_going_ballistic-common.toml"
 hash = "9ba1a092e2e1269ffb03343ad3f986690a0ea243022328358714e6a0a967e78d"
 
 [[files]]
+file = "config/chloride-client.json"
+hash = "cb6a71ec22396867e9779e3430f17cef9a7d744743c94388e3721d3eadaa1e3d"
+
+[[files]]
 file = "config/coebetterfinder-common.toml"
 hash = "76c8fca98c59609bd5fb1520f977f024c3c9dae279f1dfc608922aeed77f9bc3"
 
@@ -473,6 +477,18 @@ file = "config/inventoryessentials-common.toml"
 hash = "440658632c045fbcf64cdf6cbd48a64c46e882e3b6dff6aaff2610fffee564ed"
 
 [[files]]
+file = "config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+
+[[files]]
+file = "config/iris.properties"
+hash = "d6b01f25513b903e6e1f6570ae5ad504984a90628a191ce0d04c05757d8d3bde"
+
+[[files]]
+file = "config/irisflw-client.toml"
+hash = "d4337f746eae3c32bbb0965992a7db1c3b25b01f104c4a47213a1f1f544f67da"
+
+[[files]]
 file = "config/jade/hide-blocks.json"
 hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
 
@@ -561,8 +577,12 @@ file = "config/ritchiesprojectilelib-server.toml"
 hash = "4d36ff8e6c97559d5c16f184edd16a12042534483d579f9d4f7e749bde151f82"
 
 [[files]]
-file = "config/sable-client.toml"
+file = "config/sable-client-1.toml.bak"
 hash = "7915780a3c652760bc168a0505dcdceefe4c50c43f604b18c31cdcd7287016a4"
+
+[[files]]
+file = "config/sable-client.toml"
+hash = "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4"
 
 [[files]]
 file = "config/sable-common.toml"
@@ -579,6 +599,26 @@ hash = "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
 [[files]]
 file = "config/simulated-server.toml"
 hash = "600be7424e7ecf9f899e5712aafb217c0bd6b3cb204ba70f5133ad1880259f44"
+
+[[files]]
+file = "config/sodium-fingerprint.json"
+hash = "284b035b03fdea514ee751da35d9d1f1d77a8d60ecd9789fad4b13dc4aa36be8"
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+
+[[files]]
+file = "config/sodiumdynamiclights-client.toml"
+hash = "d8ebc5a26f6f4fc0d27c3746a3aa6ec8d2652873bd3cec6f254be1628f0472f7"
+
+[[files]]
+file = "config/sodiumextras-client.toml"
+hash = "eaa1dd286378c78d4e62bdb127ce50a6668a73f79161fd3aa95e40c787e29c8a"
 
 [[files]]
 file = "config/tacz-client-1.toml.bak"
@@ -838,6 +878,11 @@ file = "mods/drivebywire-0.3.0.jar.disabled"
 hash = "256600adcd4c811dba480752d76048a053760038ff0a45b37d5d3a0164145f8f"
 
 [[files]]
+file = "mods/dynamiclights-reforged.pw.toml"
+hash = "f619c1ed2e189f9d482d081411fccee4bd26c05cce52a5db914f1989303f080c"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "8491436f99726aff4cd90644496679665f910b51822d9aac38401d0c70dfc61a"
 metafile = true
@@ -865,6 +910,16 @@ metafile = true
 [[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "3a3a1797ca23ac82f89374cfa7060c27a243af1dbb16e0263338c866547ece27"
+metafile = true
+
+[[files]]
+file = "mods/iris-flywheel-compat.pw.toml"
+hash = "b09dfb336204fb3b61342f4e5310ef57d9913b32bfa8d256b5225fc10f535cf0"
+metafile = true
+
+[[files]]
+file = "mods/irisshaders.pw.toml"
+hash = "763ed0c115b2b9a1e37e38cb153748c9c3f3c31869fd3d56acfaad54c63e78af"
 metafile = true
 
 [[files]]
@@ -903,6 +958,11 @@ hash = "018fd970193f808f8c28f873d8b8c69ac9ba134712c7db27fc8d639cb226c9a6"
 metafile = true
 
 [[files]]
+file = "mods/magnesium-extras.pw.toml"
+hash = "af6b190e42b601eb0e2ca6fd58209f0242ab8c403996f1814956a6699dcd4f86"
+metafile = true
+
+[[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
 hash = "2fb7e655ff6cd74cf4d97ce3cdb14c606e015ae3c59fa0a970deaddd990b6a80"
 metafile = true
@@ -928,8 +988,18 @@ hash = "763ca3a7d927dfd1ece4d8cc2aedce1acf29614cf7d58b77234f8c748d5f7802"
 metafile = true
 
 [[files]]
+file = "mods/probejs.pw.toml"
+hash = "7efe2d26a41f536a75a615a70216da61b0b39b4039ac24111ca013f4d6c943dc"
+metafile = true
+
+[[files]]
 file = "mods/progressivestages.pw.toml"
 hash = "ceb1047779f61c3a0a8e7a6cee6893285e22e4d88eeb00b793f30f73915fac08"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "795e97013f9eae160fc630bfe0b9964889c3db449384b7f77586ff024b289680"
 metafile = true
 
 [[files]]
@@ -955,6 +1025,11 @@ metafile = true
 [[files]]
 file = "mods/selene.pw.toml"
 hash = "d318efaa5190d251642c7a6de7f327a35d32a587bc72ec2c180603e72563c9e7"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "2101b996c9699dee405281a69446430dca8e18952335cc89044825610e60cf4a"
 metafile = true
 
 [[files]]
