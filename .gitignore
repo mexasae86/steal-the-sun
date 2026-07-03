@@ -13,6 +13,9 @@ assets/
 runtime/
 downloads/
 
+# Exception for kubejs assets
+!kubejs/assets/
+
 # Local player/client files
 options.txt
 optionsof.txt
