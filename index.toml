@@ -405,16 +405,8 @@ file = "config/create_power_loader-server.toml"
 hash = "5c8b5c30f43e493b8e38b5a1bc767f5c117560ea1d9970d9c850dd02040ccbf2"
 
 [[files]]
-file = "config/createbigcannons-client-1.toml.bak"
-hash = "497304b965fe855cd58a33893ddf0f296ade61e4baee8a9c11afb6b7926a7347"
-
-[[files]]
 file = "config/createbigcannons-client.toml"
 hash = "2d14d343a8fb8130c42d1b7bc9116d1646f74d9a0877d796892c6ec3b666b2b6"
-
-[[files]]
-file = "config/createbigcannons-server-1.toml.bak"
-hash = "bce1e91434f690ceeea122f3efda6c4ffe454bac4c84f8625b7771de7c64a638"
 
 [[files]]
 file = "config/createbigcannons-server.toml"
@@ -617,10 +609,6 @@ file = "config/ponder-client.toml"
 hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 
 [[files]]
-file = "config/progressivestages-1.toml.bak"
-hash = "b289b4a32fe22ec4c7e480b1ddec14f9826a9ef947cb937d83f1b7faa039ef03"
-
-[[files]]
 file = "config/progressivestages.toml"
 hash = "ba827d28a8f9b17ef5c762a93389df10062f76977dd54fd37b9e5adba3335169"
 
@@ -701,16 +689,8 @@ file = "config/spark/tmp/about.txt"
 hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
 
 [[files]]
-file = "config/tacz-client-1.toml.bak"
-hash = "e81eeb5e173a460b6ea1810a2694b207f3039dac1c818176867c96e5949139f0"
-
-[[files]]
 file = "config/tacz-client.toml"
 hash = "95f4b4e43349699d4af80303b902daf6197d9a9f3a120f58e826f00ffa818dea"
-
-[[files]]
-file = "config/tacz-common-1.toml.bak"
-hash = "16f550186361073a6598de9b4bfc30281591a285f3620c40bf029136dd6c43e4"
 
 [[files]]
 file = "config/tacz-common.toml"
@@ -719,10 +699,6 @@ hash = "eaa145c521e5cede1d746c93e43d86c98f73d38deb038e6cd7ca975bc0782bb2"
 [[files]]
 file = "config/tacz-pre.toml"
 hash = "b127fc761c8e000a8f1aceaa19d28c644e64ed00137bdcd2d48a372540cc7bdc"
-
-[[files]]
-file = "config/tacz-server-1.toml.bak"
-hash = "da587f9b673c1e52c4c1582174afd49d81e08c6e388871d07b8aacf72b845889"
 
 [[files]]
 file = "config/tacz-server.toml"
@@ -737,16 +713,8 @@ file = "config/tectonic.json"
 hash = "88ac9fd71410c3ba66e5a775a4d38ebd3fec819184996f3d6c3091188532adb1"
 
 [[files]]
-file = "config/tfmg-common-1.toml.bak"
-hash = "3c35115819ca4d6440331d95c3e50a0df30a9ed904b33c79f4d7994f210b53e9"
-
-[[files]]
 file = "config/tfmg-common.toml"
 hash = "1b03c7d1a37da050ae2cfd48150f24b465ea9aa444c7c756047654fe95cb3ed1"
-
-[[files]]
-file = "config/tfmg-server-1.toml.bak"
-hash = "e2cb1af1f715e53b078f2053442162b43cd3c862b9ca1552ecbf31c4df5614d8"
 
 [[files]]
 file = "config/tfmg-server.toml"
@@ -1063,22 +1031,9 @@ hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
-file = "mods/drive-by-wire-typewriter.pw.toml"
-hash = "04da648c0f2752edb6960bec46b65d491e499f90361f2533fb0505b91eb27fbf"
-metafile = true
-
-[[files]]
 file = "mods/drive-by-wire-with-sable.pw.toml"
 hash = "9cae535d0e517933a95ce8819a52f0bc603dab6924de89f65de22d180fa5d6fe"
 metafile = true
-
-[[files]]
-file = "mods/drivebywire-0.3.0.jar"
-hash = "256600adcd4c811dba480752d76048a053760038ff0a45b37d5d3a0164145f8f"
-
-[[files]]
-file = "mods/drivebywire-0.3.0.jar.disabled"
-hash = "256600adcd4c811dba480752d76048a053760038ff0a45b37d5d3a0164145f8f"
 
 [[files]]
 file = "mods/dynamiclights-reforged.pw.toml"
