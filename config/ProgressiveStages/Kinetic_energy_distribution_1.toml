@@ -7,8 +7,7 @@ unlock_message = "&7&lKinetic energy distribution 1 Unlocked!"
 
 # Starting stage: no dependency. To require another stage, add:
 dependency = "Automation_science_pack"
-# or multiple:
-#   dependency = ["tutorial_complete", "spawn_visit"]
+
 
 [items]
 locked = [

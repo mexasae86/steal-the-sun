@@ -4,22 +4,25 @@ display_name = "Automation science pack"
 description = "Automation science - the beginning of your journey"
 icon = ""
 unlock_message = "&7&lAutomation science pack Unlocked!"
+dependency = ""
 
-# Starting stage: no dependency. To require another stage, add:
-#   dependency = "tutorial_complete"
-# or multiple:
-#   dependency = ["tutorial_complete", "spawn_visit"]
+[[triggers]]
+mode = "all_of"
+    
+    [[triggers.conditions]]
+    type = "craft"
+    item = "create:andesite_alloy"
+    count = 64
+
+    [[triggers.conditions]]
+    type = "craft"
+    item = "create:large_water_wheel"
+    count = 1
+
+
 
 [items]
-locked = []
+locked = [
+  
+]
 always_unlocked = []
-
-[blocks]
-locked = []
-always_unlocked = []
-
-[dimensions]
-locked = []
-
-# See diamond_age.toml for a complete 2.0 category reference (crops, loot,
-# enchants, pets, screens, mobs, regions, structures, etc.).

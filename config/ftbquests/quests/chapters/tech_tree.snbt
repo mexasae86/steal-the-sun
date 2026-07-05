@@ -102,15 +102,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 40L
-					id: "5B0E76EBD28398E3"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "5B0E76EBD28398E3"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 5.0d
 		}
@@ -170,15 +168,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 10L
-					id: "75CDF8905A6867F4"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "75CDF8905A6867F4"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: -4.5d
 			y: 3.5d
 		}
@@ -224,15 +220,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 10L
-					id: "3D74C8F3A2BF40BD"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "3D74C8F3A2BF40BD"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: -1.5d
 			y: 3.5d
 		}
@@ -299,15 +293,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 10L
-					id: "1CF27B555F1FF167"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "1CF27B555F1FF167"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: -3.0d
 			y: 3.5d
 		}
@@ -374,15 +366,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 10L
-					id: "62FE9F115DBEA796"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "62FE9F115DBEA796"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: -6.0d
 			y: 3.5d
 		}
@@ -526,15 +516,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 20L
-					id: "3E9BCF889E9A060B"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "3E9BCF889E9A060B"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: -4.5d
 			y: 5.0d
 		}
@@ -615,15 +603,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 15L
-					id: "06467C0DD8108E26"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 15L
+				id: "06467C0DD8108E26"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 1.5d
 			y: 3.5d
 		}
@@ -732,15 +718,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 20L
-					id: "79F43A1D5C12FD9B"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "79F43A1D5C12FD9B"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: -3.0d
 			y: 5.0d
 		}
@@ -1183,15 +1167,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 15L
-					id: "5A40C454FD5C43EC"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 15L
+				id: "5A40C454FD5C43EC"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 4.5d
 			y: 3.5d
 		}
@@ -1473,15 +1455,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 15L
-					id: "458003EB803BC2A1"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 15L
+				id: "458003EB803BC2A1"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 6.0d
 			y: 3.5d
 		}
@@ -1521,15 +1501,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 20L
-					id: "5CEE5C1C05BE5D45"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "5CEE5C1C05BE5D45"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: -6.0d
 			y: 5.0d
 		}
@@ -1561,15 +1539,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 20L
-					id: "5DB35A912B036E59"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "5DB35A912B036E59"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: -1.5d
 			y: 5.0d
 		}
@@ -1643,15 +1619,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 25L
-					id: "48223AEF15D9CFE9"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 25L
+				id: "48223AEF15D9CFE9"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 6.0d
 			y: 5.0d
 		}
@@ -1704,15 +1678,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 25L
-					id: "546901E1D5ADAA88"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 25L
+				id: "546901E1D5ADAA88"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 5.0d
 		}
@@ -1823,15 +1795,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 20L
-					id: "24FE27338E8E4EDF"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "24FE27338E8E4EDF"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 1.5d
 			y: 5.0d
 		}
@@ -1857,15 +1827,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 15L
-					id: "10223A0687339BC6"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 15L
+				id: "10223A0687339BC6"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 3.0d
 			y: 3.5d
 		}
@@ -1972,15 +1940,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 25L
-					id: "78CC6796A138496F"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 25L
+				id: "78CC6796A138496F"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 3.0d
 			y: 5.0d
 		}
@@ -2269,15 +2235,13 @@
 					type: "gamestage"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 30L
-					id: "12293B14D742D693"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "12293B14D742D693"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 1.5d
 			y: 6.5d
 		}
@@ -2622,15 +2586,13 @@
 					type: "custom"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					count: 25L
-					id: "21D6E21315B3F346"
-					item: { count: 1, id: "steal-the-sun:red_science" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 25L
+				id: "21D6E21315B3F346"
+				item: { count: 1, id: "steal-the-sun:red_science" }
+				type: "item"
+			}]
 			x: 4.5d
 			y: 5.0d
 		}
