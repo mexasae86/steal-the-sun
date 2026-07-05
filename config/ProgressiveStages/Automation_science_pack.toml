@@ -14,12 +14,6 @@ mode = "all_of"
     item = "create:andesite_alloy"
     count = 64
 
-    [[triggers.conditions]]
-    type = "craft"
-    item = "create:large_water_wheel"
-    count = 1
-
-
 
 [items]
 locked = [

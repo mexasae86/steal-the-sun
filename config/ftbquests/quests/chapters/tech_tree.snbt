@@ -82,7 +82,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["23429E28DFEE3BC2"]
+			dependencies: ["0E9E0B24967C70E5"]
 			icon: {
 				id: "steal-the-sun:green_science"
 			}
@@ -727,18 +727,6 @@
 			}]
 			x: -3.0d
 			y: 5.0d
-		}
-		{
-			dependencies: ["0E9E0B24967C70E5"]
-			id: "23429E28DFEE3BC2"
-			tasks: [{
-				count: 64L
-				id: "0D07633DADB7A341"
-				item: { count: 1, id: "create:brass_ingot" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 3.5d
 		}
 		{
 			dependencies: [

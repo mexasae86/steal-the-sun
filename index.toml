@@ -374,6 +374,14 @@ file = "config/copycats-server.toml"
 hash = "3a2e328d298b0ef379673beffa566eda2d92b4f1d0e00425573b59f0ea66e646"
 
 [[files]]
+file = "config/corpse-server.toml"
+hash = "806dc2002f95b1bcd16dec843051abc513576a1986ea1931d8c2cc82aef201c7"
+
+[[files]]
+file = "config/corpsecurioscompat-common.toml"
+hash = "1af8c038af488d4d2f98afc93306cc97a3e7149100c184929980db642abbb89d"
+
+[[files]]
 file = "config/create-client.toml"
 hash = "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319"
 
@@ -410,6 +418,18 @@ file = "config/createoreexcavation-server.toml"
 hash = "2c51e07416eee0783db1decb5309e0d7a886f6e4f41749122aa007f3da6b36e5"
 
 [[files]]
+file = "config/curios-client.toml"
+hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
+
+[[files]]
+file = "config/curios-common.toml"
+hash = "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0"
+
+[[files]]
+file = "config/curios-server.toml"
+hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
+
+[[files]]
 file = "config/drivebywire-common.toml"
 hash = "3bdc58f943d72ff54aa92e0efd1f50613f93d4cd54798e05ef0793c4c3f61dab"
 
@@ -424,6 +444,14 @@ hash = "9507a75143689ab6f0da55929059652c6cab8dcd7d5e5b14697836232274e6d3"
 [[files]]
 file = "config/emi.css"
 hash = "c98a586dcdf6227f8dc806d5f09352d9f5a01f722638b0df1d77fa93d808798d"
+
+[[files]]
+file = "config/farmersdelight-client.toml"
+hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
+
+[[files]]
+file = "config/farmersdelight-common.toml"
+hash = "0cc639f1ce8ab5e63f754ab41be3ab09398fd149de6d0b5edc476034e3ed8b06"
 
 [[files]]
 file = "config/fastbench.cfg"
@@ -467,7 +495,7 @@ hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech_tree.snbt"
-hash = "540ed25203f072325ff1255a87021e0ee68a11258bdb3aacdf86d838642fd2fb"
+hash = "ea091ee437bd855b2817f9716e84592e6f8c539d5aee94bd811fa2e8620c1bd6"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -495,7 +523,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "68d6a491b4b6a74a74f443f01ffe5508c3f06717ab413b818fdfdc0f36569966"
+hash = "4971dc07ed9871956696bab56379459910d225f0b0fe22cb8ab18032e38807bc"
 
 [[files]]
 file = "config/irisflw-client.toml"
@@ -515,11 +543,11 @@ hash = "22c0e932bb40e3aad790cbb0f4a19fa978fc4f0e2ce55040eedbe1c0daf6b585"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "fbad3ba8fe79184b6c12d590d5884866f57b93eb1c9b91a806af2b45cb9e5a22"
+hash = "d6ec29ffde945b2fcecb3d105e0ef5d683ff9dbc77d6ec8403b19ea6e30271bb"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "38f8765659e3ab74ab51bdaa2d7ea7b598e9ed6a3228382145fb00f8c870937d"
+hash = "4475bab3cea4e97150f4731d7c4e993951e479af3cbacf53598275d858121530"
 
 [[files]]
 file = "config/jei-server.toml"
@@ -548,6 +576,10 @@ hash = "6a91c09d1cabc1980d90ab102a03ec58c0551213ab16a459b599d768b334d054"
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
 hash = "6dcc7bc8a22ad916918568cc21151c7775955d285ee80616d3eefd6144cc854f"
+
+[[files]]
+file = "config/leavesbegone-server.toml"
+hash = "24ff0a6e8d2d18678868edbb77056c1818dc0a02990e626f0d91c6d683c5b632"
 
 [[files]]
 file = "config/lithium.properties"
@@ -587,7 +619,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "96113f53e53004056d38dd9c48107860c87a0790df5f0651ec4d51966368d4a2"
+hash = "92d6803f4bfc9f44c8a2de8401742ce51bb344331a0b0673b0317cd849d3d99b"
 
 [[files]]
 file = "config/placebo.cfg"
@@ -928,10 +960,6 @@ hash = "d2a13306c453d92e9fe31b499b657a16a5083b1471850216a5a22d9876520e17"
 [[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "4e5d2a296790c002a5f998d65331079c06aa1332416553ac2877b2f2541c5014"
-
-[[files]]
-file = "kubejs/client_scripts/tacz_hide_items.js"
-hash = "498965f2fdbd2e950829b715dbb3c3e6098004e2f74c650a1535672625b5bff5"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -1578,16 +1606,16 @@ file = "kubejs/server_scripts/main.js"
 hash = "7c8f3480d6917fc1373f6bc84eb2d7877c9ee4da94de23a1d8dff6931090d511"
 
 [[files]]
-file = "kubejs/server_scripts/recipes/cbc_cannon_welder.js"
-hash = "44d36bd00f76d24cb8e85b7866cd72ad48fe1c9f2db2eeb207fe9d3d94de6200"
+file = "kubejs/server_scripts/midgard_create_wood_tags.js"
+hash = "e7df437866a28587044feb413e6a1c8331091f4345e7196510ae15ef93165cfa"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/remove_tacz_tables.js"
+hash = "1a1dd95a6ad7dc615b4bf73cd303f71cb7ebc155a09c91ed97b3035b65a3f236"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/science_packs.js"
 hash = "b108b919c6589b45a1a2458ead235bfa8d1ce300948b4d1ccce569a3a7c9163c"
-
-[[files]]
-file = "kubejs/server_scripts/tacz_item_recipes.js"
-hash = "01559bec06a2c51790eb57b473d9544d91ba0ed7e06c35131e60fae677d69241"
 
 [[files]]
 file = "kubejs/startup_scripts/jsconfig.json"
@@ -1782,6 +1810,21 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "f92e7a06645e41ea1934dc420eb2772edb1708c0d71cb427baef8cf753acb934"
+metafile = true
+
+[[files]]
+file = "mods/customskinloader.pw.toml"
+hash = "9b2d643d78dacf94289038a2f8c5f3d131528930bc73954d7f18e6e6b988c5ff"
+metafile = true
+
+[[files]]
+file = "mods/drive-by-wire-typewriter.pw.toml"
+hash = "2ed5ac453fa3f1f3c62de34254f933d81ee0118746a06e5f0effeb9af2585007"
+metafile = true
+
+[[files]]
+file = "mods/drive-by-wire-with-sable.pw.toml"
+hash = "9cae535d0e517933a95ce8819a52f0bc603dab6924de89f65de22d180fa5d6fe"
 metafile = true
 
 [[files]]
