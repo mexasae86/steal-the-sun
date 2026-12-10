@@ -70,6 +70,8 @@ After Alpha 1, each science tier (black, blue, purple, yellow, white) is its own
 
 Nikita designs and specs; mexas and Aizen build and document. There is no "decide inside your pillar" rule: builders decide *how* inside a spec, and any change to *what* a spec says needs Nikita's OK on the issue.
 
+The two builder roles below are a starting split: mexas and Aizen each pick one in #82 before the kickoff call.
+
 | Person | Role | Owns |
 | --- | --- | --- |
 | Nikita | Design lead | All `type:design` work: high-impact theoretical design such as the research and quest tree (P1, #83), combat (W1), factions and economy (E1, E2), the Alpha 1 mod list (F1), `DECISIONS.md` and the charter. Turns designs into detailed task specs with a "How to test" line, and reviews built work against the spec. |
