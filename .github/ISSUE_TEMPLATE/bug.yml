@@ -1,32 +1,32 @@
 name: Bug
-description: Something broke in game or on the server
-title: "Bug: <short description>"
+description: Что-то сломалось в игре или на сервере
+title: "Bug: <короткое описание>"
 labels: ["type:bug"]
 body:
   - type: input
     id: build
     attributes:
-      label: Build
-      description: Git tag or commit the game or server was running.
+      label: Сборка
+      description: Git tag или commit, на котором работала игра или сервер.
     validations:
       required: true
   - type: dropdown
     id: where
     attributes:
-      label: Where
-      options: [Client, Dedicated server, Singleplayer, Not sure]
+      label: Где
+      options: [Клиент, Выделенный сервер, Одиночная игра, Не уверен]
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce and what happened
+      label: Шаги для воспроизведения и что произошло
     validations:
       required: true
   - type: textarea
     id: logs
     attributes:
-      label: Logs
-      description: Attach `latest.log`, `logs/kubejs/*.log` or the crash report. No log, no fix.
+      label: Логи
+      description: Приложи `latest.log`, `logs/kubejs/*.log` или crash report. Нет лога — нет фикса.
     validations:
       required: true
