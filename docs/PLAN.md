@@ -26,7 +26,7 @@ The team defined three pillars. Every mod, system and issue belongs to one of th
 
 | Phase | Dates | Gate |
 | --- | --- | --- |
-| 1 Design | 14 Dec 2026 – 3 Jan 2027 | Team signs off `DECISIONS.md` and the tier map from start set to green science |
+| 1 Design | 14 Dec 2026 – 3 Jan 2027 | Team signs off the design charter (`docs/CHARTER.md`), `DECISIONS.md` and the tier map from start set to green science |
 | 2 Spikes | 4 – 17 Jan | Research system, offline-mode teams, gun balance and downed/revive each pass on the real Linux server |
 | 3 Build Alpha 1 | 18 Jan – 14 Feb | Every exit criterion passes in a 2-person smoke test |
 | 4 Playtest loop | 15 Feb – 7 Mar (feature freeze from 15 Feb) | Three Saturday playtests (20 Feb, 27 Feb, 6 Mar), then tag `alpha-1` |
@@ -62,7 +62,7 @@ After Alpha 1, each science tier (black, blue, purple, yellow, white) is its own
 - **Board:** GitHub Project with columns Inbox → Ready → In progress → Needs test → Done, plus Later for out-of-scope ideas. At most two issues in progress per person.
 - **Labels:** one pillar or area label per issue (`pillar:economy`, `pillar:progression`, `pillar:war`, `area:foundation`, `area:quality`); `type:design` for design and decision work; priority `P0` crash or data loss, `P1` blocks the milestone, `P2` balance, `P3` polish. The board is grouped by pillar.
 - **Definition of done:** every issue has a "How to test" line written before work starts. An issue reaches Done only after someone other than its author has seen it work on the server.
-- **Milestones:** fixed scope, not sprints. Feature freeze two weeks before each milestone: only fixes and balance numbers after that. If the date is at risk, cut P2 scope first, move the date second.
+- **Milestones:** fixed scope, not sprints. Dates are targets, not hard deadlines. Feature freeze two weeks before each milestone: only fixes and balance numbers after that. If the date is at risk, cut P2 scope first, move the date second.
 - **Weekly rhythm:** Sunday 30-minute call (review the board, each person picks at most two issues); async during the week; Friday merge and deploy to the test server; Saturday 2-hour smoke test or playtest with a 15-minute debrief.
 - **Playtests:** deploy a tag, run the 15-minute smoke test, give players a goal; one note-taker; run `/spark profiler` on lag and copy the log before any restart; QA lead files issues within 24 hours.
 
