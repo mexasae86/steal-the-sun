@@ -62,7 +62,7 @@ After Alpha 1, each science tier (black, blue, purple, yellow, white) is its own
 - **Board:** GitHub Project with columns Inbox → Ready → In progress → Needs test → Done, plus Later for out-of-scope ideas. At most two issues in progress per person.
 - **Labels:** one pillar or area label per issue (`pillar:economy`, `pillar:progression`, `pillar:war`, `area:foundation`, `area:quality`); `type:design` for design and decision work; priority `P0` crash or data loss, `P1` blocks the milestone, `P2` balance, `P3` polish. The board is grouped by pillar.
 - **Definition of done:** every issue has a "How to test" line written before work starts. An issue reaches Done only after someone other than its author has seen it work on the server.
-- **Milestones:** fixed scope, not sprints. Feature freeze two weeks before each milestone: only fixes and balance numbers after that. If the date is at risk, cut P2 scope first, move the date second.
+- **Milestones:** fixed scope, not sprints. Dates are targets, not hard deadlines. Feature freeze two weeks before each milestone: only fixes and balance numbers after that. If the date is at risk, cut P2 scope first, move the date second.
 - **Weekly rhythm:** Sunday 30-minute call (review the board, each person picks at most two issues); async during the week; Friday merge and deploy to the test server; Saturday 2-hour smoke test or playtest with a 15-minute debrief.
 - **Playtests:** deploy a tag, run the 15-minute smoke test, give players a goal; one note-taker; run `/spark profiler` on lag and copy the log before any restart; QA lead files issues within 24 hours.
 
