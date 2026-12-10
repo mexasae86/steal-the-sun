@@ -23,6 +23,7 @@ Everything in the pack serves one of three pillars:
 
 ## For contributors
 
+- Set up Prism Launcher to test the pack: [CONTRIBUTING.md](CONTRIBUTING.md).
 - How we work (board, branches, PRs, deploys): [CLAUDE.md](CLAUDE.md) and [docs/PLAN.md](docs/PLAN.md).
 - What we learned from 0.1 to 0.4, so we don't repeat it: [docs/PITFALLS.md](docs/PITFALLS.md).
 - Old work worth reusing: [docs/REUSE.md](docs/REUSE.md).
