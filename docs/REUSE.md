@@ -1,17 +1,17 @@
-# What to reuse from 0.3 and 0.4
+# Что переиспользовать из 0.3 и 0.4
 
-The rebuild starts empty, but much earlier work is design data and knowledge that still holds. Reuse it as input; don't copy files across wholesale. The 0.4.0 files exist only in Nikita's local GDLauncher instance (`steal-the-sun 0.4.0.zip1`); bring a file in through a PR when an issue needs it.
+Пересборка начинается с пустого места, но многие старые наработки — это данные дизайна и знания, которые по-прежнему верны. Используй их как исходные данные; не копируй файлы целиком. Файлы 0.4.0 есть только в локальном инстансе GDLauncher у Nikita (`steal-the-sun 0.4.0.zip1`); заноси файл через PR, когда он нужен для issue.
 
-| Item | Where it is | Reuse as |
+| Что | Где лежит | Как использовать |
 | --- | --- | --- |
-| Science pack items and textures | This repo, `kubejs/` | As is (already kept) |
-| Research tree v2: Factorio names, tiers, costs, prerequisites (113 researches) | 0.4 instance `kubejs/server_scripts/steal_the_sun_tree.js`, catalogue workbook | Draft tier map, trimmed to coarse gating |
-| Tree generator and leak audit (`audit.py`, `tree.py`, `assign.py`, `emi_gen.py`) | Nikita's `Claude outputs/research-audit/` | Proves no recipe leaks past its tier, if Researchd stays |
-| `RE` single-effect wrapper and the `sts_researchd_sync` mixin mod | 0.4 instance | Required if Researchd stays (see PITFALLS) |
-| Caliber table and armor classes | 0.4 instance `kubejs/startup_scripts/sts_ballistics.js` | Design data for the config-only gun balance |
-| Config review decisions (claim caps, backpacks, ComputerCraft limits, performance) | Project notes, `config-review-0.4.0` | Checklist when configuring the new roster |
-| Nether/End item audit | Project notes | Filter when choosing mods, if they stay closed |
-| Almost Unified ignore lists | 0.4 instance `config/almostunified/` | Starting config, if Almost Unified stays |
-| The 0.3.1 pack: ProgressiveStages tree, FTB Quests chapter, Midgard wood tags | `archive/0.3.1` branch | Reference only |
+| Предметы и текстуры science packs | Это репо, `kubejs/` | Как есть (уже оставлены) |
+| Research tree v2: названия как в Factorio, тиры, стоимости, пререквизиты (113 исследований) | Инстанс 0.4, `kubejs/server_scripts/steal_the_sun_tree.js`, каталог-таблица | Черновик tier map, урезанный до грубого гейтинга |
+| Генератор дерева и leak audit (`audit.py`, `tree.py`, `assign.py`, `emi_gen.py`) | `Claude outputs/research-audit/` у Nikita | Доказывает, что ни один рецепт не утекает за свой тир, если Researchd остается |
+| Обертка одного эффекта `RE` и mixin-мод `sts_researchd_sync` | Инстанс 0.4 | Обязательны, если Researchd остается (см. PITFALLS) |
+| Таблица калибров и классы брони | Инстанс 0.4, `kubejs/startup_scripts/sts_ballistics.js` | Данные дизайна для баланса оружия только конфигом |
+| Решения из ревью конфигов (лимиты приватов, рюкзаки, лимиты ComputerCraft, производительность) | Заметки проекта, `config-review-0.4.0` | Чеклист при настройке нового набора модов |
+| Аудит предметов Nether/End | Заметки проекта | Фильтр при выборе модов, если они останутся закрытыми |
+| Списки игнора Almost Unified | Инстанс 0.4, `config/almostunified/` | Стартовый конфиг, если Almost Unified остается |
+| Пак 0.3.1: дерево ProgressiveStages, глава FTB Quests, теги дерева Midgard | Ветка `archive/0.3.1` | Только как справка |
 
-**Leave behind:** the ~300-mod roster as a baseline, hand-moved per-recipe placements, the TFMG to Power Grid replacement scripts, the patched Aeronautics jar, and any fix that only works around a mod the decisions drop.
+**Оставляем в прошлом:** набор из ~300 модов как базу, перенесенные руками размещения рецептов, скрипты замены TFMG на Power Grid, пропатченный jar Aeronautics и любой фикс, который только обходит мод, от которого решения отказываются.

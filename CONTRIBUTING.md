@@ -1,41 +1,45 @@
-# Contributing: test the pack locally with Prism Launcher
+# Как участвовать: тестируем пак локально через Prism Launcher
 
-This is how to play the pack straight from this repo, so what you test is exactly what is on your branch. It takes about 15 minutes the first time. After that, every launch pulls the latest pack automatically.
+Так можно играть в пак прямо из этого репо, и то, что ты тестируешь, в точности совпадает с твоей веткой. В первый раз это занимает около 15 минут. Дальше каждый запуск сам подтягивает свежую версию пака.
 
-How we work (board, branches, PRs) is in [CLAUDE.md](CLAUDE.md) and [docs/PLAN.md](docs/PLAN.md).
+Как мы работаем (доска, ветки, PR) — в [CLAUDE.md](CLAUDE.md) и [docs/PLAN.md](docs/PLAN.md).
 
-## What you need
+## Язык
 
-| Tool | Why | Get it |
+С 10.12.2026 issues, PR, комментарии и документацию в этом репо пишем **по-русски**. Термины и названия остаются на английском: названия модов, ID предметов и блоков, имена файлов, команды (`packwiz` и т.д.), код, labels вроде `pillar:war`, названия milestones и ники. ID задачи в заголовке issue (`P1:`, `W3:`) и строка "How to test" тоже остаются как есть.
+
+## Что нужно
+
+| Инструмент | Зачем | Где взять |
 |---|---|---|
-| [Prism Launcher](https://prismlauncher.org/) | Runs the game and calls the packwiz installer before each launch | prismlauncher.org |
-| Java 21 | Minecraft 1.21.1 needs it | Let Prism download it (Settings → Java → Auto-detect / Download), or install [Temurin 21](https://adoptium.net/) |
-| [Git](https://git-scm.com/) | To clone the repo | git-scm.com |
-| [packwiz](https://packwiz.infra.link/) | Only if you edit the pack (not needed to just play) | `go install github.com/packwiz/packwiz@latest` or a build from [GitHub Actions](https://github.com/packwiz/packwiz/actions) |
-| [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases) | Prism runs it before launch to sync mods | GitHub releases |
+| [Prism Launcher](https://prismlauncher.org/) | Запускает игру и вызывает установщик packwiz перед каждым запуском | prismlauncher.org |
+| Java 21 | Нужна для Minecraft 1.21.1 | Пусть Prism скачает сам (Settings → Java → Auto-detect / Download) или поставь [Temurin 21](https://adoptium.net/) |
+| [Git](https://git-scm.com/) | Чтобы клонировать репо | git-scm.com |
+| [packwiz](https://packwiz.infra.link/) | Только если ты редактируешь пак (чтобы просто играть, не нужен) | `go install github.com/packwiz/packwiz@latest` или сборка из [GitHub Actions](https://github.com/packwiz/packwiz/actions) |
+| [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases) | Prism запускает его перед стартом, чтобы синхронизировать моды | GitHub releases |
 
-Java on your `PATH` does not matter: Prism uses its own Java per instance. Check the instance's Settings → Java shows a Java 21.
+Java в твоем `PATH` не важна: Prism использует свою Java для каждого инстанса. Проверь, что в Settings → Java инстанса стоит Java 21.
 
-## 1. Clone the repo
+## 1. Клонируй репо
 
 ```powershell
 git clone https://github.com/mexasae86/steal-the-sun.git
 cd steal-the-sun
 ```
 
-Make sure you are on an up-to-date `main` (or your feature branch) with `git pull`. The old 0.3.1 pack lives on `archive/0.3.1`; don't serve that by accident.
+Убедись через `git pull`, что ты на свежем `main` (или на своей ветке задачи). Старый пак 0.3.1 лежит в `archive/0.3.1`; не раздавай его случайно.
 
-## 2. Create the Prism instance
+## 2. Создай инстанс в Prism
 
-1. In Prism: **Add Instance → Vanilla**, version **1.21.1**, name it `Steal The Sun`.
-2. Open the instance's **Version** page → **Install Loader → NeoForge**, and pick the exact version in [`pack.toml`](pack.toml) under `[versions] neoforge` (currently `21.1.233`).
-3. Right-click the instance → **Folder**, open the `minecraft` folder (called `.minecraft` in some versions) and put `packwiz-installer-bootstrap.jar` in it.
-4. Instance **Settings → Custom commands**: tick it, and set **Pre-launch command** to one of the options below.
-5. Instance **Settings → Java**: give it at least 6 GB of memory (8 GB is comfortable).
+1. В Prism: **Add Instance → Vanilla**, версия **1.21.1**, назови `Steal The Sun`.
+2. Открой страницу **Version** инстанса → **Install Loader → NeoForge** и выбери точную версию из [`pack.toml`](pack.toml), раздел `[versions] neoforge` (сейчас `21.1.233`).
+3. Правый клик по инстансу → **Folder**, открой папку `minecraft` (в некоторых версиях `.minecraft`) и положи туда `packwiz-installer-bootstrap.jar`.
+4. **Settings → Custom commands** инстанса: поставь галочку и впиши в **Pre-launch command** один из вариантов ниже.
+5. **Settings → Java** инстанса: дай минимум 6 GB памяти (с 8 GB комфортно).
 
-## 3. Choose where the pack comes from
+## 3. Выбери, откуда берется пак
 
-### Option A: your local repo (for people editing the pack)
+### Вариант A: твое локальное репо (для тех, кто редактирует пак)
 
 Pre-launch command:
 
@@ -43,47 +47,47 @@ Pre-launch command:
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar http://localhost:8080/pack.toml
 ```
 
-Before you launch, serve the pack from the repo folder and leave the window open:
+Перед запуском раздай пак из папки репо и оставь окно открытым:
 
 ```powershell
 packwiz refresh
 packwiz serve
 ```
 
-`packwiz serve` serves whatever folder you run it in. If you have more than one clone, run it in the one that has your current branch checked out. Only one `packwiz serve` can use port 8080 at a time, so stop an old one (Ctrl+C) before starting another.
+`packwiz serve` раздает ту папку, в которой его запустили. Если у тебя несколько клонов, запускай в том, где открыта твоя текущая ветка. Порт 8080 одновременно может занимать только один `packwiz serve`, так что останови старый (Ctrl+C), прежде чем запускать новый.
 
-### Option B: straight from GitHub (for testers, no packwiz needed)
+### Вариант B: прямо с GitHub (для тестеров, packwiz не нужен)
 
-Pre-launch command for `main`:
+Pre-launch command для `main`:
 
 ```
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/mexasae86/steal-the-sun/main/pack.toml
 ```
 
-To test someone's branch, swap `main` for the branch name. GitHub's raw files can be cached for a few minutes after a push, so wait a moment if a fresh change doesn't show up.
+Чтобы проверить чужую ветку, замени `main` на название ветки. Raw-файлы GitHub могут кешироваться несколько минут после push, так что подожди немного, если свежее изменение не появилось.
 
-## 4. Launch and check it worked
+## 4. Запусти и проверь, что все работает
 
-Press **Launch**. A small packwiz window appears and downloads the mods, then the game starts.
+Нажми **Launch**. Появится маленькое окно packwiz, скачает моды, потом запустится игра.
 
-- In the instance folder, `minecraft/packwiz.json` exists and `minecraft/mods/` has the pack's jars.
-- In game, the **Mods** button on the title screen lists the pack's mods (KubeJS and Rhino at minimum).
+- В папке инстанса есть `minecraft/packwiz.json`, а в `minecraft/mods/` лежат jar-файлы пака.
+- В игре кнопка **Mods** на главном экране показывает моды пака (как минимум KubeJS и Rhino).
 
-## Troubleshooting
+## Если что-то не так
 
-| Symptom | Cause and fix |
+| Симптом | Причина и решение |
 |---|---|
-| Game starts with no mods | The installer never finished. Check `packwiz serve` is running and the pre-launch URL is right. In Prism, enable instance **Settings → Miscellaneous → Log pre/post output** (or check the instance log) to see what the installer printed. |
-| "Please go to curseforge.com … and save this file" | A CurseForge mod blocks third-party downloads. Download that file manually into `minecraft/mods/` with the exact name it asks for, then launch again. When adding mods, prefer the Modrinth version to avoid this. |
-| `listen tcp :8080: bind: Only one usage…` | Another `packwiz serve` is already running. Close it (Ctrl+C in its window) or find it in Task Manager as `packwiz.exe`. |
-| Wrong pack version installs | You are serving the wrong clone or branch. Check `version` in the served `pack.toml` at http://localhost:8080/pack.toml. |
-| Index/hash errors | Someone edited a file without `packwiz refresh`. Run it, commit `index.toml`, serve again. |
-| Java version error on launch | Instance **Settings → Java** is pointing at Java 8 or 17. Pick a Java 21 there. |
+| Игра запускается без модов | Установщик не завершился. Проверь, что `packwiz serve` запущен и URL в pre-launch правильный. В Prism включи **Settings → Miscellaneous → Log pre/post output** инстанса (или посмотри лог инстанса), чтобы увидеть, что вывел установщик. |
+| "Please go to curseforge.com … and save this file" | Мод с CurseForge запрещает сторонние загрузки. Скачай этот файл вручную в `minecraft/mods/` с точно тем именем, которое он просит, и запусти снова. При добавлении модов бери версию с Modrinth, чтобы этого избежать. |
+| `listen tcp :8080: bind: Only one usage…` | Уже запущен другой `packwiz serve`. Закрой его (Ctrl+C в его окне) или найди в диспетчере задач как `packwiz.exe`. |
+| Ставится не та версия пака | Ты раздаешь не тот клон или не ту ветку. Проверь `version` в раздаваемом `pack.toml` на http://localhost:8080/pack.toml. |
+| Ошибки index/hash | Кто-то отредактировал файл без `packwiz refresh`. Запусти его, закоммить `index.toml`, раздай снова. |
+| Ошибка версии Java при запуске | **Settings → Java** инстанса указывает на Java 8 или 17. Выбери там Java 21. |
 
-## When you change the pack
+## Когда меняешь пак
 
-- Add mods only with `packwiz modrinth add <slug>` or `packwiz curseforge add <slug>`. Don't hand-write `.pw.toml` files or commit raw jars (exceptions go in [docs/LOCAL-PATCHES.md](docs/LOCAL-PATCHES.md)).
-- After any manual edit to a tracked file, run `packwiz refresh` and commit `index.toml`. CI fails otherwise.
-- Iterate on KubeJS in game with `/kubejs reload` or `/reload` instead of restarting.
-- Never commit `*.zip` exports, and never edit a launcher instance or the live server by hand: the repo is the source of truth.
-- Every PR has a "How to test" line and a line in [CHANGELOG.md](CHANGELOG.md).
+- Моды добавляй только через `packwiz modrinth add <slug>` или `packwiz curseforge add <slug>`. Не пиши `.pw.toml` руками и не коммить raw jars (исключения записываются в [docs/LOCAL-PATCHES.md](docs/LOCAL-PATCHES.md)).
+- После любой ручной правки отслеживаемого файла запусти `packwiz refresh` и закоммить `index.toml`. Иначе CI упадет.
+- KubeJS отлаживай в игре через `/kubejs reload` или `/reload`, а не перезапуском.
+- Никогда не коммить экспорты `*.zip` и никогда не правь руками инстанс лаунчера или живой сервер: источник правды — репо.
+- В каждом PR есть строка "How to test" и строка в [CHANGELOG.md](CHANGELOG.md).

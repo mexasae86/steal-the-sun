@@ -1,80 +1,79 @@
-# Rebuild plan (summary)
+# План пересборки (кратко)
 
-Full plan with rationale: the "Steal the Sun: rebuild plan" doc (ask Nikita for the link). This file is the short version the team works from.
+Полный план с обоснованием — документ "Steal the Sun: rebuild plan" (ссылку спроси у Nikita). Этот файл — короткая версия, по которой работает команда.
 
-## Why 0.4 got stuck
+## Почему 0.4 застрял
 
-- Three copies of the pack (local instance, server, this repo) that didn't match, so "fixed" meant "fixed somewhere".
-- Fixes written but never loaded in game; testing needed manual uploads and two players.
-- About ten large systems started in one month, each touching the others.
-- No milestone with a written scope, so no reason to stop adding.
-- Knowledge lived in AI chats, so only one person could change anything.
+- Три копии пака (локальный инстанс, сервер, это репо), которые не совпадали, так что "исправлено" значило "исправлено где-то".
+- Фиксы писали, но так и не загружали в игре; для теста нужны были ручные загрузки и два игрока.
+- Около десяти больших систем начали за один месяц, и каждая задевала остальные.
+- Не было milestone с записанным объемом работ, поэтому не было причины перестать добавлять.
+- Знания жили в чатах с AI, поэтому что-то менять мог только один человек.
 
-## Pillars
+## Столпы (pillars)
 
-The team defined three pillars. Every mod, system and issue belongs to one of them; foundation and quality work is shared.
+Команда определила три столпа. Каждый мод, система и issue относится к одному из них; работа по foundation и quality общая.
 
-| Pillar | Label | Covers |
+| Столп | Label | Что охватывает |
 | --- | --- | --- |
-| Economy and player interactions | `pillar:economy` | Teams, trade and currency, diplomacy and alliances, territory claims, chat and maps between players |
-| Factorio-style progression and factories | `pillar:progression` | Science packs, research tree, machines, power, materials, automation |
-| War | `pillar:war` | Guns, artillery, armor, wounds, downed and revive, war declarations, raids |
-| Foundation (shared) | `area:foundation` | Repo, CI, deploys, server, performance |
-| Quality (shared) | `area:quality` | Smoke tests, playtests, triage, starter guide |
+| Экономика и взаимодействие игроков | `pillar:economy` | Команды, торговля и валюта, дипломатия и альянсы, приваты территорий, чат и карты между игроками |
+| Прогрессия и фабрики в стиле Factorio | `pillar:progression` | Science packs, дерево исследований, машины, энергия, материалы, автоматизация |
+| Война | `pillar:war` | Оружие, артиллерия, броня, ранения, downed и revive, объявление войны, рейды |
+| Foundation (общее) | `area:foundation` | Репо, CI, деплой, сервер, производительность |
+| Quality (общее) | `area:quality` | Smoke tests, плейтесты, триаж, starter guide |
 
-## Phases
+## Фазы
 
-| Phase | Dates | Gate |
+| Фаза | Даты | Gate |
 | --- | --- | --- |
-| 1 Design | 14 Dec 2026 – 3 Jan 2027 | Team signs off the design charter (`docs/CHARTER.md`), `DECISIONS.md` and the tier map from start set to green science |
-| 2 Spikes | 4 – 17 Jan | Research system, offline-mode teams, gun balance and downed/revive each pass on the real Linux server |
-| 3 Build Alpha 1 | 18 Jan – 14 Feb | Every exit criterion passes in a 2-person smoke test |
-| 4 Playtest loop | 15 Feb – 7 Mar (feature freeze from 15 Feb) | Three Saturday playtests (20 Feb, 27 Feb, 6 Mar), then tag `alpha-1` |
+| 1 Design | 14 дек 2026 – 3 янв 2027 | Команда утверждает design charter (`docs/CHARTER.md`), `DECISIONS.md` и tier map от стартового набора до green science |
+| 2 Spikes | 4 – 17 янв | Система исследований, команды в offline mode, баланс оружия и downed/revive — каждое проходит на настоящем Linux-сервере |
+| 3 Build Alpha 1 | 18 янв – 14 фев | Каждый критерий выхода проходит в smoke test на 2 человек |
+| 4 Playtest loop | 15 фев – 7 мар (feature freeze с 15 фев) | Три субботних плейтеста (20 фев, 27 фев, 6 мар), затем tag `alpha-1` |
 
-After Alpha 1, each science tier (black, blue, purple, yellow, white) is its own milestone of about four weeks with its own playtest.
+После Alpha 1 каждый тир науки (black, blue, purple, yellow, white) — отдельный milestone примерно на четыре недели со своим плейтестом.
 
-## Alpha 1 scope
+## Объем Alpha 1
 
-4–6 players in two teams play three 2-hour sessions on the server, reach green science and fight with Firearms I–II, with no crash or lost world.
+4–6 игроков в двух командах играют три 2-часовые сессии на сервере, доходят до green science и воюют с Firearms I–II, без крашей и потери мира.
 
-- **Economy and interactions:** two teams, territory, and one working way to trade between teams (a currency or a trading post); diplomacy through alliances or truces.
-- **Progression and factories:** start set, red and green research shared per team; the machines and power for those tiers.
-- **War:** Firearms I–II crafted through Create with armor balance; downed and revive; one declared war with a raid.
-- **Shared:** a one-page starter guide.
-- **Out:** black science and above, advanced economy (banks, taxes, markets), aircraft, pollution, map add-ons, new textures.
+- **Экономика и взаимодействие:** две команды, территория и один рабочий способ торговли между командами (валюта или торговый пост); дипломатия через альянсы или перемирия.
+- **Прогрессия и фабрики:** стартовый набор, red и green исследования, общие внутри команды; машины и энергия для этих тиров.
+- **Война:** Firearms I–II крафтятся через Create, с балансом брони; downed и revive; одна объявленная война с рейдом.
+- **Общее:** одностраничный starter guide.
+- **Не входит:** black science и выше, продвинутая экономика (банки, налоги, рынки), авиация, загрязнение, аддоны карт, новые текстуры.
 
-## Exit criteria
+## Критерии выхода
 
-| Area | Criterion |
+| Область | Критерий |
 | --- | --- |
-| Build | Server files match the `alpha-1` tag |
-| Startup | 0 KubeJS errors; 0 recipe parse errors except listed known ones |
-| Login | In the world within 60 s with 6 players online |
-| Performance | TPS ≥ 18 with 6 players for 30 minutes (`/spark tps`, one saved profiler report) |
-| Progression | Spawn to green science in survival using only the recipe viewer and the guide; no later-tier recipe craftable |
-| Teams | Research shared within a team and separate between teams, after relogs, in offline mode |
-| Economy | Two teams complete a trade through the in-game trade system |
-| Combat | Every Firearms I–II gun damages a player; armor works as the caliber table says; revive works |
-| Stability | Three 2-hour sessions with no crash, rollback or lost items |
+| Сборка | Файлы сервера совпадают с tag `alpha-1` |
+| Запуск | 0 ошибок KubeJS; 0 ошибок парсинга рецептов, кроме перечисленных известных |
+| Вход | В мире за 60 s при 6 игроках онлайн |
+| Производительность | TPS ≥ 18 с 6 игроками в течение 30 минут (`/spark tps`, один сохраненный отчет профайлера) |
+| Прогрессия | От спавна до green science в выживании только с помощью просмотрщика рецептов и гайда; ни один рецепт более позднего тира не крафтится |
+| Команды | Исследования общие внутри команды и раздельные между командами, после перезаходов, в offline mode |
+| Экономика | Две команды совершают сделку через внутриигровую систему торговли |
+| Бой | Каждое оружие Firearms I–II наносит урон игроку; броня работает по таблице калибров; revive работает |
+| Стабильность | Три 2-часовые сессии без крашей, откатов и потери предметов |
 
-## How we work
+## Как мы работаем
 
-- **Board:** GitHub Project with columns Inbox → Ready → In progress → Needs test → Done, plus Later for out-of-scope ideas. At most two issues in progress per person.
-- **Labels:** one pillar or area label per issue (`pillar:economy`, `pillar:progression`, `pillar:war`, `area:foundation`, `area:quality`); `type:design` for design and decision work; priority `P0` crash or data loss, `P1` blocks the milestone, `P2` balance, `P3` polish. The board is grouped by pillar.
-- **Definition of done:** every issue has a "How to test" line written before work starts. An issue reaches Done only after someone other than its author has seen it work on the server.
-- **Milestones:** fixed scope, not sprints. Dates are targets, not hard deadlines. Feature freeze two weeks before each milestone: only fixes and balance numbers after that. If the date is at risk, cut P2 scope first, move the date second.
-- **Weekly rhythm:** Sunday 30-minute call (review the board, each person picks at most two issues); async during the week; Friday merge and deploy to the test server; Saturday 2-hour smoke test or playtest with a 15-minute debrief.
-- **Playtests:** deploy a tag, run the 15-minute smoke test, give players a goal; one note-taker; run `/spark profiler` on lag and copy the log before any restart; QA lead files issues within 24 hours.
+- **Доска:** GitHub Project с колонками Inbox → Ready → In progress → Needs test → Done, плюс Later для идей вне объема. Не больше двух issues в работе на человека.
+- **Labels:** один label столпа или области на issue (`pillar:economy`, `pillar:progression`, `pillar:war`, `area:foundation`, `area:quality`); `type:design` для дизайна и решений; приоритет `P0` краш или потеря данных, `P1` блокирует milestone, `P2` баланс, `P3` полировка. Доска сгруппирована по столпам.
+- **Критерий готовности:** у каждого issue есть строка "How to test", написанная до начала работы. Issue попадает в Done только после того, как кто-то кроме автора увидел, что это работает на сервере.
+- **Milestones:** фиксированный объем, не спринты. Даты — ориентиры, а не жесткие дедлайны. Feature freeze за две недели до каждого milestone: после него только фиксы и цифры баланса. Если дата под угрозой, сначала режем объем P2, и только потом двигаем дату.
+- **Недельный ритм:** воскресный 30-минутный созвон (смотрим доску, каждый берет не больше двух issues); в течение недели асинхронно; в пятницу merge и деплой на тестовый сервер; в субботу 2-часовой smoke test или плейтест с 15-минутным разбором.
+- **Плейтесты:** задеплоить tag, прогнать 15-минутный smoke test, дать игрокам цель; один человек ведет заметки; при лагах запустить `/spark profiler` и скопировать лог перед любым рестартом; QA lead заводит issues в течение 24 часов.
 
-## Roles (draft, to be confirmed)
+## Роли
 
-One owner per pillar, who decides inside it and keeps its issues moving. With three people, each also holds one shared role.
+Nikita занимается дизайном и пишет спеки; mexas и Aizen делают и документируют. Правила "решаешь внутри своего столпа" нет: строители решают, *как* делать внутри спеки, а любое изменение того, *что* написано в спеке, требует OK от Nikita в issue.
 
-| Role | Owns |
-| --- | --- |
-| Economy and interactions owner | `pillar:economy`, decisions 2 (accounts), 10, 11 |
-| Progression owner | `pillar:progression`, decisions 4–7, the tier map and leak audit |
-| War owner | `pillar:war`, decisions 8, 9, TTK targets |
-| Design lead (one of the three) | Scope calls across pillars, `DECISIONS.md`, decisions 1, 3, 12 |
-| Integrator (shared) | Merges to `main`, deploys, `area:foundation` |
-| QA lead (shared) | Smoke tests, playtests, triage, `area:quality` |
+Две роли строителей ниже — стартовое разделение: mexas и Aizen каждый выбирают одну в #82 до kickoff-созвона.
+
+| Кто | Роль | Отвечает за |
+| --- | --- | --- |
+| Nikita | Design lead | Вся работа `type:design`: важный теоретический дизайн, например дерево исследований и квестов (P1, #83), бой (W1), фракции и экономика (E1, E2), список модов Alpha 1 (F1), `DECISIONS.md` и charter. Превращает дизайн в подробные спеки задач со строкой "How to test" и проверяет сделанную работу на соответствие спеке. |
+| mexas | Строитель: война, foundation, территория; integrator и QA lead | Делает задачи по войне, foundation и территории вместе с документацией; мержит в `main`, деплоит, ведет сервер, smoke tests и плейтесты, playtest kit (Q2). |
+| Aizen | Строитель: прогрессия и торговля | Делает задачи по прогрессии и торговому циклу вместе с документацией; предлагает электричество, материалы и просмотрщик рецептов (P2), а решает Nikita; starter guide (Q3). |

@@ -1,18 +1,18 @@
-## What
+## Что сделано
 
 Closes #
 
-## Pillar or area
+## Столп или область
 
-<!-- Economy and interactions / Progression and factories / War / Foundation / Quality -->
+<!-- Экономика и взаимодействие / Прогрессия и фабрики / Война / Foundation / Quality -->
 
-## How it was tested
+## Как проверено
 
-<!-- Local client, local server or test server, and what you saw. Matches the issue's "How to test". -->
+<!-- Локальный клиент, локальный сервер или тестовый сервер, и что ты увидел. Должно совпадать с "How to test" из issue. -->
 
-## Checklist
+## Чеклист
 
-- [ ] `packwiz refresh` run and `index.toml` committed
-- [ ] No new errors in `logs/kubejs/*.log` or `latest.log`
-- [ ] One line added to `CHANGELOG.md`
-- [ ] New mods are in `docs/DECISIONS.md` or the Alpha 1 mod list; raw jars are in `docs/LOCAL-PATCHES.md`
+- [ ] `packwiz refresh` запущен, `index.toml` закоммичен
+- [ ] Нет новых ошибок в `logs/kubejs/*.log` и `latest.log`
+- [ ] Добавлена одна строка в `CHANGELOG.md`
+- [ ] Новые моды есть в `docs/DECISIONS.md` или в списке модов Alpha 1; raw jars записаны в `docs/LOCAL-PATCHES.md`

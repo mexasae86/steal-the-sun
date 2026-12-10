@@ -1,7 +1,7 @@
 # Server overrides
 
-Files here are copied over the server's files on deploy, after the pack is installed. Use it for values that differ between clients and the dedicated server, for example `server.properties` or a server-only config value.
+Файлы отсюда при деплое копируются поверх файлов сервера, после установки пака. Используй эту папку для значений, которые различаются у клиентов и на выделенном сервере, например `server.properties` или серверное значение в конфиге.
 
-Mirror the server's folder layout: `server-overrides/config/<file>` replaces `config/<file>` on the server.
+Повторяй структуру папок сервера: `server-overrides/config/<file>` заменяет `config/<file>` на сервере.
 
-Never put secrets (RCON passwords, tokens) here. The repo is public.
+Никогда не клади сюда секреты (пароли RCON, токены). Репо публичное.

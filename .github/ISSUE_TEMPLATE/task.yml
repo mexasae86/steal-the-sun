@@ -1,31 +1,31 @@
 name: Task
-description: A piece of work from the backlog (design, content, config, script)
-title: "<ID>: <short task>"
+description: Задача из бэклога (дизайн, контент, конфиг, скрипт)
+title: "<ID>: <короткая задача>"
 body:
   - type: dropdown
     id: pillar
     attributes:
-      label: Pillar or area
+      label: Столп или область
       options:
-        - Economy and player interactions
-        - Progression and factories
-        - War
-        - Foundation (shared)
-        - Quality (shared)
+        - Экономика и взаимодействие игроков
+        - Прогрессия и фабрики
+        - Война
+        - Foundation (общее)
+        - Quality (общее)
     validations:
       required: true
   - type: textarea
     id: what
     attributes:
-      label: What and why
-      description: What changes, and which pillar or milestone needs it.
+      label: Что и зачем
+      description: Что меняется и какому столпу или milestone это нужно.
     validations:
       required: true
   - type: textarea
     id: test
     attributes:
-      label: How to test (definition of done)
-      description: Who checks it, where (local client, local server, test server), and what they should see. Write this before starting work.
-      placeholder: "On the test server, a second player crafts X after researching Y; it is not craftable before."
+      label: How to test (критерий готовности)
+      description: Кто проверяет, где (локальный клиент, локальный сервер, тестовый сервер) и что должен увидеть. Пиши это до начала работы.
+      placeholder: "На тестовом сервере второй игрок крафтит X после исследования Y; до исследования скрафтить нельзя."
     validations:
       required: true

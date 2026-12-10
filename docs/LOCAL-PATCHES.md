@@ -1,8 +1,8 @@
-# Local patches and raw jars
+# Локальные патчи и raw jars
 
-Every file in the pack that is not a normal packwiz-managed download is listed here: why it exists, where it came from, and how to rebuild it after an update.
+Здесь перечислен каждый файл пака, который не является обычной загрузкой под управлением packwiz: зачем он нужен, откуда взялся и как пересобрать его после обновления.
 
-None yet. Keep it that way if possible.
+Пока ничего. По возможности пусть так и остается.
 
-| File | Why | Source / how to rebuild | Added in |
+| Файл | Зачем | Источник / как пересобрать | Добавлен в |
 | --- | --- | --- | --- |
