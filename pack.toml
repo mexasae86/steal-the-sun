@@ -1,11 +1,11 @@
 name = "steal-the-sun"
-version = "0.3.1"
+version = "0.1.0-dev"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6448ba2a063ebe8a353056e42aa7a56858333a8ff5ed10d0a1bdcd19238e3e31"
+hash = "4c1c4abb5c4e8b80d88e1e85c7340e31e1ca67740ff288fdbfe6595c51821d85"
 
 [versions]
 minecraft = "1.21.1"
