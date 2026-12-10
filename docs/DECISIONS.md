@@ -1,5 +1,7 @@
 # Decisions to re-weigh
 
+These rows follow from the design charter (what the game is: core loop, end goal, seasons, teams, war rules). Before the kickoff call, everyone votes on the charter points and on these rows in [issue #82](https://github.com/mexasae86/steal-the-sun/issues/82); the agreed charter goes into `docs/CHARTER.md`.
+
 The three pillars are economy and player interactions, Factorio-style progression and factories, and war. Each option is scored 1–5 on four criteria: serves a pillar (counts double), multiplayer safety on an offline-mode Linux server (a low score rules the option out), maintenance cost, and test cost. Decide in order: later rows depend on earlier ones. Record the choice and date in the last column; change a row only through a PR.
 
 | # | Pillar | Decision | Options | What decides it | Starting recommendation | Decided |

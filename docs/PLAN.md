@@ -26,7 +26,7 @@ The team defined three pillars. Every mod, system and issue belongs to one of th
 
 | Phase | Dates | Gate |
 | --- | --- | --- |
-| 1 Design | 14 Dec 2026 – 3 Jan 2027 | Team signs off `DECISIONS.md` and the tier map from start set to green science |
+| 1 Design | 14 Dec 2026 – 3 Jan 2027 | Team signs off the design charter (`docs/CHARTER.md`), `DECISIONS.md` and the tier map from start set to green science |
 | 2 Spikes | 4 – 17 Jan | Research system, offline-mode teams, gun balance and downed/revive each pass on the real Linux server |
 | 3 Build Alpha 1 | 18 Jan – 14 Feb | Every exit criterion passes in a 2-person smoke test |
 | 4 Playtest loop | 15 Feb – 7 Mar (feature freeze from 15 Feb) | Three Saturday playtests (20 Feb, 27 Feb, 6 Mar), then tag `alpha-1` |
