@@ -1,0 +1,8 @@
+# Repo-only files: never shipped to players or the server
+.github/
+docs/
+server-overrides/
+README.md
+LICENSE
+CLAUDE.md
+CHANGELOG.md

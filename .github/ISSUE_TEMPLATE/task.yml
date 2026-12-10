@@ -1,0 +1,31 @@
+name: Task
+description: A piece of work from the backlog (design, content, config, script)
+title: "<ID>: <short task>"
+body:
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: Pillar or area
+      options:
+        - Economy and player interactions
+        - Progression and factories
+        - War
+        - Foundation (shared)
+        - Quality (shared)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+      description: What changes, and which pillar or milestone needs it.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: How to test (definition of done)
+      description: Who checks it, where (local client, local server, test server), and what they should see. Write this before starting work.
+      placeholder: "On the test server, a second player crafts X after researching Y; it is not craftable before."
+    validations:
+      required: true
