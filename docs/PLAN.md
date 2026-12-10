@@ -66,15 +66,12 @@ After Alpha 1, each science tier (black, blue, purple, yellow, white) is its own
 - **Weekly rhythm:** Sunday 30-minute call (review the board, each person picks at most two issues); async during the week; Friday merge and deploy to the test server; Saturday 2-hour smoke test or playtest with a 15-minute debrief.
 - **Playtests:** deploy a tag, run the 15-minute smoke test, give players a goal; one note-taker; run `/spark profiler` on lag and copy the log before any restart; QA lead files issues within 24 hours.
 
-## Roles (draft, to be confirmed)
+## Roles
 
-One owner per pillar, who decides inside it and keeps its issues moving. With three people, each also holds one shared role.
+Nikita designs and specs; mexas and Aizen build and document. There is no "decide inside your pillar" rule: builders decide *how* inside a spec, and any change to *what* a spec says needs Nikita's OK on the issue.
 
-| Role | Owns |
-| --- | --- |
-| Economy and interactions owner | `pillar:economy`, decisions 2 (accounts), 10, 11 |
-| Progression owner | `pillar:progression`, decisions 4–7, the tier map and leak audit |
-| War owner | `pillar:war`, decisions 8, 9, TTK targets |
-| Design lead (one of the three) | Scope calls across pillars, `DECISIONS.md`, decisions 1, 3, 12 |
-| Integrator (shared) | Merges to `main`, deploys, `area:foundation` |
-| QA lead (shared) | Smoke tests, playtests, triage, `area:quality` |
+| Person | Role | Owns |
+| --- | --- | --- |
+| Nikita | Design lead | All `type:design` work: high-impact theoretical design such as the research and quest tree (P1, #83), combat (W1), factions and economy (E1, E2), the Alpha 1 mod list (F1), `DECISIONS.md` and the charter. Turns designs into detailed task specs with a "How to test" line, and reviews built work against the spec. |
+| mexas | Builder: war, foundation, territory; integrator and QA lead | Implements war, foundation and territory tasks with their docs; merges to `main`, deploys, runs the server, smoke tests and playtests, playtest kit (Q2). |
+| Aizen | Builder: progression and trade | Implements progression and trade loop tasks with their docs; proposes electricity, materials and recipe viewer (P2) for Nikita to decide; starter guide (Q3). |
