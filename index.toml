@@ -118,7 +118,7 @@ hash = "32316ed66809be5e59f9a49ea9e29609ec3f87c41580b4bb67a91c8d6f4a15c9"
 
 [[files]]
 file = "kubejs/startup_scripts/science_packs.js"
-hash = "09ad2d30dc9065b7fa1d7af84c2bf86357bc0d95a883ab23264346c0e8d44485"
+hash = "2e6b780f5b48894c26f36cab04a24cd6d9b7adb923e52237ac91cb7d77c54d68"
 
 [[files]]
 file = "mods/kubejs.pw.toml"
