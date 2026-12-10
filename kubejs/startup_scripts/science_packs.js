@@ -42,6 +42,9 @@ StartupEvents.registry('item', event => {
     .maxStackSize(64)
 
   // --- Sequenced assembly transitional items ---
+  // The 'create:sequenced_assembly' item type comes from KubeJS Create, so skip these until Create is in the pack.
+  if (!Platform.isLoaded('kubejs_create')) return
+
   event.create('steal-the-sun:incomplete_green_science', 'create:sequenced_assembly')
     .displayName('Incomplete Green Science Pack')
 
