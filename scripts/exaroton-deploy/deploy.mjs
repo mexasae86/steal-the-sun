@@ -14,7 +14,7 @@
 
 import { createHash } from 'node:crypto';
 import { createReadStream } from 'node:fs';
-import { readdir, stat } from 'node:fs/promises';
+import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 
@@ -107,7 +107,25 @@ async function ensureDir(server, dir, known) {
   known.add(dir);
 }
 
-export async function applyPlan(server, local, remote, plan) {
+// Загрузка файла через PUT с Buffer. File.upload() из npm `exaroton` 2.2.0 шлет stream
+// без `duplex: 'half'` и падает в Node 22 ("duplex option is required when sending a body").
+export function makeUploader(serverId, token) {
+  return async (rel, abs) => {
+    const url = `https://api.exaroton.com/v1/servers/${serverId}/files/data/${rel.replace(/[^/]+/g, encodeURIComponent)}`;
+    const res = await fetch(url, {
+      method: 'PUT',
+      headers: { authorization: `Bearer ${token}`, 'content-type': 'application/octet-stream', 'user-agent': 'steal-the-sun-deploy' },
+      body: await readFile(abs),
+    });
+    if (!res.ok) {
+      let msg = `HTTP ${res.status}`;
+      try { msg = (await res.json()).error || msg; } catch {}
+      throw Object.assign(new Error(msg), { statusCode: res.status });
+    }
+  };
+}
+
+export async function applyPlan(server, local, remote, plan, upload = (rel, abs) => server.getFile(rel).upload(abs)) {
   const manifest = { ...remote.manifest };
   const dirs = new Set();
   const saveManifest = () => server.getFile(MANIFEST_PATH).putContent(
@@ -123,7 +141,7 @@ export async function applyPlan(server, local, remote, plan) {
       const f = local.get(rel);
       console.log(`  + ${rel} (${(f.size / 1048576).toFixed(2)} MB)`);
       await ensureDir(server, path.posix.dirname(rel), dirs);
-      await withRetry(`upload ${rel}`, () => server.getFile(rel).upload(f.abs));
+      await withRetry(`upload ${rel}`, () => upload(rel, f.abs));
       const info = await server.getFile(rel).getInfo();
       if (info.size !== f.size) throw new Error(`${rel}: на сервере ${info.size} байт, локально ${f.size}`);
       manifest[rel] = f.sha256;
@@ -166,7 +184,7 @@ async function main() {
     return;
   }
   try {
-    await applyPlan(server, local, remote, plan);
+    await applyPlan(server, local, remote, plan, makeUploader(serverId, token));
   } catch (e) {
     const now = await server.get().catch(() => null);
     if (now && !now.hasStatus(stopped)) {

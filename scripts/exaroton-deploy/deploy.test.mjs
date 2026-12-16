@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { scanLocal, makePlan, readRemote, applyPlan, MANIFEST_PATH } from './deploy.mjs';
+import { createServer } from 'node:http';
+import { scanLocal, makePlan, readRemote, applyPlan, makeUploader, MANIFEST_PATH } from './deploy.mjs';
 
 // Сервер в памяти с тем же интерфейсом, что у File из npm `exaroton`.
 function fakeServer(files = {}) {
@@ -88,4 +89,20 @@ test('jar, удаленный из mods/ руками, заливается сн
   remote = await readRemote(server);
   assert.deepEqual(makePlan(local, remote).upload, ['mods/a.jar']);
   assert.deepEqual(makePlan(local, remote, true).upload, ['config/c.toml', 'mods/a.jar']);
+});
+
+test('makeUploader: PUT с Buffer, путь с пробелами и +, без ошибки duplex', async () => {
+  const got = [];
+  const srv = createServer((req, res) => {
+    const chunks = []; req.on('data', (c) => chunks.push(c));
+    req.on('end', () => { got.push({ method: req.method, url: req.url, auth: req.headers.authorization, body: Buffer.concat(chunks).toString() }); res.end('{"success":true}'); });
+  });
+  await new Promise((r) => srv.listen(0, r));
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = (url, opts) => realFetch(url.replace('https://api.exaroton.com', `http://127.0.0.1:${srv.address().port}`), opts);
+  try {
+    const dir = await build({ 'mods/Create Encased+1.jar': 'JAR' });
+    await makeUploader('SID', 'TOK')('mods/Create Encased+1.jar', path.join(dir, 'mods/Create Encased+1.jar'));
+  } finally { globalThis.fetch = realFetch; srv.close(); }
+  assert.deepEqual(got, [{ method: 'PUT', url: '/v1/servers/SID/files/data/mods/Create%20Encased%2B1.jar', auth: 'Bearer TOK', body: 'JAR' }]);
 });
