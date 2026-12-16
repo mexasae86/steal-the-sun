@@ -18,6 +18,7 @@ Steal the Sun — модпак для Minecraft 1.21.1 / NeoForge под упр�
 - `kubejs/startup_scripts/`, `server_scripts/`, `client_scripts/`, `assets/`, `data/`: контент KubeJS. `science_packs.js` регистрирует семь предметов `steal-the-sun:*_science`.
 - `server-overrides/`: файлы, которые получает только выделенный сервер (см. его README). Не входят в индекс packwiz.
 - `docs/`: план, решения, грабли, список переиспользования, локальные патчи. Не входят в индекс packwiz.
+- `scripts/exaroton-deploy/`: скрипт деплоя на exaroton через API (см. `docs/DEPLOY.md`). Не входит в индекс packwiz.
 - `.packwizignore`: файлы только для репо, которые packwiz не должен раздавать.
 
 ## Правила
@@ -27,7 +28,7 @@ Steal the Sun — модпак для Minecraft 1.21.1 / NeoForge под упр�
 3. После любого изменения файлов запусти `packwiz refresh` и закоммить `index.toml`. CI падает, если `packwiz refresh` оставляет diff.
 4. Моды добавляй только через `packwiz modrinth add <slug>` или `packwiz curseforge add <slug>`. Никогда не пиши `.pw.toml` руками. Каждому новому моду нужна принятая строка в `docs/DECISIONS.md` или в списке модов Alpha 1 и обоснование в PR.
 5. Raw jars (не под управлением packwiz) требуют OK от design lead и записи в `docs/LOCAL-PATCHES.md`, плюс ручную запись в `index.toml`.
-6. Никто не правит файлы на сервере руками. Значения только для сервера лежат в `server-overrides/`; сервер деплоится из коммита с tag.
+6. Никто не правит файлы на сервере руками. Значения только для сервера лежат в `server-overrides/`; сервер деплоится из коммита с tag через workflow `Deploy to exaroton` (`docs/DEPLOY.md`).
 7. Каждый PR добавляет строку в `CHANGELOG.md` и пишет, как он проверен (локальный клиент, локальный сервер или тестовый сервер).
 8. Правила дизайна для всего контента: никаких зачарований; зелья только из белого списка; ничего, что перемещает предметы без физического соединения (никаких ender chests и беспроводной передачи предметов).
 

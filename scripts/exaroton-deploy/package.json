@@ -1,0 +1,9 @@
+{
+  "name": "steal-the-sun-exaroton-deploy",
+  "private": true,
+  "type": "module",
+  "description": "Деплой серверного пака на exaroton через API",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "exaroton": "2.2.0" }
+}
