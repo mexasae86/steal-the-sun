@@ -1,0 +1,86 @@
+name: Deploy to exaroton
+
+# Деплой пака на сервер exaroton через API. Подробности: docs/DEPLOY.md.
+# - Push tag v* (например, v0.1.0): настоящий деплой этого tag.
+# - Вручную (Actions → Deploy to exaroton → Run workflow): по умолчанию dry run, только план.
+# Сервер должен быть выключен. Workflow его не запускает и не останавливает.
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'Tag или ветка для деплоя'
+        required: true
+        default: 'main'
+      dry_run:
+        description: 'Только показать план, ничего не менять'
+        type: boolean
+        default: true
+      force:
+        description: 'Залить все файлы заново (если на сервере правили руками)'
+        type: boolean
+        default: false
+
+concurrency:
+  group: deploy-exaroton
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      EXAROTON_TOKEN: ${{ secrets.EXAROTON_TOKEN }}
+      EXAROTON_SERVER_ID: ${{ vars.EXAROTON_SERVER_ID || 'nfPjQkVwPf7wdgvr' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref || github.ref }}
+
+      - name: Check secret
+        run: |
+          if [ -z "$EXAROTON_TOKEN" ]; then
+            echo "::error::Нет секрета EXAROTON_TOKEN. См. docs/DEPLOY.md, раздел «Настройка один раз»."
+            exit 1
+          fi
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@latest
+
+      - name: Build server pack
+        run: |
+          ~/go/bin/packwiz serve --port 8080 &
+          for i in $(seq 1 30); do curl -sf http://localhost:8080/pack.toml >/dev/null && break; sleep 1; done
+          mkdir -p build/server && cd build/server
+          curl -sfL -o packwiz-installer-bootstrap.jar \
+            https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
+          curl -sfL -o packwiz-installer.jar \
+            https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar
+          java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -g -s server http://localhost:8080/pack.toml
+
+      - name: Apply server-overrides
+        run: rsync -a --exclude README.md server-overrides/ build/server/
+
+      - name: Deploy
+        working-directory: scripts/exaroton-deploy
+        run: |
+          npm ci --no-audit --no-fund
+          args="--dir ../../build/server"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then args="$args --dry-run"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then args="$args --force"; fi
+          node deploy.mjs $args
