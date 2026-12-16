@@ -106,3 +106,14 @@ test('makeUploader: PUT с Buffer, путь с пробелами и +, без �
   } finally { globalThis.fetch = realFetch; srv.close(); }
   assert.deepEqual(got, [{ method: 'PUT', url: '/v1/servers/SID/files/data/mods/Create%20Encased%2B1.jar', auth: 'Bearer TOK', body: 'JAR' }]);
 });
+
+test('старые скрипты KubeJS удаляются, kubejs/config не трогается', async () => {
+  const server = fakeServer({ kubejs: 'DIR', 'kubejs/startup_scripts': 'DIR', 'kubejs/startup_scripts/tacz_gun_parts.js': Buffer.from('old'),
+    'kubejs/config': 'DIR', 'kubejs/config/common.properties': Buffer.from('c') });
+  const dir = await build({ 'kubejs/startup_scripts/science_packs.js': 'new' });
+  const local = await scanLocal(dir); const remote = await readRemote(server);
+  const plan = makePlan(local, remote);
+  assert.deepEqual(plan, { upload: ['kubejs/startup_scripts/science_packs.js'], delete: ['kubejs/startup_scripts/tacz_gun_parts.js'] });
+  await applyPlan(server, local, remote, plan);
+  assert.ok(server.fs.has('kubejs/config/common.properties'));
+});
