@@ -8,7 +8,7 @@
 // - На сервере лежит манифест MANIFEST_PATH: sha256 каждого файла, который залил этот скрипт.
 // - Заливаются файлы, у которых hash отличается от манифеста или которых нет на сервере.
 // - Удаляются файлы из манифеста, которых больше нет в сборке.
-// - Папки из OWNED_DIRS (mods/) целиком принадлежат паку: лишние файлы в них удаляются,
+// - Папки из OWNED_DIRS (mods/ и папки скриптов KubeJS) целиком принадлежат паку: лишние файлы в них удаляются,
 //   даже если их залили руками. Остальные папки (world/, logs/ и т.д.) не трогаются.
 // - Сервер должен быть выключен. Скрипт никогда его не запускает.
 
@@ -19,7 +19,17 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 
 export const MANIFEST_PATH = '.steal-the-sun-deploy.json';
-export const OWNED_DIRS = ['mods'];
+// Папки, которые целиком принадлежат паку: все, чего нет в паке, удаляется.
+// Папки скриптов KubeJS тоже: старые скрипты 0.4 на сервере роняли запуск.
+// kubejs/config и kubejs/exported не трогаем: их пишет сам KubeJS.
+export const OWNED_DIRS = [
+  'mods',
+  'kubejs/startup_scripts',
+  'kubejs/server_scripts',
+  'kubejs/client_scripts',
+  'kubejs/assets',
+  'kubejs/data',
+];
 // Файлы packwiz-installer, которые не нужны на сервере.
 export const SKIP_FILES = new Set(['packwiz-installer.jar', 'packwiz-installer-bootstrap.jar', 'packwiz.json']);
 
