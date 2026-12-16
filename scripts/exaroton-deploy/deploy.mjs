@@ -130,7 +130,8 @@ export async function applyPlan(server, local, remote, plan) {
     }
   } finally {
     // Пишем манифест даже после ошибки: следующий запуск продолжит с того же места.
-    await saveManifest();
+    try { await saveManifest(); }
+    catch (e) { console.warn(`  манифест не сохранен: ${e.message}`); }
   }
 }
 
@@ -147,7 +148,9 @@ async function main() {
   client.setUserAgent('steal-the-sun-deploy');
   const server = await client.server(serverId).get();
   console.log(`Сервер: ${server.name} (${server.address}), статус ${server.status}`);
-  if (!values['dry-run'] && !server.hasStatus(server.STATUS.OFFLINE)) {
+  // CRASHED тоже значит, что сервер не работает и файлы доступны.
+  const stopped = [server.STATUS.OFFLINE, server.STATUS.CRASHED];
+  if (!values['dry-run'] && !server.hasStatus(stopped)) {
     console.error('Сервер не выключен. Останови его в панели и запусти деплой снова.');
     process.exit(1);
   }
@@ -162,8 +165,17 @@ async function main() {
     console.log('Dry run: на сервере ничего не изменено.');
     return;
   }
-  await applyPlan(server, local, remote, plan);
-  console.log('Готово.');
+  try {
+    await applyPlan(server, local, remote, plan);
+  } catch (e) {
+    const now = await server.get().catch(() => null);
+    if (now && !now.hasStatus(stopped)) {
+      console.error('Сервер запустили во время деплоя, и он закрыл доступ к файлам. Деплой прерван на середине.');
+      console.error('Останови сервер (не запускай снова) и запусти деплой еще раз: он продолжит с того же места.');
+    }
+    throw e;
+  }
+  console.log('Готово. Теперь можно запускать сервер.');
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
