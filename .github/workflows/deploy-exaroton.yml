@@ -66,7 +66,8 @@ jobs:
         run: |
           ~/go/bin/packwiz serve --port 8080 &
           for i in $(seq 1 30); do curl -sf http://localhost:8080/pack.toml >/dev/null && break; sleep 1; done
-          mkdir -p build/server && cd build/server
+          # Собираем вне репо: иначе packwiz serve проиндексирует скачанные jar и они попадут в пак.
+          mkdir -p "$RUNNER_TEMP/server" && cd "$RUNNER_TEMP/server"
           curl -sfL -o packwiz-installer-bootstrap.jar \
             https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
           curl -sfL -o packwiz-installer.jar \
@@ -74,13 +75,13 @@ jobs:
           java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -g -s server http://localhost:8080/pack.toml
 
       - name: Apply server-overrides
-        run: rsync -a --exclude README.md server-overrides/ build/server/
+        run: rsync -a --exclude README.md server-overrides/ "$RUNNER_TEMP/server/"
 
       - name: Deploy
         working-directory: scripts/exaroton-deploy
         run: |
           npm ci --no-audit --no-fund
-          args="--dir ../../build/server"
+          args="--dir $RUNNER_TEMP/server"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then args="$args --dry-run"; fi
           if [ "${{ inputs.force }}" = "true" ]; then args="$args --force"; fi
           node deploy.mjs $args
