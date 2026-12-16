@@ -9,7 +9,7 @@
 1. Тот, у кого есть доступ к серверу с правом `Files`, создает API key: [exaroton.com/account/api-keys](https://exaroton.com/account/api-keys/) → Add. Лучше Limited access: только сервер `stealthesunsmp`, разрешения `Files` и чтение статуса сервера. Без срока действия или с длинным сроком.
 2. Репо → Settings → Secrets and variables → Actions → New repository secret: имя `EXAROTON_TOKEN`, значение = ключ. Ключ никуда больше не вставлять: ни в чат, ни в файлы репо.
 3. (Необязательно) Variable `EXAROTON_SERVER_ID`, если сервер сменится. По умолчанию `nfPjQkVwPf7wdgvr` (`stealthesunsmp`).
-4. В панели exaroton → Software выбрать NeoForge той же версии, что в `pack.toml` (`[versions] neoforge`). Версию NeoForge workflow не меняет.
+4. В панели exaroton → Software → NeoForge выбрать `1.21.1 (268)`, то есть NeoForge 21.1.268. Эта же версия стоит в `pack.toml` (`[versions] neoforge`). exaroton дает только последний билд для 1.21.1, поэтому пак держим на той версии, что есть в панели. Версию NeoForge workflow не меняет.
 
 ## Как задеплоить
 
