@@ -122,15 +122,15 @@
 | --- | --- | --- | --- | --- | --- |
 | TACZ (unofficial NeoForge port) | 0.3, 0.4 | war | Основа оружия |  | `кандидат` |
 | TaCZ Pack Upgrader | 0.3, 0.4 | lib | Нужен TACZ |  | `по родителю` |
-| Elite x Quality Guns | 0.4 | war | Пак оружия | `D3` (часть) | `кандидат` |
+| Elite x Quality Guns | 0.4 | war | Пак оружия; в Alpha 1 только дефолтный пак TACZ (`docs/COMBAT.md`) | `D3` (часть) | `нет` |
 | TACZ Guns Lights addon, TaCZ Addon, TaCZ C, TaCZ Tweaks | 0.4 | war | Аддоны TACZ | `D8` | `кандидат` |
 | TaCZ Mechanics | 0.3, 0.4 | war | Механики оружия | `D8` | `кандидат` |
 | Create: Immersive TACZ Integration | 0.3, 0.4 | war | Крафт оружия через Create |  | `кандидат` |
-| First Aid, Marbled's First Aid, TACZ FirstAid compat | 0.4 | war | Слой ранений | `D8` | `кандидат` |
+| First Aid, Marbled's First Aid, TACZ FirstAid compat | 0.4 | war | Слой ранений; в Alpha 1 ванильное HP (`docs/COMBAT.md`) | `D8` | `позже` |
 | MmmMmmMmmMmm | 0.3, 0.4 | war | Манекен для тестов оружия |  | `кандидат` |
 | Barehanded | 0.4 | war | Бой без оружия |  | `кандидат` |
-| Protection Pixel | 0.4 | war | Броня | `D3` (43 предмета) | `кандидат` |
-| Locometal Armor | 0.4 | war | Броня |  | `кандидат` |
+| Protection Pixel | 0.4 | war | Броня; в Alpha 1 только ванильная (`docs/COMBAT.md`) | `D3` (43 предмета) | `позже` |
+| Locometal Armor | 0.4 | war | Броня; в Alpha 1 только ванильная (`docs/COMBAT.md`) |  | `позже` |
 
 ## 8. Война: смерть, downed, респавн (D9, charter 5–6)
 
