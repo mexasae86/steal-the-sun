@@ -4,6 +4,7 @@
 
 ## 0.1.0-dev (rebuild)
 
+- Docs: `docs/ECONOMY.md` переработан (#87): магазины Create 6 и Numismatics где угодно, цены ставят игроки, заявки на покупку, оптовая торговля через Salepoint, командный банк, стартовые деньги из конфига Numismatics, свой мост Numismatics → казна Warring Nations. Строка 11 в `docs/DECISIONS.md` и `docs/MODS.md` обновлены.
 - Docs: `docs/ECONOMY.md` — торговый цикл Alpha 1 (E2, #87): монеты Numismatics и бартер, магазины на базах команд, стартовые деньги на игрока, цены из рецептов. Региональный дефицит вынесен в #121. Строка 11 в `docs/DECISIONS.md` и `docs/MODS.md` обновлены.
 - Docs: `docs/COMBAT.md` — дизайн боя (W1, #88): TTK как в Tarkov на ванильных 20 HP, баланс только конфигом в Alpha 1, Firearms I–II из дефолтного пака TACZ (AK во II), таймер респавна 30 s в войну. `docs/MODS.md` и строка 8 в `docs/DECISIONS.md` обновлены.
 - Docs: `docs/FACTIONS.md` — дизайн фракций (E1, #86): Warring Nations 4.0.0, защита приватов в мире и в оффлайне, объявление и ход войны, команды, дипломатия. Решение 10 закрыто; в `docs/MODS.md` FTB Teams, FTB Chunks и Warring Nations — `берем`.
