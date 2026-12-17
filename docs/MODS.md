@@ -199,7 +199,8 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Create: Numismatics + Numismatics Utils | 0.3, 0.4 | economy | Валюта и магазины; кандидат на единственный торговый цикл |  | `кандидат` |
+| Create: Numismatics + Numismatics Utils | 0.3, 0.4 | economy | Валюта и магазины (Vendor) для торгового цикла Alpha 1 (`docs/ECONOMY.md`) |  | `берем` |
+| [Creative Costs Numismatics](https://www.curseforge.com/minecraft/mc-mods/creativecostsnumismatics) | новый | economy | Цены из рецептов в монетах Numismatics, 1 sun новому игроку; вариант для автоматической выдачи денег | проверить на сервере | `кандидат` |
 | Tradeworks | 0.4 | economy | Торговля | `D11` `OUT-A1` | `позже` |
 | Create Stock Market, Create Auction House | 0.4 | economy | Биржа и аукцион | `D11` `OUT-A1` | `позже` |
 
