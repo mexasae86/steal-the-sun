@@ -200,9 +200,10 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Create: Numismatics + Numismatics Utils | 0.3, 0.4 | economy | Валюта и магазины (Vendor) для торгового цикла Alpha 1 (`docs/ECONOMY.md`) |  | `берем` |
-| [Creative Costs Numismatics](https://www.curseforge.com/minecraft/mc-mods/creativecostsnumismatics) | новый | economy | Дает 1 sun новому игроку; вариант для автоматической выдачи денег (цены ставят игроки, его цены не нужны) | проверить на сервере | `кандидат` |
+| [Creative Costs Numismatics](https://www.curseforge.com/minecraft/mc-mods/creativecostsnumismatics) | новый | economy | Дает 1 sun новому игроку; не нужен: стартовые деньги есть в конфиге Numismatics, цены ставят игроки |  | `нет` |
 | Tradeworks | 0.4 | economy | Торговля | `D11` `OUT-A1` | `позже` |
-| Create Stock Market, Create Auction House | 0.4 | economy | Биржа и аукцион | `D11` `OUT-A1` | `позже` |
+| Create Stock Market | 0.4 | economy | Обзор цен всех магазинов; показывает их координаты, в конфиге не выключается (`docs/ECONOMY.md`) | `D11` `OUT-A1` | `позже` |
+| Create Auction House | 0.4 | economy | Глобальный аукцион и цены от сервера; удаленная торговля против правила 8 | `D11` | `нет` |
 
 ## 14. Еда и фермы
 
