@@ -189,7 +189,7 @@
 | Warring Nations 4.0.0 | 0.4 | economy | Нации, приваты, войны, дипломатия (`docs/FACTIONS.md`); 5.0 — запасной вариант | `OFFLINE` | `берем` |
 | FTB Chunks Aerospace, FTB Xaero compat | 0.4 | lib | Идут за FTB Chunks / Xaero |  | `по родителю` |
 | Xaero's Minimap + World Map | 0.3, 0.4 | quality | Карта; нужны на сервере для отслеживания команды |  | `кандидат` |
-| Explorer's Compass, Nature's Compass | 0.4 | economy | Поиск структур и биомов; влияет на региональный дефицит |  | `кандидат` |
+| Explorer's Compass, Nature's Compass | 0.4 | economy | Поиск структур и биомов; влияет на региональный дефицит; тир после green, решит #121 (`docs/TIERS.md`) |  | `кандидат` |
 | Chunky + Chunky Border | 0.3 | foundation | Прегенерация и статичная граница мира | `C7` | `кандидат` |
 | [FlexBorder](https://modrinth.com/mod/flexborder) | новый | war | Граница, которая двигается и сужается по расписанию; показывает зону на карте Xaero's | `C7` | `кандидат` |
 | [BattleGround Worldborder](https://modrinth.com/mod/battleground-worldborder-blue-zone) | новый | war | Сужение зоны до 100 этапов; 52 скачивания, известный баг | `C7` | `кандидат` |
@@ -214,6 +214,7 @@
 | Spice of Life: Carrot Edition | 0.4 | progression | Бонус за разнообразную еду |  | `кандидат` |
 | Right Click Harvest | 0.4 | quality | Сбор урожая правым кликом |  | `кандидат` |
 | Create Integrated Farming, Central Kitchen, Food, Bitterballen, Deep Fried, Ratatouille + Fried Delights | 0.4 | progression | Автоматизация еды | `D3` (часть) | `кандидат` |
+| Create Buzzy Beez | 0.4 | progression | Механические пчелы-дроны для строительства и логистики; сами переносят предметы. Убраны из Agriculture (`docs/TIERS.md`) | `R8` | `кандидат` |
 | Addictives | 0.4 | quality | Наркотики | `D3` `R8`? | `кандидат` |
 
 ## 15. Хранение
@@ -231,7 +232,8 @@
 | Create Deco | 0.4 | quality | Декор | `D3` (синие лампы) | `кандидат` |
 | Design n' Decor, Lift n' Load | 0.4 | quality | Декор и подъемники |  | `кандидат` |
 | Create: Copycats+, Create Extra Copycats / Extra Copycats, Copy Foxies | 0.3, 0.4 | quality | Copycat-блоки |  | `кандидат` |
-| Pipe Organs, Rolling Tones, Etched | 0.4 | quality | Музыка |  | `кандидат` |
+| Pipe Organs, Rolling Tones | 0.4 | quality | Музыка |  | `кандидат` |
+| Etched | 0.4 | quality | Пластинки и музыка; не в Alpha 1 (`docs/TIERS.md`) |  | `позже` |
 
 ## 17. Компьютеры
 
@@ -247,7 +249,7 @@
 | Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `кандидат` |
 | Midgard | 0.3, 0.4 | foundation | Генерация мира |  | `кандидат` |
 | Oh The Trees You'll Grow, Treeplacer, Leaves Be Gone, Falling Leaves | 0.3, 0.4 | quality | Деревья |  | `кандидат` |
-| Vista | 0.4 | quality | Мониторы и камеры | `D3` | `кандидат` |
+| Vista | 0.4 | quality | Мониторы и камеры; не в Alpha 1 (`docs/TIERS.md`) | `D3` | `позже` |
 | Northstar | 0.4 | progression | Планеты и ракеты | `D12` `D7` `OUT-A1` | `позже` |
 | Create Nuclear + radiation | 0.4 | progression | Ядерка | `D12` `D3` `OUT-A1` | `позже` |
 | [The Afterdark](https://modrinth.com/mod/the-afterdark) | новый | war | Темное измерение с ресурсами; кандидат на альтернативу Nether/End (D3), но это снова измерение |  | `кандидат` |
@@ -280,8 +282,8 @@
 | ImmediatelyFast, Entity Culling, Dynamic FPS, BadOptimizations, MRU | 0.4 | quality | Производительность клиента |  | `кандидат` |
 | Sound Physics Remastered, Ambient Sounds, Sounds | 0.4 | quality | Звук |  | `кандидат` |
 | CustomSkinLoader | 0.3, 0.4 | quality | Скины в offline mode |  | `кандидат` |
-| Exposure + Catalog, Expanded, Polaroid, Exposure Detective | 0.4 | quality | Фотоаппараты |  | `кандидат` |
-| WaterMedia + YouTube plugin | 0.4 | quality | Видео в игре |  | `кандидат` |
+| Exposure + Catalog, Expanded, Polaroid, Exposure Detective | 0.4 | quality | Фотоаппараты; не в Alpha 1 (`docs/TIERS.md`) |  | `позже` |
+| WaterMedia + YouTube plugin | 0.4 | quality | Видео в игре; не в Alpha 1 (`docs/TIERS.md`) |  | `позже` |
 
 ## 22. Библиотеки
 
