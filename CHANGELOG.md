@@ -4,6 +4,7 @@
 
 ## 0.1.0-dev (rebuild)
 
+- Docs: `docs/TIERS.md` — tier map от старта до green science (P1, #83): исследования открывают главы Create по порядку, старт — только ванилла с триггерами как в Factorio 2.0, Firearms I на red и II на green, торговля на green, claims и война свободны. В `docs/MODS.md` фото, музыка и ТВ — `позже`, добавлен Create Buzzy Beez; строка 4 в `docs/DECISIONS.md` обновлена.
 - Docs: `docs/ECONOMY.md` переработан (#87): магазины Create 6 и Numismatics где угодно, цены ставят игроки, заявки на покупку, оптовая торговля через Salepoint, командный банк, стартовые деньги из конфига Numismatics, свой мост Numismatics → казна Warring Nations. Строка 11 в `docs/DECISIONS.md` и `docs/MODS.md` обновлены.
 - Docs: `docs/ECONOMY.md` — торговый цикл Alpha 1 (E2, #87): монеты Numismatics и бартер, магазины на базах команд, стартовые деньги на игрока, цены из рецептов. Региональный дефицит вынесен в #121. Строка 11 в `docs/DECISIONS.md` и `docs/MODS.md` обновлены.
 - Docs: `docs/COMBAT.md` — дизайн боя (W1, #88): TTK как в Tarkov на ванильных 20 HP, баланс только конфигом в Alpha 1, Firearms I–II из дефолтного пака TACZ (AK во II), таймер респавна 30 s в войну. `docs/MODS.md` и строка 8 в `docs/DECISIONS.md` обновлены.
