@@ -1,6 +1,6 @@
 # Tier map: от старта до green science (P1)
 
-Дизайн-заметка для [#83](https://github.com/mexasae86/steal-the-sun/issues/83). Решения Nikita от 17–18 дек 2026 (Q&A) и 25 дек 2026 (нефть, бетон, металлургия и электричество вернулись на green, двигатели TFMG остаются на потом). Основа — research tree v2 из 0.4 (`docs/REUSE.md`), урезанный и переложенный по правилу ниже. Меняем только через PR с OK от Nikita.
+Дизайн-заметка для [#83](https://github.com/mexasae86/steal-the-sun/issues/83). Решения Nikita от 17–18 дек 2026 (Q&A) и 25 дек 2026 (нефть, бетон, металлургия и электричество вернулись на green, двигатели TFMG остаются на потом, spout переехал на green, рецепты science packs проектируем в конце). Основа — research tree v2 из 0.4 (`docs/REUSE.md`), урезанный и переложенный по правилу ниже. Меняем только через PR с OK от Nikita.
 
 Это карта тиров, а не список рецептов: какие исследования есть, в каком порядке, что в каждом открывается и из какого мода. Точные ID рецептов собирает строитель.
 
@@ -29,12 +29,9 @@
 
 ## Пакеты
 
-Рецепты пакетов оставляем из 0.4 (`kubejs/server_scripts/recipes/science_packs.js`):
+**Рецепты всех science packs проектируем в самом конце** (решение Nikita, 25 дек 2026), когда содержимое тиров готово. Рецепты из 0.4 (`kubejs/server_scripts/recipes/science_packs.js`) — только справка, а не решение.
 
-- **Red:** copper ingot + cogwheel, руками.
-- **Green:** belt + andesite funnel + brass sheet + electron tube → `green_science_base`, затем sequenced assembly: press → spout (вода) → press.
-
-Все, что нужно для green pack, доступно на red (см. ниже).
+Одно правило уже действует: каждый пакет собирается только из того, что открыто до него. Например, green pack — только из старта и red, поэтому spout и другие машины для жидкостей в нем использовать нельзя.
 
 ## Red
 
@@ -47,7 +44,7 @@
 | **Resource gathering** | дрель, пила, harvester, plough, encased fan, sandpaper, катализаторы вентилятора (Create Connected) | Automation |
 | **Storage 1** | Sophisticated Storage: бочки, сундуки, апгрейды; item vault, toolbox | Logistics |
 | **Military + Firearms I** | Firearms I (`docs/COMBAT.md`: пистолеты, двустволки, переломные ружья) и патроны через Create; target dummy | Automation |
-| **Logistic science pack** | рецепт green pack и **spout** | Logistics, Electronics |
+| **Logistic science pack** | рецепт green pack (сам рецепт проектируем в конце) | Logistics, Electronics |
 
 - Brass на red: Basic Burner дает нагрев для heated mixing (Nether закрыт, блейзов нет, D3). Если альтернатива Nether из D3 вернет блейзов — пересмотрим.
 - Iron sword — бесплатно (ванилла).
@@ -68,7 +65,7 @@
 
 | Исследование | Открывает | Требует |
 | --- | --- | --- |
-| **Fluid handling** | трубы, насос, бак, drain, portable storage interface (без spout — он на red) | Logistic science pack |
+| **Fluid handling** | трубы, насос, бак, **spout**, drain, portable storage interface | Logistic science pack |
 | **Steam power** | steam engine | Fluid handling |
 
 **Сталь, нефть, металлургия и электричество**
@@ -128,8 +125,7 @@
 - Если выберем электричество TFMG: маленькому генератору нужны capacitor и магнит. В 0.4 capacitor и Polarizer, который делает магниты, были на blue, а сам Polarizer требует voltmeter с магнитом. Без Polarizer магнит дает только удар молнии. Нужно открыть capacitor на green и добавить рецепт первого магнита. Проверено по рецептам, не в игре.
 - Нефть на green пока некуда тратить: переработка на black, двигатели позже.
 - Вольфрам в Create Metallurgy: руда есть только в Nether, а он закрыт (D3). Нужна руда в верхнем мире или скрытие предметов из вольфрама.
-- Возможные тупики на red (по описаниям рецептов, в игре не проверено):
-  - spout открывается на red, а насос и трубы, которыми его наполняют, — на green;
-  - electron tube требует nether quartz, Nether закрыт, а дробление ради кварца идет через crushing wheel, который на green. Вариант: рецепт для millstone на red.
+- Возможный тупик на red (по описаниям рецептов, в игре не проверено): electron tube требует nether quartz, Nether закрыт, а дробление ради кварца идет через crushing wheel, который на green. Вариант: рецепт для millstone на red.
+- Рецепты всех science packs: проектируем последними, см. «Пакеты» и #97.
 - Компасы — после #121.
 - Нужен ли статус `нет` для Create Buzzy Beez (переносит предметы без соединения, `R8`), см. #85.
