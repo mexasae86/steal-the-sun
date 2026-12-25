@@ -370,6 +370,8 @@
 | Compact Flap | 0.3/0.4 | lib |  |  | `по родителю` |
 | Extra Gauges | 0.3/0.4 | lib |  |  | `по родителю` |
 | Create Simulated tank fix | 0.3/0.4 | lib |  |  | `по родителю` |
+| MezzConfig | новый | lib | Нужен JEI |  | `по родителю` |
+| Sodium Options API | новый | lib | Настройки Sodium Extras в меню Sodium |  | `по родителю` |
 
 ## Открытые вопросы
 

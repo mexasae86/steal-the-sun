@@ -32,7 +32,7 @@ cd steal-the-sun
 ## 2. Создай инстанс в Prism
 
 1. В Prism: **Add Instance → Vanilla**, версия **1.21.1**, назови `Steal The Sun`.
-2. Открой страницу **Version** инстанса → **Install Loader → NeoForge** и выбери точную версию из [`pack.toml`](pack.toml), раздел `[versions] neoforge` (сейчас `21.1.233`).
+2. Открой страницу **Version** инстанса → **Install Loader → NeoForge** и выбери точную версию из [`pack.toml`](pack.toml), раздел `[versions] neoforge` (сейчас `21.1.268`).
 3. Правый клик по инстансу → **Folder**, открой папку `minecraft` (в некоторых версиях `.minecraft`) и положи туда `packwiz-installer-bootstrap.jar`.
 4. **Settings → Custom commands** инстанса: поставь галочку и впиши в **Pre-launch command** один из вариантов ниже.
 5. **Settings → Java** инстанса: дай минимум 6 GB памяти (с 8 GB комфортно).
