@@ -299,7 +299,7 @@
 | Create Nuclear + radiation | 0.4 | progression | Ядерка | `D12` `D3` `OUT-A1` | `позже` |
 | [The Afterdark](https://modrinth.com/mod/the-afterdark) | новый | war | Темное измерение с ресурсами; кандидат на альтернативу Nether/End (D3), но это снова измерение |  | `нет` |
 | [Integrated Dungeons and Structures](https://modrinth.com/mod/idas) | новый | war | Данжи в стиле Create; тянет Quark и Supplementaries | `R8` бюджет | `нет` |
-| [NoDim](https://modrinth.com/mod/no-dim) | новый | foundation | Закрывает Nether/End gamerule; только сервер. Брать 1.3.0: в 1.3.3 gamerules не регистрируются. Альтернатива: скрипт KubeJS из 0.4 |  | `берем` |
+| [NoDim](https://modrinth.com/mod/no-dim) | новый | foundation | Не нужен: Nether и End закрывают наши файлы KubeJS, `close_dimensions.js` и `stronghold.json` (решение Nikita, 26 дек 2026) |  | `нет` |
 
 ## 19. Загрязнение (OUT-A1)
 

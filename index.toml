@@ -161,6 +161,14 @@ file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_yellow.pn
 hash = "36eabcbc6d66d388dc1b300fb64439db4c4483797d88f60890adf9e48efcb20a"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/stronghold.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/startup_scripts/close_dimensions.js"
+hash = "f7aedb20cd587576190a2ab2b7e51e5c519fdd23cf9f89582dfff45d7d44ba6d"
+
+[[files]]
 file = "kubejs/startup_scripts/science_packs.js"
 hash = "2e6b780f5b48894c26f36cab04a24cd6d9b7adb923e52237ac91cb7d77c54d68"
 

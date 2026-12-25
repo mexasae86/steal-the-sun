@@ -49,6 +49,7 @@
 
   Добавляй его в одном PR с Create Ore Excavation: без этого мода клиент при каждом запуске показывает экран с предупреждением.
 - Warring Nations перехватывает `/reload`: команда перечитывает его конфиг, а не рецепты и скрипты. С `commandNamespacePrefixEnabled = true` его команды уходят под `/wn`, и `/reload` снова работает. Но после любой перезагрузки datapacks все команды Warring Nations пропадают до рестарта сервера.
+- Nether и End закрыты файлами в `kubejs/`. Уже зажженные порталы и уже сгенерированные strongholds остаются, поэтому карту мира создаем после этого изменения. Админ по-прежнему может попасть туда командой.
 - По умолчанию в Warring Nations создание нации и объявление войны ждут одобрения админа (`requireNationApproval`, `requireWarApproval`).
 - Circuit Design Table из Power Grid 0.6.2 не читает свои данные после перезагрузки чанка (NullPointerException), содержимое, скорее всего, теряется.
 - Рецепт `createimmersivetacz:nitropowder_fluid` не загружается без Create Big Cannons.
