@@ -72,24 +72,31 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| [Create: TFMG Community Edition](https://modrinth.com/mod/tfmg-community-edition) | 0.4 (в 0.3 — оригинальный TFMG) | progression | Сталь, нефть, бетон и электрические машины; своя электросеть вырезана, см. ниже. Берем Community Edition: у оригинального TFMG последняя версия — январь 2026 | `D6` `D7` `D12` (нефть) | `берем` |
+| [Create: TFMG Community Edition](https://modrinth.com/mod/tfmg-community-edition) | 0.4 (в 0.3 — оригинальный TFMG) | progression | Сталь, нефть, бетон и электрические машины; свои провода и генераторы вырезаны, см. ниже. Берем Community Edition: у оригинального TFMG последняя версия — январь 2026 | `D6` `D7` `D12` (нефть) | `берем` |
 | [Create: Power Grid](https://modrinth.com/mod/power-grid) | 0.4 | progression | Единственная электросеть пака: провода и генераторы (решение Nikita, 25 дек 2026). Ускоренный солвер требует нативных библиотек; в 0.4 на Linux-сервере работал медленный | `D6` `D9` | `берем` |
 | Create: Power Loader | 0.3, 0.4 | foundation | Чанклоадеры; рецепт требует Respawn Anchor и живого гаста, и они обходят лимит 3 чанка на нацию из `docs/FACTIONS.md` | `D3` `C7` | `позже` |
 
-**Одна электросеть (D6).** Сеть — Power Grid. Машины TFMG остаются и получают ток через **Device Connector** из Power Grid: ставится вплотную к машине, с другой стороны — провод Power Grid. Это не второй источник тока, а только питание машин.
+**Одна электросеть (D6).** Сеть — Power Grid. Правило Nikita (25 дек 2026): электрические части TFMG остаются, только если работают с Power Grid и его коннекторами. **Device Connector** ставится вплотную к блоку TFMG и передает ток в одну сторону, из Power Grid в TFMG. Соприкасающиеся блоки TFMG делятся током без проводов.
 
-| Часть TFMG | Что делаем |
-| --- | --- |
-| Электромоторы, electric pump, polarizer, electrode holder, freezer, winding machine, лампы и дисплеи | Оставляем |
-| Capacitor, transistor, circuit board, катушки | Оставляем как детали для рецептов |
-| Провода: cable connector, hub, post, tube, insulator | Вырезаем |
-| Генераторы: generator, stator, rotor, large coil | Вырезаем: иначе в паке два способа получать ток |
-| Трансформаторы, accumulator, переключатели, резисторы, диоды, приборы | Вырезаем: без проводов TFMG они бесполезны; в рецептах заменяем аналогами из Power Grid |
+| Часть TFMG | Работает через Device Connector? | Решение |
+| --- | --- | --- |
+| Electric motor, heavy electric motor, electric pump, polarizer, freezer, electrode holder | Да | Оставляем |
+| Лампы, neon tube, traffic light, segmented display | Да | Оставляем |
+| Switch, large switch, potentiometer, diode, transformer, large transformer | Да, в цепочке «коннектор — деталь — машина» | Оставляем |
+| Voltage observer, voltmeter | Да, показывают только соседний блок TFMG, не провода Power Grid | Оставляем |
+| Winding machine, capacitor, transistor, circuit board, катушки для рецептов | Не потребляют ток | Оставляем |
+| Провода: cable connector, hub, post, tube, insulator | Нет, это вторая сеть | Вырезаем |
+| Generator, stator, rotor, large coil | Нет, ток в Power Grid не идет | Вырезаем |
+| Accumulator | Нет, забрать ток можно только проводом TFMG | Вырезаем |
+| Resistor | Только сжигает ток | Вырезаем; в рецепте circuit board заменяем резистором Power Grid |
 
-Основа для скриптов — `kubejs/server_scripts/tfmg_powergrid.js` и `kubejs/client_scripts/hide_tfmg_electricity.js` из инстанса 0.4 (в игре не проверялись).
+Основа для скриптов — `kubejs/server_scripts/tfmg_powergrid.js` и `kubejs/client_scripts/hide_tfmg_electricity.js` из инстанса 0.4 (в игре не проверялись). Они вырезают больше, чем нужно: переключатели, потенциометры, диоды, трансформаторы и приборы надо вернуть.
 
+- **Мощность:** один коннектор дает до 10 kW (`TFMGConnectorPower` в `powergrid-server.toml`), несколько складываются. Heavy electric motor на полной скорости просит около 30 kW.
 - **Версии:** Power Grid 0.6.2 принимает TFMG от 1.3.0 до 1.4.0 (не включая). TFMG 1.4 не ставим, пока Power Grid его не поддержит.
-- **Проверить на Linux-сервере:** машина TFMG работает через Device Connector; `/spark tps` с большой сетью на медленном солвере.
+- **Проверить на Linux-сервере:** polarizer, мотор и vat с медными электродами, каждый на одном коннекторе; может ли Power Grid дать 1500 V для графитовых электродов; `/spark tps` с большой сетью на медленном солвере.
+
+Столбец «Работает» взят из кода Power Grid 0.6.2 и TFMG 1.3.1, в игре не проверялось.
 
 ## 5. Материалы, руды, унификация (D7)
 
