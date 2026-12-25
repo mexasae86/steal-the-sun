@@ -70,9 +70,24 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Create: The Factory Must Grow (TFMG) | 0.3, 0.4 | progression | Свое электричество, сталь, нефть, бетон | `D6` `D7` `D12` (нефть) | `кандидат` |
-| Create Power Grid | 0.4 | progression | Электросеть для Create; ускоренный солвер требует нативных библиотек | `D6` `D9` | `кандидат` |
+| [Create: TFMG Community Edition](https://modrinth.com/mod/tfmg-community-edition) | 0.4 (в 0.3 — оригинальный TFMG) | progression | Сталь, нефть, бетон и электрические машины; своя электросеть вырезана, см. ниже. Берем Community Edition: у оригинального TFMG последняя версия — январь 2026 | `D6` `D7` `D12` (нефть) | `берем` |
+| [Create: Power Grid](https://modrinth.com/mod/power-grid) | 0.4 | progression | Единственная электросеть пака: провода и генераторы (решение Nikita, 25 дек 2026). Ускоренный солвер требует нативных библиотек; в 0.4 на Linux-сервере работал медленный | `D6` `D9` | `берем` |
 | Create: Power Loader | 0.3, 0.4 | foundation | Чанклоадеры; нагрузка на сервер | `D3` `C7` | `кандидат` |
+
+**Одна электросеть (D6).** Сеть — Power Grid. Машины TFMG остаются и получают ток через **Device Connector** из Power Grid: ставится вплотную к машине, с другой стороны — провод Power Grid. Это не второй источник тока, а только питание машин.
+
+| Часть TFMG | Что делаем |
+| --- | --- |
+| Электромоторы, electric pump, polarizer, electrode holder, freezer, winding machine, лампы и дисплеи | Оставляем |
+| Capacitor, transistor, circuit board, катушки | Оставляем как детали для рецептов |
+| Провода: cable connector, hub, post, tube, insulator | Вырезаем |
+| Генераторы: generator, stator, rotor, large coil | Вырезаем: иначе в паке два способа получать ток |
+| Трансформаторы, accumulator, переключатели, резисторы, диоды, приборы | Вырезаем: без проводов TFMG они бесполезны; в рецептах заменяем аналогами из Power Grid |
+
+Основа для скриптов — `kubejs/server_scripts/tfmg_powergrid.js` и `kubejs/client_scripts/hide_tfmg_electricity.js` из инстанса 0.4 (в игре не проверялись).
+
+- **Версии:** Power Grid 0.6.2 принимает TFMG от 1.3.0 до 1.4.0 (не включая). TFMG 1.4 не ставим, пока Power Grid его не поддержит.
+- **Проверить на Linux-сервере:** машина TFMG работает через Device Connector; `/spark tps` с большой сетью на медленном солвере.
 
 ## 5. Материалы, руды, унификация (D7)
 
