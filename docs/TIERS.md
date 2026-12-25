@@ -1,6 +1,6 @@
 # Tier map: от старта до green science (P1)
 
-Дизайн-заметка для [#83](https://github.com/mexasae86/steal-the-sun/issues/83). Решения Nikita от 17–18 дек 2026 (Q&A). Основа — research tree v2 из 0.4 (`docs/REUSE.md`), урезанный и переложенный по правилу ниже. Меняем только через PR с OK от Nikita.
+Дизайн-заметка для [#83](https://github.com/mexasae86/steal-the-sun/issues/83). Решения Nikita от 17–18 дек 2026 (Q&A) и 25 дек 2026 (нефть, двигатели, бетон, металлургия и электричество вернулись на green). Основа — research tree v2 из 0.4 (`docs/REUSE.md`), урезанный и переложенный по правилу ниже. Меняем только через PR с OK от Nikita.
 
 Это карта тиров, а не список рецептов: какие исследования есть, в каком порядке, что в каждом открывается и из какого мода. Точные ID рецептов собирает строитель.
 
@@ -71,13 +71,18 @@
 | **Fluid handling** | трубы, насос, бак, drain, portable storage interface (без spout — он на red) | Logistic science pack |
 | **Steam power** | steam engine | Fluid handling |
 
-**Сталь (базовая)**
+**Сталь, нефть, металлургия и электричество**
 
 | Исследование | Открывает | Требует |
 | --- | --- | --- |
 | **Coal coke production** | coke oven (TFMG) | Logistic science pack |
 | **Steel processing** | сталь TFMG; **инструменты из стали и свинца** (в 0.4 были на red) | Coal coke production |
 | **Mining drills** | бесконечные жилы (Create Ore Excavation), буры | Resource gathering, Steel processing |
+| **Advanced material processing** | литье и сплавы Create Metallurgy | Steel processing |
+| **Concrete** | бетон TFMG | Advanced material processing |
+| **Oil gathering** | pumpjack и добыча нефти (TFMG) | Fluid handling, Steel processing |
+| **Engine** | двигатели TFMG | Fluid handling, Steel processing |
+| **Electric energy 1** | первые генераторы, провода и приборы; система одна, какая — решаем в #84 (D6) | Steam power, Coal coke production |
 
 **Война, поезда, логистика, торговля и прочее**
 
@@ -95,7 +100,7 @@
 ## Что бесплатно, что позже, что вырезано
 
 - **Без исследований:** claims, объявление войны, альянсы и перемирия (Warring Nations) — с самого начала. Бартер руками — всегда.
-- **На black и позже:** Engine, Oil gathering, Concrete, Advanced material processing (Create Metallurgy), электричество (Electric energy; какая система — D6, еще не выбрана), Firearms III.
+- **На black и позже:** Firearms III, переработка нефти (Oil processing), Electric energy 2.
 - **Позже, решит #121:** Nature's Compass и Explorer's Compass (упрощают поиск редких регионов).
 - **Вырезано из Alpha 1** (моды `позже` в `docs/MODS.md`): First aid, Log Cannon, Basic physics, Diving, Aviation, Automobilism, а также фото, музыка и ТВ (Exposure, Etched, Vista, WaterMedia).
 
@@ -106,7 +111,7 @@
 - **Темп по сессиям** (цель charter: green за три 2-часовые сессии):
   - сессия 1: старт → red core (Automation, Logistics, Electronics, Kinetic energy 1) и первые боковые;
   - сессия 2: brass, линия green pack работает, первые green-исследования;
-  - сессия 3: сталь, Firearms II, поезда, торговля.
+  - сессия 3: сталь, Firearms II, поезда, торговля. Нефть, двигатели, металлургия, бетон и электричество тоже на green: первые игроки знают пак, поэтому объем green больше (решение Nikita, 25 дек).
 - **Кривая растет, как в Factorio:** в начале тира дешево, в конце дорого (для сравнения: в 0.4 red 10 → 75, green 75 → 250 пакетов).
 - **Одинаковая стоимость для всех команд.** Отмеченная опция на потом: стоимость растет с числом игроков в команде (нужен скрипт).
 
@@ -119,6 +124,8 @@
 
 ## Открытые вопросы
 
-- Электричество: TFMG или Create Power Grid (D6), и когда.
+- Электричество: TFMG или Create Power Grid (D6, #84). Нужно решить до сборки Electric energy 1.
+- Топливо для Engine: в 0.4 переработка нефти (Oil processing) шла позже green. Проверить, чем заправлять двигатели на green, или перенести часть Oil processing.
+- Вольфрам в Create Metallurgy: руда есть только в Nether, а он закрыт (D3). Нужна руда в верхнем мире или скрытие предметов из вольфрама.
 - Компасы — после #121.
 - Нужен ли статус `нет` для Create Buzzy Beez (переносит предметы без соединения, `R8`), см. #85.
