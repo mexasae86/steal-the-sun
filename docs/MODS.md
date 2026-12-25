@@ -4,7 +4,7 @@
 
 **Состояние:** Nikita просмотрел весь список 25 дек 2026. `кандидат` остался только там, где выбор ждет spike или #121.
 
-**Как дать фидбек:** в PR откройте «Files changed», нажмите + у строки и оставьте комментарий или «suggest a change». Новый мод добавляйте строкой со статусом `кандидат` и причиной.
+**Как дать фидбек:** в #129, отдельным комментарием на каждый мод. Новый мод добавляйте строкой со статусом `кандидат` и причиной.
 
 **Статусы:** `кандидат` (еще не решили) · `берем` · `нет` · `позже` (не в Alpha 1) · `по родителю` (библиотека, идет за модом).
 
@@ -66,7 +66,7 @@
 | FTB Quests | 0.3 | progression | Альтернатива в D4, плюс сюжет и flavor text |  | `кандидат` |
 | ProgressiveStages | 0.3 | progression | Recipe stages для варианта с FTB Quests |  | `кандидат` |
 | FTB Library | 0.3, 0.4 | lib | Для модов FTB |  | `по родителю` |
-| FTB XMod Compat | 0.3, 0.4 | lib | Совместимость FTB с другими модами |  | `по родителю` |
+| FTB XMod Compat | 0.3, 0.4 | lib | Совместимость FTB с другими модами. Нужен только вместе с FTB Quests: без него дает ошибку в JEI |  | `по родителю` |
 
 ## 4. Электричество (D6: ровно одна система)
 
@@ -104,7 +104,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Almost Unified | 0.3, 0.4 | progression | Унификация всех ресурсов (D7); взять ignore-списки из 0.4, включая рецепты литья Create Metallurgy (`docs/PITFALLS.md`) | `D7` | `берем` |
 | Create Metallurgy | 0.4 | progression | Литье: Advanced material processing на green. Руда вольфрама только в Nether: скрыть вольфрам или добавить руду в верхний мир | `D7` `D3` | `берем` |
-| Create Ore Excavation + Better Finder | 0.3, 0.4 | economy | Бесконечные жилы, которые ищут сканером; можно раскидать по регионам (charter 7) |  | `берем` |
+| Create Ore Excavation + Better Finder | 0.3, 0.4 | economy | Бесконечные жилы, которые ищут сканером; можно раскидать по регионам (charter 7). В том же PR добавить `config/fml.toml`, иначе игра падает при старте (`docs/PITFALLS.md`) |  | `берем` |
 | Create Geo-Resonance | 0.4 | progression | Поиск руды; решит #121, как и компасы |  | `позже` |
 | Create Zinc Recipe / Crushing Quartz / Cobblestone | 0.4 | progression | Мелкие рецепты; при необходимости сделаем в KubeJS |  | `нет` |
 | Create: Ultimate Factory | 0.3, 0.4 | progression | Рецепты Nether/End-предметов в верхнем мире | помогает с `D3` | `берем` |
@@ -222,7 +222,7 @@
 | --- | --- | --- | --- | --- | --- |
 | FTB Teams | 0.3, 0.4 | economy | Команды; нужен Warring Nations (`docs/FACTIONS.md`); в 0.4 ломался на offline UUID | `OFFLINE` | `берем` |
 | FTB Chunks | 0.4 | economy | Приваты для Warring Nations (`docs/FACTIONS.md`); карта заменена Xaero's | `OFFLINE` | `берем` |
-| Warring Nations 4.0.0 | 0.4 | economy | Нации, приваты, войны, дипломатия (`docs/FACTIONS.md`); 5.0 — запасной вариант. Требует точные версии FTB: Library 2101.1.35, Teams 2101.1.10, Chunks 2101.1.21 — не обновлять | `OFFLINE` | `берем` |
+| Warring Nations 4.0.0 | 0.4 | economy | Нации, приваты, войны, дипломатия (`docs/FACTIONS.md`); 5.0 — запасной вариант. Требует точные версии FTB: Library 2101.1.35, Teams 2101.1.11, Chunks 2101.1.22 (из самого jar) — packwiz ставит новее, их нужно вернуть и закрепить через `packwiz pin` | `OFFLINE` | `берем` |
 | FTB Xaero compat | 0.4 | lib | Идет за FTB Chunks / Xaero |  | `по родителю` |
 | FTB Chunks Aerospace | 0.4 | lib | Для Sable; идет вместе с авиацией | `OUT-A1` | `позже` |
 | Xaero's Minimap + World Map | 0.3, 0.4 | quality | Карта; нужны на сервере для отслеживания команды |  | `берем` |
@@ -299,7 +299,7 @@
 | Create Nuclear + radiation | 0.4 | progression | Ядерка | `D12` `D3` `OUT-A1` | `позже` |
 | [The Afterdark](https://modrinth.com/mod/the-afterdark) | новый | war | Темное измерение с ресурсами; кандидат на альтернативу Nether/End (D3), но это снова измерение |  | `нет` |
 | [Integrated Dungeons and Structures](https://modrinth.com/mod/idas) | новый | war | Данжи в стиле Create; тянет Quark и Supplementaries | `R8` бюджет | `нет` |
-| [NoDim](https://modrinth.com/mod/no-dim) | новый | foundation | Закрывает Nether/End gamerule; только сервер. Альтернатива: скрипт KubeJS из 0.4 |  | `берем` |
+| [NoDim](https://modrinth.com/mod/no-dim) | новый | foundation | Закрывает Nether/End gamerule; только сервер. Брать 1.3.0: в 1.3.3 gamerules не регистрируются. Альтернатива: скрипт KubeJS из 0.4 |  | `берем` |
 
 ## 19. Загрязнение (OUT-A1)
 
@@ -316,7 +316,7 @@
 | Clumps, Alternate Current, Packet Fixer | 0.3, 0.4 | quality | Производительность и сеть |  | `берем` |
 | FastFurnace, FastWorkbench, FastSuite | 0.3, 0.4 | quality | Быстрые рецепты |  | `берем` |
 | spark | 0.3, 0.4 | quality | Нужен для критерия TPS |  | `берем` |
-| FTB Backups 3 | 0.3 | foundation | Бэкапы |  | `берем` |
+| FTB Backups 3 | 0.3 | foundation | Не нужен: бэкапы делает система exaroton (решение Nikita, 26 дек 2026) |  | `нет` |
 | I Have Slept | 0.3, 0.4 | quality | Хватает ванильного gamerule `playersSleepingPercentage` |  | `нет` |
 
 ## 21. Клиент: графика, звук

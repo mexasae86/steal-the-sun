@@ -36,6 +36,23 @@
 - Встроенный мост Power Grid к TFMG поддерживает только определенные диапазоны версий TFMG; проверяй это перед обновлением любого из них.
 - Warring Nations нужен провайдер экономики для стоимости войны и содержания; если стоимость задана, а рабочего моста нет, ни одна нация не может объявить войну.
 
+## Проверка всего списка Alpha 1 (25 дек 2026)
+
+Сервер и клиент с модами `берем` из `docs/MODS.md`, NeoForge 21.1.268, один игрок.
+
+- KubeJS, KubeJS Create и Create Ore Excavation 1.6.8 вместе роняют игру при старте, и сервер, и клиент (`Wrapper for class ...ProcessingOutput already exists!`). Помогает `config/fml.toml` в паке:
+
+  ```toml
+  [dependencyOverrides]
+  kubejs = ["+createoreexcavation"]
+  ```
+
+  Добавляй его в одном PR с Create Ore Excavation: без этого мода клиент при каждом запуске показывает экран с предупреждением.
+- Warring Nations перехватывает `/reload`: команда перечитывает его конфиг, а не рецепты и скрипты. С `commandNamespacePrefixEnabled = true` его команды уходят под `/wn`, и `/reload` снова работает. Но после любой перезагрузки datapacks все команды Warring Nations пропадают до рестарта сервера.
+- По умолчанию в Warring Nations создание нации и объявление войны ждут одобрения админа (`requireNationApproval`, `requireWarApproval`).
+- Circuit Design Table из Power Grid 0.6.2 не читает свои данные после перезагрузки чанка (NullPointerException), содержимое, скорее всего, теряется.
+- Рецепт `createimmersivetacz:nitropowder_fluid` не загружается без Create Big Cannons.
+
 ## Процесс
 
 - Ошибка KubeJS в одном рецепте обрывает весь event (`'INDUSTRIAL' is not a valid enum constant` удалил дюжину рецептов). Читай `logs/kubejs/server.log` после каждого изменения.
