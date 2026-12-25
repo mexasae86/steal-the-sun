@@ -81,7 +81,7 @@
 | **Advanced material processing** | литье и сплавы Create Metallurgy | Steel processing |
 | **Concrete** | бетон TFMG | Advanced material processing |
 | **Oil gathering** | pumpjack и добыча нефти (TFMG) | Fluid handling, Steel processing |
-| **Engine** | двигатели TFMG | Fluid handling, Steel processing |
+| **Engine** | Regular Engine из TFMG и цилиндры, firebox, turbo, трубы из алюминия и латуни. На green работает Simple Engine Cylinder: топливо — creosote (coke oven) или furnace gas (доменная печь). Цилиндрам на diesel, gasoline и LPG нужна Oil processing (black и позже) | Fluid handling, Steel processing |
 | **Electric energy 1** | первые генераторы, провода и приборы; система одна, какая — решаем в #84 (D6) | Steam power, Coal coke production |
 
 **Война, поезда, логистика, торговля и прочее**
@@ -125,7 +125,7 @@
 ## Открытые вопросы
 
 - Электричество: TFMG или Create Power Grid (D6, #84). Нужно решить до сборки Electric energy 1.
-- Топливо для Engine: в 0.4 переработка нефти (Oil processing) шла позже green. Проверить, чем заправлять двигатели на green, или перенести часть Oil processing.
+- Алюминий для Engine: коленвал (crankshaft) делается из листа алюминия, а алюминий TFMG 1.3.1 получают только в chemical vat с электродами. В 0.4 electrode holder открывался на blue (Advanced electronics). Вариант: перенести electrode holder и электроды в Electric energy 1. Проверено по рецептам, не в игре.
 - Вольфрам в Create Metallurgy: руда есть только в Nether, а он закрыт (D3). Нужна руда в верхнем мире или скрытие предметов из вольфрама.
 - Возможные тупики на red (по описаниям рецептов, в игре не проверено):
   - spout открывается на red, а насос и трубы, которыми его наполняют, — на green;
