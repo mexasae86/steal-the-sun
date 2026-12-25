@@ -2,6 +2,8 @@
 
 Рабочий список для [#85](https://github.com/mexasae86/steal-the-sun/issues/85). Бюджет: около 80 модов, не считая библиотек.
 
+**Состояние:** Nikita просмотрел весь список 25 дек 2026. `кандидат` остался только там, где выбор ждет spike или #121.
+
 **Как дать фидбек:** в PR откройте «Files changed», нажмите + у строки и оставьте комментарий или «suggest a change». Новый мод добавляйте строкой со статусом `кандидат` и причиной.
 
 **Статусы:** `кандидат` (еще не решили) · `берем` · `нет` · `позже` (не в Alpha 1) · `по родителю` (библиотека, идет за модом).
@@ -32,28 +34,28 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Create | 0.3, 0.4 | progression | Основа фабрик |  | `кандидат` |
-| KubeJS | 0.3, 0.4 | foundation | Свой контент и рецепты (charter 9) |  | `кандидат` |
-| Rhino | 0.3, 0.4 | foundation | Библиотека для KubeJS |  | `кандидат` |
-| KubeJS Create | 0.3, 0.4 | foundation | Рецепты Create из KubeJS |  | `кандидат` |
-| Ponder for KubeJS | 0.3, 0.4 | quality | Свои сцены Ponder для нашего контента |  | `кандидат` |
+| Create | 0.3, 0.4 | progression | Основа фабрик |  | `берем` |
+| KubeJS | 0.3, 0.4 | foundation | Свой контент и рецепты (charter 9) |  | `берем` |
+| Rhino | 0.3, 0.4 | foundation | Библиотека для KubeJS |  | `берем` |
+| KubeJS Create | 0.3, 0.4 | foundation | Рецепты Create из KubeJS |  | `берем` |
+| Ponder for KubeJS | 0.3, 0.4 | quality | Свои сцены Ponder; когда появится свой контент |  | `позже` |
 | ProbeJS | 0.3 | foundation | Типы для редактора; только для разработки, в пак не идет |  | `нет` |
-| Create Heat JS | 0.4 | progression | Уровни нагрева Create из KubeJS |  | `кандидат` |
+| Create Heat JS | 0.4 | progression | Уровни нагрева Create из KubeJS; когда понадобятся |  | `позже` |
 | TaCZ JS | 0.3, 0.4 | war | События TACZ в KubeJS | `D8` | `позже` (только если понадобится) |
 
 ## 2. Просмотр рецептов и интерфейс
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| JEI | 0.3, 0.4 | progression | Выбран в D5 |  | `кандидат` |
+| JEI | 0.3, 0.4 | progression | Выбран в D5 |  | `берем` |
 | EMI | 0.3, 0.4 | progression | D5: только JEI | `D5` | `нет` |
-| Jade + Jade Addons | 0.3, 0.4 | quality | Подсказка о блоке под прицелом |  | `кандидат` |
-| Polymorph | 0.3, 0.4 | quality | Выбор при конфликте рецептов |  | `кандидат` |
-| Better Advanced Tooltips | 0.4 | quality | Подробные подсказки |  | `кандидат` |
-| Controlling | 0.3, 0.4 | quality | Поиск по клавишам |  | `кандидат` |
+| Jade + Jade Addons | 0.3, 0.4 | quality | Подсказка о блоке под прицелом |  | `берем` |
+| Polymorph | 0.3, 0.4 | quality | Выбор при конфликте рецептов |  | `берем` |
+| Better Advanced Tooltips | 0.4 | quality | Подробные подсказки |  | `позже` |
+| Controlling | 0.3, 0.4 | quality | Поиск по клавишам |  | `берем` |
 | Searchables | 0.3, 0.4 | lib | Нужен Controlling |  | `по родителю` |
-| Mouse Tweaks | 0.4 | quality | Удобство инвентаря |  | `кандидат` |
-| Inventory Essentials | 0.3, 0.4 | quality | Удобство инвентаря |  | `кандидат` |
+| Mouse Tweaks | 0.4 | quality | Удобство инвентаря |  | `берем` |
+| Inventory Essentials | 0.3, 0.4 | quality | Почти то же, что Mouse Tweaks |  | `нет` |
 
 ## 3. Исследования и квесты (D4)
 
@@ -70,65 +72,96 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Create: The Factory Must Grow (TFMG) | 0.3, 0.4 | progression | Свое электричество, сталь, нефть, бетон | `D6` `D7` `D12` (нефть) | `кандидат` |
-| Create Power Grid | 0.4 | progression | Электросеть для Create; ускоренный солвер требует нативных библиотек | `D6` `D9` | `кандидат` |
-| Create: Power Loader | 0.3, 0.4 | foundation | Чанклоадеры; нагрузка на сервер | `D3` `C7` | `кандидат` |
+| [Create: TFMG Community Edition](https://modrinth.com/mod/tfmg-community-edition) | 0.4 (в 0.3 — оригинальный TFMG) | progression | Сталь, нефть, бетон и электрические машины; свои провода и генераторы вырезаны, см. ниже. Берем Community Edition: у оригинального TFMG последняя версия — январь 2026 | `D6` `D7` `D12` (нефть) | `берем` |
+| [Create: Power Grid](https://modrinth.com/mod/power-grid) | 0.4 | progression | Единственная электросеть пака: провода и генераторы (решение Nikita, 25 дек 2026). Ускоренный солвер требует нативных библиотек; в 0.4 на Linux-сервере работал медленный | `D6` `D9` | `берем` |
+| Create: Power Loader | 0.3, 0.4 | foundation | Чанклоадеры; рецепт требует Respawn Anchor и живого гаста, и они обходят лимит 3 чанка на нацию из `docs/FACTIONS.md` | `D3` `C7` | `позже` |
+
+**Одна электросеть (D6).** Сеть — Power Grid. Правило Nikita (25 дек 2026): электрические части TFMG остаются, только если работают с Power Grid и его коннекторами. **Device Connector** ставится вплотную к блоку TFMG и передает ток в одну сторону, из Power Grid в TFMG. Соприкасающиеся блоки TFMG делятся током без проводов.
+
+| Часть TFMG | Работает через Device Connector? | Решение |
+| --- | --- | --- |
+| Electric motor, heavy electric motor, electric pump, polarizer, freezer, electrode holder | Да | Оставляем |
+| Лампы, neon tube, traffic light, segmented display | Да | Оставляем |
+| Switch, large switch, potentiometer, diode, transformer, large transformer | Да, в цепочке «коннектор — деталь — машина» | Оставляем |
+| Voltage observer, voltmeter | Да, показывают только соседний блок TFMG, не провода Power Grid | Оставляем |
+| Winding machine, capacitor, transistor, circuit board, катушки для рецептов | Не потребляют ток | Оставляем |
+| Провода: cable connector, hub, post, tube, insulator | Нет, это вторая сеть | Вырезаем |
+| Generator, stator, rotor, large coil | Нет, ток в Power Grid не идет | Вырезаем |
+| Accumulator | Нет, забрать ток можно только проводом TFMG | Вырезаем |
+| Resistor | Только сжигает ток | Вырезаем; в рецепте circuit board заменяем резистором Power Grid |
+
+Основа для скриптов — `kubejs/server_scripts/tfmg_powergrid.js` и `kubejs/client_scripts/hide_tfmg_electricity.js` из инстанса 0.4 (в игре не проверялись). Они вырезают больше, чем нужно: переключатели, потенциометры, диоды, трансформаторы и приборы надо вернуть.
+
+- **Мощность:** один коннектор дает до 10 kW (`TFMGConnectorPower` в `powergrid-server.toml`), несколько складываются. Heavy electric motor на полной скорости просит около 30 kW.
+- **Версии:** Power Grid 0.6.2 принимает TFMG от 1.3.0 до 1.4.0 (не включая). TFMG 1.4 не ставим, пока Power Grid его не поддержит.
+- **Проверить на Linux-сервере:** polarizer, мотор и vat с медными электродами, каждый на одном коннекторе; может ли Power Grid дать 1500 V для графитовых электродов; `/spark tps` с большой сетью на медленном солвере.
+
+Столбец «Работает» взят из кода Power Grid 0.6.2 и TFMG 1.3.1, в игре не проверялось.
 
 ## 5. Материалы, руды, унификация (D7)
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Almost Unified | 0.3, 0.4 | progression | Унификация всех ресурсов (D7); взять ignore-списки из 0.4 | `D7` | `кандидат` |
-| Create Metallurgy | 0.4 | progression | Литье, вольфрам (руда только в Nether) | `D7` `D3` | `кандидат` |
-| Create Ore Excavation + Better Finder | 0.3, 0.4 | economy | Бесконечные жилы, которые ищут сканером; можно раскидать по регионам (charter 7) |  | `кандидат` |
-| Create Geo-Resonance | 0.4 | progression | Поиск руды |  | `кандидат` |
-| Create Zinc Recipe / Crushing Quartz / Cobblestone | 0.4 | progression | Мелкие рецепты; можно заменить KubeJS |  | `кандидат` |
-| Create: Ultimate Factory | 0.3, 0.4 | progression | Рецепты Nether/End-предметов в верхнем мире | помогает с `D3` | `кандидат` |
-| Create Blazing Hot | 0.4 | progression | Blaze gold, sturdy alloy | `D3` | `кандидат` |
-| Create Blaze Burner Fuels / Burner Fuel | 0.4 | progression | Топливо для Blaze Burner | `D3` | `кандидат` |
-| Create Low-Heated | 0.3, 0.4 | progression | Basic Burner: нагрев без блейзов | помогает с `D3` | `кандидат` |
-| Create Liquid Fuel | 0.4 | progression | Жидкости как топливо |  | `кандидат` |
+| Almost Unified | 0.3, 0.4 | progression | Унификация всех ресурсов (D7); взять ignore-списки из 0.4, включая рецепты литья Create Metallurgy (`docs/PITFALLS.md`) | `D7` | `берем` |
+| Create Metallurgy | 0.4 | progression | Литье: Advanced material processing на green. Руда вольфрама только в Nether: скрыть вольфрам или добавить руду в верхний мир | `D7` `D3` | `берем` |
+| Create Ore Excavation + Better Finder | 0.3, 0.4 | economy | Бесконечные жилы, которые ищут сканером; можно раскидать по регионам (charter 7) |  | `берем` |
+| Create Geo-Resonance | 0.4 | progression | Поиск руды; решит #121, как и компасы |  | `позже` |
+| Create Zinc Recipe / Crushing Quartz / Cobblestone | 0.4 | progression | Мелкие рецепты; при необходимости сделаем в KubeJS |  | `нет` |
+| Create: Ultimate Factory | 0.3, 0.4 | progression | Рецепты Nether/End-предметов в верхнем мире | помогает с `D3` | `берем` |
+| Create Blazing Hot | 0.4 | progression | Blaze gold, sturdy alloy; завязан на блейзов | `D3` | `позже` |
+| Create Blaze Burner Fuels / Burner Fuel | 0.4 | progression | Топливо для Blaze Burner; у нас Basic Burner | `D3` | `позже` |
+| Create Low-Heated | 0.3, 0.4 | progression | Basic Burner: нагрев без блейзов | помогает с `D3` | `берем` |
+| Create Liquid Fuel | 0.4 | progression | Жидкое топливо для Blaze Burner; у нас Basic Burner |  | `нет` |
 
 ## 6. Контент для фабрик
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Create Dragons Plus | 0.4 | progression | Обработка «ending»; библиотека для аддонов | помогает с `D3` | `кандидат` |
-| Dreams n' Desires | 0.4 | progression | Дополнительная обработка вентилятором | `D3` (часть) | `кандидат` |
-| Create Stuff 'N Additions | 0.4 | progression | Джетпаки, инструменты | `D3` (netherite) | `кандидат` |
-| Petrol's Parts + Petrolpark | 0.4 | progression | Детали для Create |  | `кандидат` |
-| Create Encased | 0.4 | progression | Варианты корпусов | `D3` (creative) | `кандидат` |
-| Create Connected, Extra Casing, Pipe Connector | 0.4 | progression | Мелкие кинетические детали |  | `кандидат` |
-| CM Parallel Pipes, CM Vertical Additions | 0.4 | progression | Трубы и вертикальные детали |  | `кандидат` |
-| Create Transmission, Cardan Shafts, Escalated | 0.4 | progression | Передачи и эскалаторы |  | `кандидат` |
-| Linear Bearing, Water Wheel Bearing, Paddle Wheels, Create Treadmill | 0.4 | progression | Источники и подшипники |  | `кандидат` |
-| Create Quality of Life | 0.4 | quality | Удобства для Create | `D3` (shadow steel) | `кандидат` |
-| Create Fast Schematic Cannon, Schematic Checker, Blueprinted | 0.4 | quality | Схемы |  | `кандидат` |
-| Mech Trowel, Olaf's Relative Blocks | 0.4 | quality | Стройка | `D3` (шаблоны) | `кандидат` |
-| Create Factory Controller, Storage Terminal, CC Logistics | 0.4 | progression | Интерфейс логистики |  | `кандидат` |
-| Create Mobile Packages + addons | 0.4 | progression | Дроны с посылками | `R8`? | `кандидат` |
-| Cardboarded Conveynience, Cardboard Things, Colored Packages, Packager SPSIC | 0.4 | progression | Аддоны к посылкам |  | `кандидат` |
-| Bits 'n' Bobs | 0.4 | progression | Мелкие блоки |  | `кандидат` |
-| Create: Bits 'n' Tracks | 0.3, 0.4 | progression | Рельсовые детали |  | `кандидат` |
-| Create Assembly Animation | 0.4 | quality | Анимация сборки |  | `кандидат` |
-| Stellar Create Optimization | 0.4 | quality | Производительность Create |  | `кандидат` |
-| Create Covered, Backtank Trims, Safe Seating | 0.4 | quality | Косметика и удобства |  | `кандидат` |
-| Gadgets and Gizmos | 0.4 | progression | Апгрейды обработки | `D3` | `кандидат` |
-| Torchmaster | 0.4 | quality | Блокирует спавн мобов |  | `кандидат` |
+| Create Dragons Plus | 0.4 | progression | Библиотека: нужна Create Integrated Farming и Central Kitchen | помогает с `D3` | `берем` |
+| Dreams n' Desires | 0.4 | progression | Дополнительная обработка вентилятором | `D3` (часть) | `позже` |
+| Create Stuff 'N Additions | 0.4 | progression | Джетпаки, инструменты | `D3` (netherite) | `позже` |
+| Petrol's Parts + Petrolpark | 0.4 | progression | Детали для Create |  | `берем` |
+| Create Encased | 0.4 | progression | Варианты корпусов | `D3` (creative) | `позже` |
+| Create Connected | 0.4 | progression | Катализаторы вентилятора и Kinetic energy 2 (`docs/TIERS.md`) |  | `берем` |
+| Create Pipe Connector | 0.4 | progression | Быстрая прокладка труб |  | `берем` |
+| Create Extra Casing | 0.4 | progression | Варианты корпусов |  | `позже` |
+| CM Parallel Pipes, CM Vertical Additions | 0.4 | progression | Трубы и вертикальные детали |  | `позже` |
+| Create Transmission, Cardan Shafts, Escalated | 0.4 | progression | Передачи и эскалаторы |  | `позже` |
+| Water Wheel Bearing | 0.4 | progression | Свои водяные колеса из блоков |  | `берем` |
+| Linear Bearing | 0.4 | progression | Требует Sable и Create Aeronautics (страница Modrinth) | `OUT-A1` | `позже` |
+| Paddle Wheels | 0.4 | progression | Гребные колеса |  | `позже` |
+| Create Treadmill | 0.4 | progression | Беговая дорожка |  | `нет` |
+| Create Quality of Life | 0.4 | quality | Удобства для Create | `D3` (shadow steel) | `позже` |
+| Create Fast Schematic Cannon | 0.4 | quality | Быстрая пушка схем |  | `берем` |
+| Schematic Checker, Blueprinted | 0.4 | quality | Схемы |  | `позже` |
+| Mech Trowel, Olaf's Relative Blocks | 0.4 | quality | Стройка | `D3` (шаблоны) | `позже` |
+| Create Factory Controller | 0.4 | progression | Один экран для всех factory gauge |  | `берем` |
+| Storage Terminal, CC Logistics | 0.4 | progression | Интерфейс логистики |  | `позже` |
+| Create Mobile Packages + addons | 0.4 | progression | Дроны с посылками: переносят предметы без физического соединения (правило 8) | `R8`? | `нет` |
+| Cardboarded Conveynience, Cardboard Things, Colored Packages | 0.4 | progression | Аддоны к посылкам |  | `нет` |
+| Packager SPSIC | 0.4 | progression | Аддоны к посылкам |  | `позже` |
+| Bits 'n' Bobs | 0.4 | progression | Мелкие блоки |  | `позже` |
+| Create: Bits 'n' Tracks | 0.3, 0.4 | progression | Рельсовые детали |  | `позже` |
+| Create Assembly Animation | 0.4 | quality | Анимация сборки; требует Create Aeronautics |  | `нет` |
+| Stellar Create Optimization | 0.4 | quality | Производительность Create; только если spark покажет, что она нужна |  | `позже` |
+| Create Covered | 0.4 | quality | Маскировка механизмов под блоки |  | `позже` |
+| Backtank Trims, Safe Seating | 0.4 | quality | Косметика; Safe Seating еще и защищает AFK-игроков |  | `нет` |
+| Gadgets and Gizmos | 0.4 | progression | Аддон для Create Aeronautics | `D3` | `нет` |
+| Torchmaster | 0.4 | quality | Блокирует спавн мобов |  | `берем` |
 
 ## 7. Война: огнестрел (Alpha 1: только Firearms I–II, D8)
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| TACZ (unofficial NeoForge port) | 0.3, 0.4 | war | Основа оружия |  | `кандидат` |
-| TaCZ Pack Upgrader | 0.3, 0.4 | lib | Нужен TACZ |  | `по родителю` |
+| [TaCZ](https://modrinth.com/mod/timeless-and-classics-zero) (официальный) | 0.3, 0.4 | war | Основа оружия. С ноября 2026 есть официальная версия для NeoForge 1.21.1; неофициальный порт заархивирован |  | `берем` |
+| TaCZ Pack Upgrader | 0.3, 0.4 | lib | Нужен был только неофициальному порту TaCZ |  | `нет` |
 | Elite x Quality Guns | 0.4 | war | Пак оружия; в Alpha 1 только дефолтный пак TACZ (`docs/COMBAT.md`) | `D3` (часть) | `нет` |
-| TACZ Guns Lights addon, TaCZ Addon, TaCZ C, TaCZ Tweaks | 0.4 | war | Аддоны TACZ | `D8` | `кандидат` |
-| TaCZ Mechanics | 0.3, 0.4 | war | Механики оружия | `D8` | `кандидат` |
-| Create: Immersive TACZ Integration | 0.3, 0.4 | war | Крафт оружия через Create |  | `кандидат` |
+| TACZ Guns Lights addon, TaCZ Addon, TaCZ C, TaCZ Tweaks | 0.4 | war | Аддоны TACZ | `D8` | `позже` |
+| TaCZ Mechanics | 0.3, 0.4 | war | Механики оружия | `D8` | `позже` |
+| Create: Immersive TACZ Integration | 0.3, 0.4 | war | Детали оружия через Create. Готовые рецепты рассчитаны на пак Create Armorer, поэтому рецепты для дефолтного пака пишем сами (#101) |  | `берем` |
 | First Aid, Marbled's First Aid, TACZ FirstAid compat | 0.4 | war | Слой ранений; в Alpha 1 ванильное HP (`docs/COMBAT.md`) | `D8` | `позже` |
-| MmmMmmMmmMmm | 0.3, 0.4 | war | Манекен для тестов оружия |  | `кандидат` |
-| Barehanded | 0.4 | war | Бой без оружия |  | `кандидат` |
+| MmmMmmMmmMmm | 0.3, 0.4 | war | Манекен для тестов оружия |  | `берем` |
+| Barehanded | 0.4 | war | Хватать и вращать блоки руками; требует Sable |  | `позже` |
 | Protection Pixel | 0.4 | war | Броня; в Alpha 1 только ванильная (`docs/COMBAT.md`) | `D3` (43 предмета) | `позже` |
 | Locometal Armor | 0.4 | war | Броня; в Alpha 1 только ванильная (`docs/COMBAT.md`) |  | `позже` |
 
@@ -136,13 +169,13 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Corpse + Corpse x Curios compat | 0.3, 0.4 | war | Снаряжение остается на трупе (charter 6) |  | `кандидат` |
+| Corpse + Corpse x Curios compat | 0.3, 0.4 | war | Снаряжение остается на трупе (charter 6) |  | `берем` |
 | Saros Player Ragdoll | 0.4 | war | Ragdoll при смерти | `D9` | `нет` |
-| [Revive Me!](https://modrinth.com/mod/revive-me) | новый | war | Downed и revive, 50+ настроек; нужен Invocore | проверить на сервере | `кандидат` |
-| [Second Wind!](https://www.curseforge.com/minecraft/mc-mods/secondwind) | новый | war | Downed, revive удержанием, самовосстановление за килл; вероятно нужен Lodestone | проверить на сервере | `кандидат` |
-| [PlayerRevive](https://modrinth.com/mod/playerrevive) | новый | war | Downed с кровотечением (CreativeMD); 1.21.1 не подтвержден | проверить на сервере | `кандидат` |
-| [Simple Revive](https://modrinth.com/mod/player-revive) | новый | war | Минимальный downed и revive |  | `кандидат` |
-| [Respawn Delay](https://modrinth.com/mod/respawn-delay) | новый | war | Таймер респавна в spectator; работает с Corpse; только во время войны нужен KubeJS; нужен Collective |  | `кандидат` |
+| [Revive Me!](https://modrinth.com/mod/revive-me) | новый | war | Downed и revive, 50+ настроек; нужен Invocore. Проверяем первым в #92 | проверить на сервере | `кандидат` |
+| [Second Wind!](https://www.curseforge.com/minecraft/mc-mods/secondwind) | новый | war | Запасной вариант для #92. Страница говорит только о revive союзниками; есть самовосстановление за килл, которого нет в `docs/COMBAT.md` | проверить на сервере | `кандидат` |
+| [PlayerRevive](https://modrinth.com/mod/playerrevive) | новый | war | Downed с кровотечением (CreativeMD); вернемся, если первые два не пройдут spike | проверить на сервере | `нет` |
+| [Simple Revive](https://modrinth.com/mod/player-revive) | новый | war | Минимальный downed и revive; вернемся, если первые два не пройдут spike |  | `нет` |
+| [Respawn Delay](https://modrinth.com/mod/respawn-delay) | новый | war | Ожидание в свободном spectator, а `docs/COMBAT.md` его запрещает; нет режима «только во время войны». Пишем свой скрипт |  | `нет` |
 
 ## 9. Война: артиллерия и радары (вне Firearms I–II)
 
@@ -175,10 +208,13 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Steam 'n' Rails (Railways) | 0.4 | economy | Поезда; важны для регионов и торговых путей (charter 7) | `D3` (locometal boilers) | `кандидат` |
-| Create Train Parts, Railway Evolution, Rail Grinding, Movable Tracks, TRMT | 0.4 | economy | Аддоны поездов |  | `кандидат` |
-| Create Railways Navigator + DragonLib | 0.4 | economy | Расписания и навигация |  | `кандидат` |
-| Create: Tracks | 0.3, 0.4 | economy | Рельсы |  | `кандидат` |
+| Steam 'n' Rails (Railways) | 0.4 | economy | Поезда; важны для регионов и торговых путей (charter 7) | `D3` (locometal boilers) | `берем` |
+| Create Train Parts | 0.4 | economy | Детали поездов |  | `берем` |
+| Movable Tracks | 0.4 | economy | Рельсы, которые двигаются с контрапциями |  | `позже` |
+| Railway Evolution | 0.4 | economy | Поезда без сигналов: обесценивает исследование Rail signals |  | `нет` |
+| Rail Grinding, TRMT | 0.4 | economy | Катание по рельсам; тропинки от ходьбы |  | `нет` |
+| Create Railways Navigator + DragonLib | 0.4 | economy | Расписания и навигация |  | `берем` |
+| Create: Tracks | 0.3, 0.4 | economy | Гусеницы для Create Aeronautics |  | `позже` |
 
 ## 12. Территория, команды, карта (D10, C7)
 
@@ -186,14 +222,16 @@
 | --- | --- | --- | --- | --- | --- |
 | FTB Teams | 0.3, 0.4 | economy | Команды; нужен Warring Nations (`docs/FACTIONS.md`); в 0.4 ломался на offline UUID | `OFFLINE` | `берем` |
 | FTB Chunks | 0.4 | economy | Приваты для Warring Nations (`docs/FACTIONS.md`); карта заменена Xaero's | `OFFLINE` | `берем` |
-| Warring Nations 4.0.0 | 0.4 | economy | Нации, приваты, войны, дипломатия (`docs/FACTIONS.md`); 5.0 — запасной вариант | `OFFLINE` | `берем` |
-| FTB Chunks Aerospace, FTB Xaero compat | 0.4 | lib | Идут за FTB Chunks / Xaero |  | `по родителю` |
-| Xaero's Minimap + World Map | 0.3, 0.4 | quality | Карта; нужны на сервере для отслеживания команды |  | `кандидат` |
-| Explorer's Compass, Nature's Compass | 0.4 | economy | Поиск структур и биомов; влияет на региональный дефицит; тир после green, решит #121 (`docs/TIERS.md`) |  | `кандидат` |
-| Chunky + Chunky Border | 0.3 | foundation | Прегенерация и статичная граница мира | `C7` | `кандидат` |
-| [FlexBorder](https://modrinth.com/mod/flexborder) | новый | war | Граница, которая двигается и сужается по расписанию; показывает зону на карте Xaero's | `C7` | `кандидат` |
-| [BattleGround Worldborder](https://modrinth.com/mod/battleground-worldborder-blue-zone) | новый | war | Сужение зоны до 100 этапов; 52 скачивания, известный баг | `C7` | `кандидат` |
-| Distant Horizons | 0.4 | quality | Дальняя прорисовка; крашится вместе с Chunky | `C7` | `кандидат` |
+| Warring Nations 4.0.0 | 0.4 | economy | Нации, приваты, войны, дипломатия (`docs/FACTIONS.md`); 5.0 — запасной вариант. Требует точные версии FTB: Library 2101.1.35, Teams 2101.1.10, Chunks 2101.1.21 — не обновлять | `OFFLINE` | `берем` |
+| FTB Xaero compat | 0.4 | lib | Идет за FTB Chunks / Xaero |  | `по родителю` |
+| FTB Chunks Aerospace | 0.4 | lib | Для Sable; идет вместе с авиацией | `OUT-A1` | `позже` |
+| Xaero's Minimap + World Map | 0.3, 0.4 | quality | Карта; нужны на сервере для отслеживания команды |  | `берем` |
+| Explorer's Compass, Nature's Compass | 0.4 | economy | Поиск структур и биомов; влияет на региональный дефицит; тир после green, решит #121 (`docs/TIERS.md`) |  | `позже` |
+| Chunky | 0.3 | foundation | Прегенерация мира | `C7` | `берем` |
+| Chunky Border | 0.3 | foundation | Хватает ванильной границы | `C7` | `нет` |
+| [FlexBorder](https://modrinth.com/mod/flexborder) | новый | war | Граница по расписанию и режим battle royale; хватает ванильной границы | `C7` | `нет` |
+| [BattleGround Worldborder](https://modrinth.com/mod/battleground-worldborder-blue-zone) | новый | war | Сужение зоны до 100 этапов; 52 скачивания, известный баг | `C7` | `нет` |
+| Distant Horizons | 0.4 | quality | Дальняя прорисовка; в 0.4 зависала и крашилась вместе с Chunky | `C7` | `позже` |
 
 ## 13. Экономика (D11)
 
@@ -209,52 +247,59 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Farmer's Delight | 0.3, 0.4 | progression | Готовка |  | `кандидат` |
-| AppleSkin | 0.3, 0.4 | quality | Показывает сытость |  | `кандидат` |
-| Spice of Life: Carrot Edition | 0.4 | progression | Бонус за разнообразную еду |  | `кандидат` |
-| Right Click Harvest | 0.4 | quality | Сбор урожая правым кликом |  | `кандидат` |
-| Create Integrated Farming, Central Kitchen, Food, Bitterballen, Deep Fried, Ratatouille + Fried Delights | 0.4 | progression | Автоматизация еды | `D3` (часть) | `кандидат` |
-| Create Buzzy Beez | 0.4 | progression | Механические пчелы-дроны для строительства и логистики; сами переносят предметы. Убраны из Agriculture (`docs/TIERS.md`) | `R8` | `кандидат` |
-| Addictives | 0.4 | quality | Наркотики | `D3` `R8`? | `кандидат` |
+| Farmer's Delight | 0.3, 0.4 | progression | Готовка |  | `берем` |
+| AppleSkin | 0.3, 0.4 | quality | Показывает сытость |  | `берем` |
+| Spice of Life: Carrot Edition | 0.4 | progression | Дает дополнительные сердца, а баланс в `docs/COMBAT.md` рассчитан на 20 HP |  | `нет` |
+| Right Click Harvest | 0.4 | quality | Сбор урожая правым кликом |  | `берем` |
+| Create Integrated Farming | 0.4 | progression | Agriculture на green (`docs/TIERS.md`) |  | `берем` |
+| Create Central Kitchen | 0.4 | progression | Автоматизация Farmer's Delight |  | `берем` |
+| Create Food, Bitterballen, Deep Fried, Ratatouille + Fried Delights | 0.4 | progression | Автоматизация еды | `D3` (часть) | `позже` |
+| Create Buzzy Beez | 0.4 | progression | Механические пчелы-дроны для строительства и логистики; сами переносят предметы. Убраны из Agriculture (`docs/TIERS.md`) | `R8` | `нет` |
+| Addictives | 0.4 | quality | Наркотики | `D3` `R8`? | `позже` |
 
 ## 15. Хранение
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Sophisticated Backpacks / Storage / Core + Create integrations | 0.4 | progression | Рюкзаки и хранилища; убрать Ender Linker и беспроводные апгрейды | `D3` `R8` | `кандидат` |
-| Traveler's Backpack | 0.3 | progression | Рюкзаки | `D3` | `кандидат` |
+| Sophisticated Backpacks / Storage / Core + Create integrations | 0.4 | progression | Рюкзаки и хранилища; убрать Ender Linker и беспроводные апгрейды | `D3` `R8` | `берем` |
+| Traveler's Backpack | 0.3 | progression | Дублирует Sophisticated Backpacks | `D3` | `нет` |
 | Curios API | 0.3, 0.4 | lib | Слоты снаряжения |  | `по родителю` |
 
 ## 16. Стройка и декор
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Create Deco | 0.4 | quality | Декор | `D3` (синие лампы) | `кандидат` |
-| Design n' Decor, Lift n' Load | 0.4 | quality | Декор и подъемники |  | `кандидат` |
-| Create: Copycats+, Create Extra Copycats / Extra Copycats, Copy Foxies | 0.3, 0.4 | quality | Copycat-блоки |  | `кандидат` |
-| Pipe Organs, Rolling Tones | 0.4 | quality | Музыка |  | `кандидат` |
+| Create Deco | 0.4 | quality | Декор | `D3` (синие лампы) | `берем` |
+| Design n' Decor | 0.4 | quality | Декор |  | `берем` |
+| Lift n' Load | 0.4 | quality | Подъемники; требует Create Aeronautics | `OUT-A1` | `позже` |
+| Create: Copycats+ | 0.3, 0.4 | quality | Copycat-блоки |  | `берем` |
+| Create Extra Copycats / Extra Copycats, Copy Foxies | 0.3, 0.4 | quality | Copycat-блоки |  | `позже` |
+| Pipe Organs | 0.4 | quality | Музыка |  | `позже` |
+| Rolling Tones | 0.4 | quality | Звуки колес для Create Aeronautics |  | `позже` |
 | Etched | 0.4 | quality | Пластинки и музыка; не в Alpha 1 (`docs/TIERS.md`) |  | `позже` |
 
 ## 17. Компьютеры
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| CC: Tweaked | 0.4 | progression | Компьютеры |  | `кандидат` |
-| Advanced Peripherals, CC Create, CCC Bridge, CC Redstone Link bridge, Create Redstone Link GUI, Power Chip | 0.4 | progression | Аддоны CC | `R8`? (беспроводные периферии) | `кандидат` |
+| CC: Tweaked | 0.4 | progression | Компьютеры |  | `позже` |
+| Advanced Peripherals, CC Create, CCC Bridge, CC Redstone Link bridge, Create Redstone Link GUI, Power Chip | 0.4 | progression | Аддоны CC | `R8`? (беспроводные периферии) | `позже` |
 
 ## 18. Генерация мира и деревья
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `кандидат` |
-| Midgard | 0.3, 0.4 | foundation | Генерация мира |  | `кандидат` |
-| Oh The Trees You'll Grow, Treeplacer, Leaves Be Gone, Falling Leaves | 0.3, 0.4 | quality | Деревья |  | `кандидат` |
+| Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `берем` |
+| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; решает #121 вместе с регионами, до создания мира |  | `кандидат` |
+| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (#121) |  | `кандидат` |
+| Leaves Be Gone | 0.3, 0.4 | quality | Быстрое опадание листвы |  | `берем` |
+| Falling Leaves | 0.3, 0.4 | quality | Падающие листья |  | `позже` |
 | Vista | 0.4 | quality | Мониторы и камеры; не в Alpha 1 (`docs/TIERS.md`) | `D3` | `позже` |
 | Northstar | 0.4 | progression | Планеты и ракеты | `D12` `D7` `OUT-A1` | `позже` |
 | Create Nuclear + radiation | 0.4 | progression | Ядерка | `D12` `D3` `OUT-A1` | `позже` |
-| [The Afterdark](https://modrinth.com/mod/the-afterdark) | новый | war | Темное измерение с ресурсами; кандидат на альтернативу Nether/End (D3), но это снова измерение |  | `кандидат` |
-| [Integrated Dungeons and Structures](https://modrinth.com/mod/idas) | новый | war | Данжи в стиле Create; тянет Quark и Supplementaries | `R8` бюджет | `кандидат` |
-| [NoDim](https://modrinth.com/mod/no-dim) | новый | foundation | Закрывает Nether/End gamerule; только сервер. Альтернатива: скрипт KubeJS из 0.4 |  | `кандидат` |
+| [The Afterdark](https://modrinth.com/mod/the-afterdark) | новый | war | Темное измерение с ресурсами; кандидат на альтернативу Nether/End (D3), но это снова измерение |  | `нет` |
+| [Integrated Dungeons and Structures](https://modrinth.com/mod/idas) | новый | war | Данжи в стиле Create; тянет Quark и Supplementaries | `R8` бюджет | `нет` |
+| [NoDim](https://modrinth.com/mod/no-dim) | новый | foundation | Закрывает Nether/End gamerule; только сервер. Альтернатива: скрипт KubeJS из 0.4 |  | `берем` |
 
 ## 19. Загрязнение (OUT-A1)
 
@@ -266,22 +311,26 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| ServerCore, Lithium, FerriteCore, ModernFix, Saturn | 0.3, 0.4 | quality | Производительность сервера |  | `кандидат` |
-| Clumps, Alternate Current, Packet Fixer | 0.3, 0.4 | quality | Производительность и сеть |  | `кандидат` |
-| FastFurnace, FastWorkbench, FastSuite | 0.3, 0.4 | quality | Быстрые рецепты |  | `кандидат` |
-| spark | 0.3, 0.4 | quality | Нужен для критерия TPS |  | `кандидат` |
-| FTB Backups 3 | 0.3 | foundation | Бэкапы |  | `кандидат` |
-| I Have Slept | 0.3, 0.4 | quality | Сон в мультиплеере |  | `кандидат` |
+| ServerCore, Lithium, FerriteCore, ModernFix | 0.3, 0.4 | quality | Производительность сервера |  | `берем` |
+| Saturn | 0.3, 0.4 | quality | Экономию памяти уже дают FerriteCore и ModernFix |  | `нет` |
+| Clumps, Alternate Current, Packet Fixer | 0.3, 0.4 | quality | Производительность и сеть |  | `берем` |
+| FastFurnace, FastWorkbench, FastSuite | 0.3, 0.4 | quality | Быстрые рецепты |  | `берем` |
+| spark | 0.3, 0.4 | quality | Нужен для критерия TPS |  | `берем` |
+| FTB Backups 3 | 0.3 | foundation | Бэкапы |  | `берем` |
+| I Have Slept | 0.3, 0.4 | quality | Хватает ванильного gamerule `playersSleepingPercentage` |  | `нет` |
 
 ## 21. Клиент: графика, звук
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Sodium, Reese's Sodium Options, Sodium Extras, Sodium Dynamic Lights | 0.3, 0.4 | quality | Графика |  | `кандидат` |
-| Iris + Iris Flywheel Compat | 0.3, 0.4 | quality | Шейдеры |  | `кандидат` |
-| ImmediatelyFast, Entity Culling, Dynamic FPS, BadOptimizations, MRU | 0.4 | quality | Производительность клиента |  | `кандидат` |
-| Sound Physics Remastered, Ambient Sounds, Sounds | 0.4 | quality | Звук |  | `кандидат` |
-| CustomSkinLoader | 0.3, 0.4 | quality | Скины в offline mode |  | `кандидат` |
+| Sodium, Reese's Sodium Options, Sodium Extras | 0.3, 0.4 | quality | Графика |  | `берем` |
+| Sodium Dynamic Lights | 0.3, 0.4 | quality | Графика |  | `позже` |
+| Iris + Iris Flywheel Compat | 0.3, 0.4 | quality | Шейдеры |  | `берем` |
+| ImmediatelyFast, Entity Culling, Dynamic FPS | 0.4 | quality | Производительность клиента |  | `берем` |
+| BadOptimizations, MRU | 0.4 | quality | Производительность клиента |  | `позже` |
+| Sound Physics Remastered | 0.4 | quality | Выстрелы звучат иначе за стенами |  | `берем` |
+| Ambient Sounds, Sounds | 0.4 | quality | Звук |  | `позже` |
+| CustomSkinLoader | 0.3, 0.4 | quality | Скины в offline mode |  | `берем` |
 | Exposure + Catalog, Expanded, Polaroid, Exposure Detective | 0.4 | quality | Фотоаппараты; не в Alpha 1 (`docs/TIERS.md`) |  | `позже` |
 | WaterMedia + YouTube plugin | 0.4 | quality | Видео в игре; не в Alpha 1 (`docs/TIERS.md`) |  | `позже` |
 
@@ -325,4 +374,6 @@
 ## Открытые вопросы
 
 - **Альтернатива Nether/End (D3):** ни один мод не подходит хорошо. Вариант — своя структура через KubeJS или datapack, одна спорная точка на регион (charter 9). Решает Nikita.
-- **Таймер респавна только во время войны:** у Respawn Delay нет такого переключателя; нужен KubeJS или смена конфига. Пока ждет респавна, игрок в spectator может разведывать — это вопрос дизайна.
+- **Таймер респавна только во время войны:** готового мода нет, пишем свой скрипт (`docs/COMBAT.md`).
+- **Регионы (#121):** Midgard и его деревья выбираем вместе с регионами, до создания мира.
+- **Рецепты патронов через Create:** в 0.4 их давал TaCZ Creatified, страницу мода найти не удалось. Нужны свои рецепты (#101).
