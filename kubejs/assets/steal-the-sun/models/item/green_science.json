@@ -1,6 +1,7 @@
 {
-  "parent": "item/generated",
+  "parent": "steal-the-sun:item/science_pack/tube",
   "textures": {
-    "layer0": "steal-the-sun:item/green_science"
+    "liquid": "steal-the-sun:item/science_pack/liquid_green",
+    "surface": "steal-the-sun:item/science_pack/surface_green"
   }
 }

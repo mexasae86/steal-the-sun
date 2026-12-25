@@ -6,115 +6,159 @@ hash = "ce809d62b0deec8b51b98281e1c77defc2ba5d28a935d764bf94ed1fc073d3c0"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/black_science.json"
-hash = "2332f2434864ed016c4cc76b4aab6ce19b27f0c99891a0bee2c5b3509044a109"
+hash = "8c0f5d8ba28fe654c58d97cc989a43dc6eea35c9685c3b60b06ed9c0207ea424"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/blue_science.json"
-hash = "b48373ca29ed446697062f64982042675f4e372f6399fd40f0e3e84060389da9"
+hash = "ad977c03ff1467027219702971d9494013a923ee15c9b842e0dd1fd64da80c48"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/green_science.json"
-hash = "cd0a3c98fc399fc5c0b836fc18064314b212fa10c81f226e4438cf9cf8694bc2"
+hash = "141c67fec6fae72106a53502f3ebccbbd0ffd4b2cf09a663699f79e32d2ac192"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/green_science_base.json"
-hash = "313eb11c985f9bd44ffda1af98c5677ac1d5ed7815a22b79e85375358943292d"
+hash = "0b8dd8fbbe4c2629f6ca6f1ccf900f61d8d7913bcf1039e5ce0aa007d2f375a0"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/incomplete_black_science.json"
-hash = "8a75d7d3af8da8702744a8b12c7463d30f45180ce30af63710f474d063af7a5a"
+hash = "d18152c2c1e23a8daaf0aa58933f06e6013579328c12ee69472d42e431b55cb5"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/incomplete_blue_science.json"
-hash = "08351db18c80b12b187db233553c2f4da820b8aa9abc0cf55501fcf4894d362b"
+hash = "0527e237a39692a405e48760083188b05b6cfa3fb5a8741658bcb0fc7ce680d0"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/incomplete_green_science.json"
-hash = "0c5671569968b5ba7348e3855bf013d5a84df8b231b2edf88f2a0979bbc30f3c"
+hash = "f84abe6a488cb45f03ac9d7f46af64bb1ec961899f298437b2d68a72fa9e6a37"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/incomplete_purple_science.json"
-hash = "0a8bc38cab446f2b3b842b942c5f5e25fcdbada9084ba401916d0cc55ef018bb"
+hash = "337a1fd7ddcecf41a4293c05f02ac13f63622777203e0a31be00574bc6bb85ec"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/incomplete_white_science.json"
-hash = "465742e70d04d43190ad03984d6393e09f538dd07435a256820a4018726dd1d4"
+hash = "d7512ba7dbec89f75848400aaf4fac2b381806077d2d185faf139d9fb441ab44"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/incomplete_yellow_science.json"
-hash = "b72cacfa0b959a8cf13a8d9f08a95f32aa6840c3e8499f8ddfdca86076a5c4dd"
+hash = "cc0b1f6aa59224cb111bdd920df6478db17586cf415ef815ba5ae18e98817f82"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/purple_science.json"
-hash = "98650823800d28256fb13165435caeb315c0c6aa51ec308e04030b81542990f2"
+hash = "f3246931b02eb4ecb388eb42785d3bfbe0a6477ab9849d11448bb01e46dfede5"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/red_science.json"
-hash = "d579158936c905547adc0d0f51371dc2e752d1adea39e9180f8ff7201db288f7"
+hash = "cd8ed0b66b4a46bfa1b19ef8792a4631b44f3d9f283eb8d9cfbd40d2b23c7da5"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/science_pack/tube.json"
+hash = "994863b307f5020ae5b502dd5dad3f57c88870127a1af7c371fabfec719f8b61"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/science_pack/tube_open.json"
+hash = "6768892f2cafcdfaac72fdd721b5cf618016cb08f3796cd7fe0dd1c993e5e36f"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/models/item/science_pack/tube_parts.json"
+hash = "292137791bcebc53017dea1eadfcf743eff43a2a35690c035667821276aec717"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/white_science.json"
-hash = "9b64ac6162b9f84efea5c3ddc8057f805a925817a478efb91fe4b052daf7d5db"
+hash = "71da349f111fe4a506a28b7b513bc5b46a7bf8821332c428c2c5615180ddf47e"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/yellow_science.json"
-hash = "ae8f0525aa634b78e4690b9046de255ba5a3eaf7612976a4c3cf47a8a2445cf7"
+hash = "6646c89d15d5cc7e7a6826d2beb152ae2b1fecfba5a50961985d551e0ea0a5a2"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/black_science.png"
-hash = "9b5cbef75e0036f534749eddfd39419e7d383e1a1a4477701c1fa1f1876ef4ed"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/dark_top.png"
+hash = "d5ff22b75243232e01487f068124db2bc9b4b4eb2bd9696f465ecacf8c0ea7f3"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/blue_science.png"
-hash = "79d2ca6c18d27a41a9c0fe4c42af2db14944f12760ce2003496437e1ee7d57d9"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/glass.png"
+hash = "84f435f934d5f4bc42197f2058e70836f052735dc305b28b69a029eb1be1faf2"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/green_science.png"
-hash = "a03694e4737ea4d066803e846abc7005a3a53c3cdfae62ea6e60e2cef2606303"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/iron.png"
+hash = "925056bbda02ffe3dbe96fc384309a0d64fa3a3b5b2c1e9918f88185e580eaf7"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/green_science_base.png"
-hash = "2054f33ecb718598a487e558f32148bf52adeb9f399499f4c897372426d72a00"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/iron_dark.png"
+hash = "2f4f5c69b2b8e83d067e133be8fb0c2811cb70b9407545ced68981371e7a698f"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/incomplete_black_science.png"
-hash = "caff155a0a815d27f3901af87c9ec35e7f19ac9e07d1eeb86970ea688f7697d8"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/iron_light.png"
+hash = "a2ac8b3d052cc85791af93a5ee3276c696cbd92be8ff216bf83765c85eedc8b6"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/incomplete_blue_science.png"
-hash = "c63803da619c438e18647321076a47c467cefd7443cd05d5f1ba6d63a23f53d0"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/iron_top.png"
+hash = "dcc20f0286b8df4a50e15beffe9edab22247b9d6afebd63702c7553a663b1486"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/incomplete_green_science.png"
-hash = "f26770e6b83db8c4649de029a21b3fcab08e54210077fb1e98ce20d53d302b0b"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/light_top.png"
+hash = "2c05b7b6aa32cf20f930493072b7d40dc2b8a200f0c6ba6b041a39e70c04d4f1"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/incomplete_purple_science.png"
-hash = "eb2f90a9d5024bf8cce95a3ed86d4750dded5673fe654a5a81259fd7acef71bf"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/liquid_black.png"
+hash = "8b2a16613633d24d906c866c3441cca01eac3dbebbec22416a71f28105893425"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/incomplete_white_science.png"
-hash = "c96a8bcb0b1071f4e5d951e556c79bc6fdc1b092795e0182be9582e1623f5c94"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/liquid_blue.png"
+hash = "d81a47523f6843f824ffb2ea26013de02bf9f48242804dfed9e5ce260fea7dbd"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/incomplete_yellow_science.png"
-hash = "22a4bd9c1919188833049ad82b224bc11e1fc876560b779d93f5c36cb7ed604f"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/liquid_green.png"
+hash = "5b6fc8de716d632004385a95e2935fd5cb469e0834b2f5df3f7d336ae2169397"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/purple_science.png"
-hash = "1524ba24e53f0cbbf0e646f1372942a309975e827a9b7568e4fa9ea3fe181f69"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/liquid_purple.png"
+hash = "a178662c9814287f5f9a97475f0b40b64618a5bc74e3e66350528cf8098fa0b7"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/red_science.png"
-hash = "0d44be0cd081c1d7b04478e80ea0ab07e217fbc27119b010fbee106ed402d284"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/liquid_red.png"
+hash = "4353e742492d7e673c1e7407dc9ca5e7394180c65dec30cca64db9c4fd74c3af"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/white_science.png"
-hash = "c19231832561c87cdbea6f1bbb7e3cf1c588602679cc856900f3620beb1595f6"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/liquid_white.png"
+hash = "517aa7e98c6eff29f01cc93d0e160bc2d6d3a4688511b696b8128d628e14d01d"
 
 [[files]]
-file = "kubejs/assets/steal-the-sun/textures/item/yellow_science.png"
-hash = "32316ed66809be5e59f9a49ea9e29609ec3f87c41580b4bb67a91c8d6f4a15c9"
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/liquid_yellow.png"
+hash = "238a1b745e07d74bd32cee39a71684a38e39b609e517781092aa0c90df485579"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/rim.png"
+hash = "633c18ae7d9123b24deda977496d3da3c9a54342fde866f46a7dc72683cf34ee"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_black.png"
+hash = "d84d5ab670eccc84708d323a8dcdb9449ce07d2a339815661c3d0e7f178ee119"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_blue.png"
+hash = "2d785990d6204b5fa4a85211b0fecdff3d398756e249cddd0bf0117ab1c0af63"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_green.png"
+hash = "9084ffb1b7bd157a2ac69e36e7707844908580be596098c4466390271371fbb4"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_purple.png"
+hash = "4f6e71ea5784d02f283063bfb91726b1e9442fb6c53ab915d7657a4229757b11"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_red.png"
+hash = "06ae3f2f60d026d20b994c1fd552e67ead17e9c3d16beab8870b818d05f44279"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_white.png"
+hash = "4f62b227b326b3802ba6052a7b45a9d0c6e7caf3168b49e0dadc1d40b5b0a9be"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_yellow.png"
+hash = "36eabcbc6d66d388dc1b300fb64439db4c4483797d88f60890adf9e48efcb20a"
 
 [[files]]
 file = "kubejs/startup_scripts/science_packs.js"
