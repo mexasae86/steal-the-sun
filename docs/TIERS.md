@@ -59,7 +59,7 @@
 | **Fast inserter** | mechanical arm | Automation 2 |
 | **Logistics 2** | brass tunnel, фильтры, item silo, train observer (без andesite funnel/tunnel — они на red) | Automation 2 |
 | **Circuit network** | redstone link, сенсоры | Automation 2 |
-| **Kinetic energy 2** | тяжелая кинетика (Petrol's Parts, Linear Bearing, Create Connected и т. д.) | Kinetic energy 1, Automation 2 |
+| **Kinetic energy 2** | тяжелая кинетика (Petrol's Parts, Create Connected и т. д.) | Kinetic energy 1, Automation 2 |
 
 **Copper и жидкости**
 
@@ -120,11 +120,12 @@
 
 ## Открытые вопросы
 
-- Электричество: сеть — Create Power Grid (решение Nikita, 25 дек 2026). Провода TFMG убираем; убирать ли генераторы TFMG, решаем в #84. Проверить в игре: Device Connector питает машину TFMG. По метаданным Power Grid 0.6.2 поддерживает TFMG от 1.3.0 до 1.4.0 (не включая).
+- Электричество: сеть — Create Power Grid (решение Nikita, 25 дек 2026). Какие части TFMG убираем (провода, генераторы и прочее) — в `docs/MODS.md`. Проверить в игре: Device Connector питает машину TFMG. По метаданным Power Grid 0.6.2 поддерживает TFMG от 1.3.0 до 1.4.0 (не включая).
 - Алюминий: в TFMG 1.3.1 его получают только в chemical vat с электродами, а electrode holder в 0.4 открывался на blue (Advanced electronics). Поэтому на green алюминия нет, и предметы из него (инструменты, шестерни, caution blocks, катушка) ждут следующего тира вместе с Engine. Проверено по рецептам, не в игре.
 - Нефть на green пока некуда тратить: переработка на black, двигатели позже.
 - Вольфрам в Create Metallurgy: руда есть только в Nether, а он закрыт (D3). Нужна руда в верхнем мире или скрытие предметов из вольфрама.
 - Возможный тупик на red (по описаниям рецептов, в игре не проверено): electron tube требует nether quartz, Nether закрыт, а дробление ради кварца идет через crushing wheel, который на green. Вариант: рецепт для millstone на red.
 - Рецепты всех science packs: проектируем последними, см. «Пакеты» и #97.
+- Где открывать Torchmaster (он в списке модов, #85). В 0.4 он был в дешевом red-исследовании Optics, которого в этом дереве нет.
 - Компасы — после #121.
 - Нужен ли статус `нет` для Create Buzzy Beez (переносит предметы без соединения, `R8`), см. #85.
