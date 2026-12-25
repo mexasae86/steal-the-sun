@@ -8,6 +8,8 @@ name: Deploy to exaroton
 on:
   push:
     tags: ['v*']
+    branches: [main]
+    paths: ['pack.toml', 'index.toml', 'mods/**', 'config/**', 'kubejs/**', 'server-overrides/**']
   workflow_dispatch:
     inputs:
       ref:
