@@ -4,7 +4,7 @@
 
 | Что | Где лежит | Как использовать |
 | --- | --- | --- |
-| Предметы и текстуры science packs | Это репо, `kubejs/` | Как есть (уже оставлены) |
+| Предметы science packs | Это репо, `kubejs/` | Как есть (уже оставлены); текстуры перерисованы 25 дек 2026 |
 | Research tree v2: названия как в Factorio, тиры, стоимости, пререквизиты (113 исследований) | Инстанс 0.4, `kubejs/server_scripts/steal_the_sun_tree.js`, каталог-таблица | Черновик tier map, урезанный до грубого гейтинга |
 | Генератор дерева и leak audit (`audit.py`, `tree.py`, `assign.py`, `emi_gen.py`) | `Claude outputs/research-audit/` у Nikita | Доказывает, что ни один рецепт не утекает за свой тир, если Researchd остается |
 | Обертка одного эффекта `RE` и mixin-мод `sts_researchd_sync` | Инстанс 0.4 | Обязательны, если Researchd остается (см. PITFALLS) |
