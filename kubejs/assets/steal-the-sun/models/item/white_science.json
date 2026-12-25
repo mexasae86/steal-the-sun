@@ -1,6 +1,19 @@
 {
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "steal-the-sun:item/white_science"
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "steal-the-sun:item/science_pack/tube",
+    "textures": {
+      "liquid": "steal-the-sun:item/science_pack/liquid_white",
+      "surface": "steal-the-sun:item/science_pack/surface_white"
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "steal-the-sun:item/white_science"
+      }
+    }
   }
 }
