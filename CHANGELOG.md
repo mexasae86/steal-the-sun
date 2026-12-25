@@ -5,6 +5,7 @@
 ## 0.1.0-dev (rebuild)
 
 - Текстуры: новый вид science packs — железная колба вместо бутылки, 7 цветов, незавершенные версии и заготовка green science.
+- Первая партия модов Alpha 1 из `docs/MODS.md` (#85): Create, KubeJS Create, JEI, моды производительности для сервера и клиента и их библиотеки. В CONTRIBUTING.md исправлена версия NeoForge (21.1.268).
 - Docs: `docs/TIERS.md` — на green вернулись Oil gathering, Concrete, Advanced material processing и Electric energy 1, туда же переехал spout; сеть электричества — Create Power Grid; рецепты science packs проектируем в конце, остальные изменения рецептов — в #128 (#83). Командный банк убран из Alpha 1 в `docs/ECONOMY.md`. Строки 4, 6, 11 и 12 в `docs/DECISIONS.md` обновлены.
 - Docs: `docs/TIERS.md` — tier map от старта до green science (P1, #83): исследования открывают главы Create по порядку, старт — только ванилла с триггерами как в Factorio 2.0, Firearms I на red и II на green, торговля на green, claims и война свободны. В `docs/MODS.md` фото, музыка и ТВ — `позже`, добавлен Create Buzzy Beez; строка 4 в `docs/DECISIONS.md` обновлена.
 - Docs: `docs/ECONOMY.md` переработан (#87): магазины Create 6 и Numismatics где угодно, цены ставят игроки, заявки на покупку, оптовая торговля через Salepoint, командный банк, стартовые деньги из конфига Numismatics, свой мост Numismatics → казна Warring Nations. Строка 11 в `docs/DECISIONS.md` и `docs/MODS.md` обновлены.

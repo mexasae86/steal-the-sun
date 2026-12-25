@@ -1,0 +1,13 @@
+name = "Sodium Extras"
+filename = "sodium_extras-2.0.2+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vqqx0QiE/versions/HbKECkBC/sodium_extras-2.0.2%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "13658e2094042c8c188ff1ec322d4bc82b99c7f09942a55325d00c5d3222c37cf687d8ca08373a00434485b3c9e00b527344b77629a47759dbf7aa3d8a48fb70"
+
+[update]
+[update.modrinth]
+mod-id = "vqqx0QiE"
+version = "HbKECkBC"
