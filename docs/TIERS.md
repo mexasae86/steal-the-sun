@@ -40,7 +40,7 @@
 | **Automation** | пресс, миксер, basin, depot, millstone, whisk, **Basic Burner (Create Low-Heated)** вместо Blaze Burner | первые триггеры |
 | **Kinetic energy 1** | gearshift, clutch, chain drive, speedometer, stressometer, mechanical bearing, 6-way gearbox, **windmill bearing и паруса** | первые триггеры |
 | **Logistics** | belt, chute, weighted ejector, **andesite funnel и tunnel** | Automation |
-| **Electronics** | display board, nixie tube, pulse repeater и extender, rose quartz lamp, **electron tube** | Automation |
+| **Electronics** | display board, nixie tube, pulse repeater и extender, rose quartz lamp, **electron tube**, Torchmaster (блокирует спавн мобов) | Automation |
 | **Resource gathering** | дрель, пила, harvester, plough, encased fan, sandpaper, катализаторы вентилятора (Create Connected) | Automation |
 | **Storage 1** | Sophisticated Storage: бочки, сундуки, апгрейды; item vault, toolbox | Logistics |
 | **Military + Firearms I** | Firearms I (`docs/COMBAT.md`: пистолеты, двустволки, переломные ружья) и патроны через Create; target dummy | Automation |
@@ -126,6 +126,5 @@
 - Вольфрам в Create Metallurgy: руда есть только в Nether, а он закрыт (D3). Нужна руда в верхнем мире или скрытие предметов из вольфрама.
 - Возможный тупик на red (по описаниям рецептов, в игре не проверено): electron tube требует nether quartz, Nether закрыт, а дробление ради кварца идет через crushing wheel, который на green. Вариант: рецепт для millstone на red.
 - Рецепты всех science packs: проектируем последними, см. «Пакеты» и #97.
-- Где открывать Torchmaster (он в списке модов, #85). В 0.4 он был в дешевом red-исследовании Optics, которого в этом дереве нет.
 - Компасы — после #121.
 - Нужен ли статус `нет` для Create Buzzy Beez (переносит предметы без соединения, `R8`), см. #85.
