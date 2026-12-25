@@ -78,7 +78,7 @@
 | **Advanced material processing** | литье и сплавы Create Metallurgy | Steel processing |
 | **Concrete** | бетон TFMG | Advanced material processing |
 | **Oil gathering** | pumpjack и добыча нефти (TFMG) | Fluid handling, Steel processing |
-| **Electric energy 1** | первые генераторы, провода и приборы; система одна, какая — решаем в #84 (D6) | Steam power, Coal coke production |
+| **Electric energy 1** | первые генераторы, провода и приборы **Create Power Grid** и Device Connector, через который питаются машины TFMG | Steam power, Coal coke production |
 
 **Война, поезда, логистика, торговля и прочее**
 
@@ -120,9 +120,8 @@
 
 ## Открытые вопросы
 
-- Электричество: TFMG или Create Power Grid (D6, #84). Нужно решить до сборки Electric energy 1.
+- Электричество: сеть — Create Power Grid (решение Nikita, 25 дек 2026). Провода TFMG убираем; убирать ли генераторы TFMG, решаем в #84. Проверить в игре: Device Connector питает машину TFMG. По метаданным Power Grid 0.6.2 поддерживает TFMG от 1.3.0 до 1.4.0 (не включая).
 - Алюминий: в TFMG 1.3.1 его получают только в chemical vat с электродами, а electrode holder в 0.4 открывался на blue (Advanced electronics). Поэтому на green алюминия нет, и предметы из него (инструменты, шестерни, caution blocks, катушка) ждут следующего тира вместе с Engine. Проверено по рецептам, не в игре.
-- Если выберем электричество TFMG: маленькому генератору нужны capacitor и магнит. В 0.4 capacitor и Polarizer, который делает магниты, были на blue, а сам Polarizer требует voltmeter с магнитом. Без Polarizer магнит дает только удар молнии. Нужно открыть capacitor на green и добавить рецепт первого магнита. Проверено по рецептам, не в игре.
 - Нефть на green пока некуда тратить: переработка на black, двигатели позже.
 - Вольфрам в Create Metallurgy: руда есть только в Nether, а он закрыт (D3). Нужна руда в верхнем мире или скрытие предметов из вольфрама.
 - Возможный тупик на red (по описаниям рецептов, в игре не проверено): electron tube требует nether quartz, Nether закрыт, а дробление ради кварца идет через crushing wheel, который на green. Вариант: рецепт для millstone на red.
