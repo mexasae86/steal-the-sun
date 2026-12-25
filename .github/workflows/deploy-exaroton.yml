@@ -1,6 +1,7 @@
 name: Deploy to exaroton
 
 # Деплой пака на сервер exaroton через API. Подробности: docs/DEPLOY.md.
+# - Merge в main, если изменились файлы пака: настоящий деплой этого коммита.
 # - Push tag v* (например, v0.1.0): настоящий деплой этого tag.
 # - Вручную (Actions → Deploy to exaroton → Run workflow): по умолчанию dry run, только план.
 # Сервер должен быть выключен. Workflow его не запускает и не останавливает.
