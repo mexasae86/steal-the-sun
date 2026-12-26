@@ -161,6 +161,46 @@ file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_yellow.pn
 hash = "36eabcbc6d66d388dc1b300fb64439db4c4483797d88f60890adf9e48efcb20a"
 
 [[files]]
+file = "kubejs/client_scripts/design_rules.js"
+hash = "969a25e8afd4f93057759a81d0604ada18ebe351b0774115a432c1b89ac89cfc"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/non_treasure.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/on_mob_spawn_equipment.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/on_random_loot.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/on_traded_equipment.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/tradeable.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/treasure.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/server_scripts/design_rules.js"
+hash = "0051d8033478ceb9e1b27d21c10fd8fc4770f60cf3f08b9a34aafce62c8c6ebd"
+
+[[files]]
+file = "kubejs/startup_scripts/design_rules.js"
+hash = "622eba146a446c8b861ec6f6a92d52067264aea4fcfca0b75d05e26397420caf"
+
+[[files]]
 file = "kubejs/startup_scripts/science_packs.js"
 hash = "2e6b780f5b48894c26f36cab04a24cd6d9b7adb923e52237ac91cb7d77c54d68"
 
