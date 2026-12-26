@@ -5,6 +5,7 @@
 ## 0.1.0-dev (rebuild)
 
 - Деплой на exaroton запускается автоматически при merge в `main`, если изменились файлы пака; `docs/DEPLOY.md` и правило 6 в `CLAUDE.md` обновлены.
+- Docs: `docs/SMOKE-TEST.md` — чеклист smoke test на 15 минут вдвоем после каждого деплоя (Q1, #103); шаги для еще не готовых систем включаются вместе с их карточками.
 - Текстуры: новый вид science packs — железная колба вместо бутылки, 7 цветов, незавершенные версии и заготовка green science. Это 3D-модели, одинаковые в инвентаре, в руке, на земле, в рамках, на depot и на конвейерах Create.
 - Первая партия модов Alpha 1 из `docs/MODS.md` (#85): Create, KubeJS Create, JEI, моды производительности для сервера и клиента и их библиотеки. В CONTRIBUTING.md исправлена версия NeoForge (21.1.268).
 - Docs: `docs/TIERS.md` — на green вернулись Oil gathering, Concrete, Advanced material processing и Electric energy 1, туда же переехал spout; сеть электричества — Create Power Grid; рецепты science packs проектируем в конце, остальные изменения рецептов — в #128 (#83). Командный банк убран из Alpha 1 в `docs/ECONOMY.md`. Строки 4, 6, 11 и 12 в `docs/DECISIONS.md` обновлены.
