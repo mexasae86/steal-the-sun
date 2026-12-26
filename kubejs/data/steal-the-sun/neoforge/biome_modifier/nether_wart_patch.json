@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": ["minecraft:swamp", "minecraft:mangrove_swamp"],
+  "features": "steal-the-sun:nether_wart_patch",
+  "step": "vegetal_decoration"
+}

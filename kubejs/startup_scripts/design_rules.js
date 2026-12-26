@@ -6,8 +6,7 @@ global.DESIGN_RULES = {
     'minecraft:slowness', 'minecraft:long_slowness', 'minecraft:strong_slowness',
     'minecraft:harming', 'minecraft:strong_harming',
     'minecraft:poison', 'minecraft:long_poison', 'minecraft:strong_poison',
-    'minecraft:weakness', 'minecraft:long_weakness',
-    'minecraft:infested'
+    'minecraft:weakness', 'minecraft:long_weakness'
   ],
 
   // Нет рецепта, нет в JEI, пропадают из инвентаря. Предмет из мода, которого нет в паке, просто пропускается.

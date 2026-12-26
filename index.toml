@@ -193,12 +193,24 @@ file = "kubejs/data/minecraft/tags/enchantment/treasure.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/nether_wart_patch.json"
+hash = "627dffcc65ae14bd7a78dc50990f6edb44c907a839aa91e21cc1c1f419bccfe6"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/configured_feature/nether_wart_patch.json"
+hash = "5f67f9829d9bc76f87ce48795c8a4a1108ced02ca96e9aba0568e6d91677a0b6"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/placed_feature/nether_wart_patch.json"
+hash = "3567a5e0c501b7c28524626d79e7292b5a43cbcbc424e8093b4d7a6084d36791"
+
+[[files]]
 file = "kubejs/server_scripts/design_rules.js"
 hash = "0051d8033478ceb9e1b27d21c10fd8fc4770f60cf3f08b9a34aafce62c8c6ebd"
 
 [[files]]
 file = "kubejs/startup_scripts/design_rules.js"
-hash = "622eba146a446c8b861ec6f6a92d52067264aea4fcfca0b75d05e26397420caf"
+hash = "734b9933b9fb13d29c4f015268187bcdd6057c8b498c62d345371694af281631"
 
 [[files]]
 file = "kubejs/startup_scripts/science_packs.js"
