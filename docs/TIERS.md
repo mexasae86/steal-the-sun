@@ -72,7 +72,7 @@
 
 | Исследование | Открывает | Требует |
 | --- | --- | --- |
-| **Coal coke production** | coke oven (TFMG) | Logistic science pack |
+| **Coal coke production** | coke oven (TFMG), coke из обычной печи (Create Metallurgy) | Logistic science pack |
 | **Steel processing** | сталь TFMG; **инструменты из стали и свинца** (в 0.4 были на red) | Coal coke production |
 | **Mining drills** | бесконечные жилы (Create Ore Excavation), буры | Resource gathering, Steel processing |
 | **Advanced material processing** | литье и сплавы Create Metallurgy | Steel processing |
@@ -115,7 +115,7 @@
 
 - Собрать дерево в Researchd по этой карте (или в системе, которую выберет P3 #90) и прогнать leak audit: ни один рецепт не утекает раньше своего исследования.
 - Триггеры первых шагов.
-- Изменения рецептов, без которых дерево не проходится (кварц на red, вольфрам, TFMG и Power Grid), — в #128.
+- Изменения рецептов, без которых дерево не проходится (TFMG и Power Grid, общие материалы, Vein finder), — в #128. Кварц (нужен на red для electron tube) и вольфрам дает генерация верхнего мира: место и количество — в #121 (решение Nikita, 26 дек 2026).
 - Подобрать числа стоимости на плейтесте.
 
 ## Открытые вопросы
