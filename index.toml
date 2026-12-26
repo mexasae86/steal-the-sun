@@ -165,6 +165,10 @@ file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_yellow.pn
 hash = "36eabcbc6d66d388dc1b300fb64439db4c4483797d88f60890adf9e48efcb20a"
 
 [[files]]
+file = "kubejs/client_scripts/hide_materials.js"
+hash = "1cdaf553eb6c7afc234a93e70ca995ab443fccee49dcf005210c7fde2907d7fc"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/stronghold.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
@@ -173,12 +177,20 @@ file = "kubejs/server_scripts/fix_tags.js"
 hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
 [[files]]
+file = "kubejs/server_scripts/unify_materials.js"
+hash = "a524de8635d5990610e7745840030390a53b858158928aceec9a205eea567238"
+
+[[files]]
 file = "kubejs/server_scripts/war_protection.js"
 hash = "0ee9a44b80b8d761d9241aee54fab8ec328bfecb2655c5da7c25451e24d6b0c8"
 
 [[files]]
 file = "kubejs/startup_scripts/close_dimensions.js"
 hash = "f7aedb20cd587576190a2ab2b7e51e5c519fdd23cf9f89582dfff45d7d44ba6d"
+
+[[files]]
+file = "kubejs/startup_scripts/materials.js"
+hash = "6337d16fb5f3a7834a038ac352193c69b08be8ee7cc28e984ed0fa9a170173d9"
 
 [[files]]
 file = "kubejs/startup_scripts/science_packs.js"
