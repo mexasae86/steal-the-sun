@@ -72,7 +72,7 @@
 
 | Исследование | Открывает | Требует |
 | --- | --- | --- |
-| **Coal coke production** | coke oven (TFMG) | Logistic science pack |
+| **Coal coke production** | coke oven (TFMG), coke из обычной печи (Create Metallurgy) | Logistic science pack |
 | **Steel processing** | сталь TFMG; **инструменты из стали и свинца** (в 0.4 были на red) | Coal coke production |
 | **Mining drills** | бесконечные жилы (Create Ore Excavation), буры | Resource gathering, Steel processing |
 | **Advanced material processing** | литье и сплавы Create Metallurgy | Steel processing |

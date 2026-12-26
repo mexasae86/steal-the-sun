@@ -104,7 +104,7 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Almost Unified | 0.3, 0.4 | progression | Унификация всех ресурсов (D7); взять ignore-списки из 0.4, включая рецепты литья Create Metallurgy (`docs/PITFALLS.md`) | `D7` | `берем` |
+| Almost Unified | 0.3, 0.4 | progression | Не нужен: дубликатов мало, жидкости он не сводит, а в 0.4 сломал 22 рецепта литья. Вместо него скрипт KubeJS из #128 (решение Nikita, 26 дек 2026) | `D7` | `нет` |
 | Create Metallurgy | 0.4 | progression | Литье: Advanced material processing на green. Руда вольфрама только в Nether: скрыть вольфрам или добавить руду в верхний мир | `D7` `D3` | `берем` |
 | Create Ore Excavation + Better Finder | 0.3, 0.4 | economy | Бесконечные жилы, которые ищут сканером; можно раскидать по регионам (charter 7). В том же PR добавить `config/fml.toml`, иначе игра падает при старте (`docs/PITFALLS.md`) |  | `берем` |
 | Create Geo-Resonance | 0.4 | progression | Поиск руды; решит #121, как и компасы |  | `позже` |
@@ -114,6 +114,23 @@
 | Create Blaze Burner Fuels / Burner Fuel | 0.4 | progression | Топливо для Blaze Burner; у нас Basic Burner | `D3` | `позже` |
 | Create Low-Heated | 0.3, 0.4 | progression | Basic Burner: нагрев без блейзов | помогает с `D3` | `берем` |
 | Create Liquid Fuel | 0.4 | progression | Жидкое топливо для Blaze Burner; у нас Basic Burner |  | `нет` |
+
+**Владельцы материалов (D7).** Решение Nikita, 26 дек 2026. Рецепты не удаляем: в каждом рецепте дубликат заменяется на вариант владельца.
+
+| Материал | Оставляем | Заменяем |
+| --- | --- | --- |
+| Стальной слиток и блок, жидкая сталь | TFMG | Create Metallurgy |
+| Шлак, блок шлака, жидкий шлак | TFMG | Create Metallurgy |
+| Coke и блок coke | TFMG (`coal_coke`) | Create Metallurgy |
+| Цинковый лист | Power Grid | Create Deco |
+| Медный провод (предмет) | Power Grid | TFMG |
+| Магнит | Power Grid | TFMG |
+
+- Удаляем только 5 точных копий рецептов: упаковка и распаковка блоков стали и coke, второй рецепт цинкового листа.
+- У остальных материалов владелец один: цинк и латунь — Create; свинец, никель, литий и алюминий — TFMG; вольфрам — Create Metallurgy. Ни одна руда не добавлена дважды.
+- Coke из обычной печи (рецепт Create Metallurgy) остается, но открывается вместе с Coal coke production.
+- Оба casting basin остаются: это разные машины, и TFMG нужен раньше, для стали. Декоративные монеты Create Deco тоже остаются.
+- Скрипт и его проверка — в #128. Новый мод с металлами: сначала проверить на дубликаты и дополнить таблицу.
 
 ## 6. Контент для фабрик
 
