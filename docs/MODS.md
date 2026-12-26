@@ -4,7 +4,7 @@
 
 **Состояние:** Nikita просмотрел весь список 25 дек 2026. `кандидат` остался только там, где выбор ждет spike или #121.
 
-**Как дать фидбек:** в PR откройте «Files changed», нажмите + у строки и оставьте комментарий или «suggest a change». Новый мод добавляйте строкой со статусом `кандидат` и причиной.
+**Как дать фидбек:** в #129, отдельным комментарием на каждый мод. Новый мод добавляйте строкой со статусом `кандидат` и причиной.
 
 **Статусы:** `кандидат` (еще не решили) · `берем` · `нет` · `позже` (не в Alpha 1) · `по родителю` (библиотека, идет за модом).
 
@@ -38,6 +38,8 @@
 | KubeJS | 0.3, 0.4 | foundation | Свой контент и рецепты (charter 9) |  | `берем` |
 | Rhino | 0.3, 0.4 | foundation | Библиотека для KubeJS |  | `берем` |
 | KubeJS Create | 0.3, 0.4 | foundation | Рецепты Create из KubeJS |  | `берем` |
+| [KubeJS TFMG](https://modrinth.com/mod/kubejs-tfmg) | новый | progression | Рецепты TFMG из KubeJS (coke, литье, дистилляция, vat). Ставить вместе с TFMG, нужна версия TFMG 1.3.3a или новее |  | `берем` |
+| [LootJS](https://modrinth.com/mod/lootjs) | новый | foundation | Меняет добычу из сундуков и мобов: убрать зачарованные книги и другое, что запрещают правила дизайна |  | `берем` |
 | Ponder for KubeJS | 0.3, 0.4 | quality | Свои сцены Ponder; когда появится свой контент |  | `позже` |
 | ProbeJS | 0.3 | foundation | Типы для редактора; только для разработки, в пак не идет |  | `нет` |
 | Create Heat JS | 0.4 | progression | Уровни нагрева Create из KubeJS; когда понадобятся |  | `позже` |
@@ -66,7 +68,7 @@
 | FTB Quests | 0.3 | progression | Альтернатива в D4, плюс сюжет и flavor text |  | `кандидат` |
 | ProgressiveStages | 0.3 | progression | Recipe stages для варианта с FTB Quests |  | `кандидат` |
 | FTB Library | 0.3, 0.4 | lib | Для модов FTB |  | `по родителю` |
-| FTB XMod Compat | 0.3, 0.4 | lib | Совместимость FTB с другими модами |  | `по родителю` |
+| FTB XMod Compat | 0.3, 0.4 | lib | Совместимость FTB с другими модами. Нужен только вместе с FTB Quests: без него дает ошибку в JEI |  | `по родителю` |
 
 ## 4. Электричество (D6: ровно одна система)
 
@@ -102,9 +104,9 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Almost Unified | 0.3, 0.4 | progression | Унификация всех ресурсов (D7); взять ignore-списки из 0.4, включая рецепты литья Create Metallurgy (`docs/PITFALLS.md`) | `D7` | `берем` |
-| Create Metallurgy | 0.4 | progression | Литье: Advanced material processing на green. Руда вольфрама только в Nether: скрыть вольфрам или добавить руду в верхний мир | `D7` `D3` | `берем` |
-| Create Ore Excavation + Better Finder | 0.3, 0.4 | economy | Бесконечные жилы, которые ищут сканером; можно раскидать по регионам (charter 7) |  | `берем` |
+| Almost Unified | 0.3, 0.4 | progression | Не нужен: дубликатов мало, жидкости он не сводит, а в 0.4 сломал 22 рецепта литья. Вместо него скрипт KubeJS из #128 (решение Nikita, 26 дек 2026) | `D7` | `нет` |
+| Create Metallurgy | 0.4 | progression | Литье: Advanced material processing на green. Руда вольфрама только в Nether: добавить ее в генерацию верхнего мира, место — в #121 (решение Nikita, 26 дек 2026) | `D7` `D3` | `берем` |
+| Create Ore Excavation + Better Finder | 0.3, 0.4 | economy | Бесконечные жилы, которые ищут сканером; можно раскидать по регионам (charter 7). В том же PR добавить `config/fml.toml`, иначе игра падает при старте (`docs/PITFALLS.md`) |  | `берем` |
 | Create Geo-Resonance | 0.4 | progression | Поиск руды; решит #121, как и компасы |  | `позже` |
 | Create Zinc Recipe / Crushing Quartz / Cobblestone | 0.4 | progression | Мелкие рецепты; при необходимости сделаем в KubeJS |  | `нет` |
 | Create: Ultimate Factory | 0.3, 0.4 | progression | Рецепты Nether/End-предметов в верхнем мире | помогает с `D3` | `берем` |
@@ -112,6 +114,23 @@
 | Create Blaze Burner Fuels / Burner Fuel | 0.4 | progression | Топливо для Blaze Burner; у нас Basic Burner | `D3` | `позже` |
 | Create Low-Heated | 0.3, 0.4 | progression | Basic Burner: нагрев без блейзов | помогает с `D3` | `берем` |
 | Create Liquid Fuel | 0.4 | progression | Жидкое топливо для Blaze Burner; у нас Basic Burner |  | `нет` |
+
+**Владельцы материалов (D7).** Решение Nikita, 26 дек 2026. Рецепты не удаляем: в каждом рецепте дубликат заменяется на вариант владельца.
+
+| Материал | Оставляем | Заменяем |
+| --- | --- | --- |
+| Стальной слиток и блок, жидкая сталь | TFMG | Create Metallurgy |
+| Шлак, блок шлака, жидкий шлак | TFMG | Create Metallurgy |
+| Coke и блок coke | TFMG (`coal_coke`) | Create Metallurgy |
+| Цинковый лист | Power Grid | Create Deco |
+| Медный провод (предмет) | Power Grid | TFMG |
+| Магнит | Power Grid | TFMG |
+
+- Удаляем только 5 точных копий рецептов: упаковка и распаковка блоков стали и coke, второй рецепт цинкового листа.
+- У остальных материалов владелец один: цинк и латунь — Create; свинец, никель, литий и алюминий — TFMG; вольфрам — Create Metallurgy. Ни одна руда не добавлена дважды.
+- Coke из обычной печи (рецепт Create Metallurgy) остается, но открывается вместе с Coal coke production.
+- Оба casting basin остаются: это разные машины, и TFMG нужен раньше, для стали. Декоративные монеты Create Deco тоже остаются.
+- Скрипт и его проверка — в #128. Новый мод с металлами: сначала проверить на дубликаты и дополнить таблицу.
 
 ## 6. Контент для фабрик
 
@@ -222,7 +241,7 @@
 | --- | --- | --- | --- | --- | --- |
 | FTB Teams | 0.3, 0.4 | economy | Команды; нужен Warring Nations (`docs/FACTIONS.md`); в 0.4 ломался на offline UUID | `OFFLINE` | `берем` |
 | FTB Chunks | 0.4 | economy | Приваты для Warring Nations (`docs/FACTIONS.md`); карта заменена Xaero's | `OFFLINE` | `берем` |
-| Warring Nations 4.0.0 | 0.4 | economy | Нации, приваты, войны, дипломатия (`docs/FACTIONS.md`); 5.0 — запасной вариант. Требует точные версии FTB: Library 2101.1.35, Teams 2101.1.10, Chunks 2101.1.21 — не обновлять | `OFFLINE` | `берем` |
+| Warring Nations 4.0.0 | 0.4 | economy | Нации, приваты, войны, дипломатия (`docs/FACTIONS.md`); 5.0 — запасной вариант. Требует точные версии FTB: Library 2101.1.35, Teams 2101.1.11, Chunks 2101.1.22 (из самого jar) — packwiz ставит новее, их нужно вернуть и закрепить через `packwiz pin` | `OFFLINE` | `берем` |
 | FTB Xaero compat | 0.4 | lib | Идет за FTB Chunks / Xaero |  | `по родителю` |
 | FTB Chunks Aerospace | 0.4 | lib | Для Sable; идет вместе с авиацией | `OUT-A1` | `позже` |
 | Xaero's Minimap + World Map | 0.3, 0.4 | quality | Карта; нужны на сервере для отслеживания команды |  | `берем` |
@@ -299,7 +318,7 @@
 | Create Nuclear + radiation | 0.4 | progression | Ядерка | `D12` `D3` `OUT-A1` | `позже` |
 | [The Afterdark](https://modrinth.com/mod/the-afterdark) | новый | war | Темное измерение с ресурсами; кандидат на альтернативу Nether/End (D3), но это снова измерение |  | `нет` |
 | [Integrated Dungeons and Structures](https://modrinth.com/mod/idas) | новый | war | Данжи в стиле Create; тянет Quark и Supplementaries | `R8` бюджет | `нет` |
-| [NoDim](https://modrinth.com/mod/no-dim) | новый | foundation | Закрывает Nether/End gamerule; только сервер. Альтернатива: скрипт KubeJS из 0.4 |  | `берем` |
+| [NoDim](https://modrinth.com/mod/no-dim) | новый | foundation | Не нужен: Nether и End закрывают наши файлы KubeJS, `close_dimensions.js` и `stronghold.json` (решение Nikita, 26 дек 2026) |  | `нет` |
 
 ## 19. Загрязнение (OUT-A1)
 
@@ -316,7 +335,7 @@
 | Clumps, Alternate Current, Packet Fixer | 0.3, 0.4 | quality | Производительность и сеть |  | `берем` |
 | FastFurnace, FastWorkbench, FastSuite | 0.3, 0.4 | quality | Быстрые рецепты |  | `берем` |
 | spark | 0.3, 0.4 | quality | Нужен для критерия TPS |  | `берем` |
-| FTB Backups 3 | 0.3 | foundation | Бэкапы |  | `берем` |
+| FTB Backups 3 | 0.3 | foundation | Не нужен: бэкапы делает система exaroton (решение Nikita, 26 дек 2026) |  | `нет` |
 | I Have Slept | 0.3, 0.4 | quality | Хватает ванильного gamerule `playersSleepingPercentage` |  | `нет` |
 
 ## 21. Клиент: графика, звук
