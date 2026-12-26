@@ -18,7 +18,7 @@
 - В Create: Simulated (идет внутри Create Aeronautics 1.3.0) есть mixin, который крашится с JEI 19.53 при открытии инвентаря. В 0.4 вложенный jar патчили руками; любое повторное скачивание это отменяет.
 - Скрытие по командам в EMI требовало сгенерированного скрипта, а каждое завершенное исследование вызывало перезагрузку EMI на 18–40 s.
 
-## Almost Unified
+## Almost Unified (больше не берем, D7)
 
 - Он переписал результаты литья Create Metallurgy с тегов на предметы, а кодек литья такое отклоняет: 22 рецепта упали. Добавь `createmetallurgy:casting_in_table` и `casting_in_basin` в `ignored_recipe_types`.
 - Он расширил 186 рецептов руды до всего тега `c:ores/<metal>`, так что руда верхнего мира могла давать планетарную руду и обратно. Исключи эти id рецептов.
@@ -35,6 +35,24 @@
 - Mixin выхлопа TFMG из Advanced Chimneys не работает на TFMG 1.3.1 ("Invalid descriptor").
 - Встроенный мост Power Grid к TFMG поддерживает только определенные диапазоны версий TFMG; проверяй это перед обновлением любого из них.
 - Warring Nations нужен провайдер экономики для стоимости войны и содержания; если стоимость задана, а рабочего моста нет, ни одна нация не может объявить войну.
+
+## Проверка всего списка Alpha 1
+
+Сервер и клиент с модами `берем` из `docs/MODS.md`, NeoForge 21.1.268, один игрок.
+
+- KubeJS, KubeJS Create и Create Ore Excavation 1.6.8 вместе роняют игру при старте, и сервер, и клиент (`Wrapper for class ...ProcessingOutput already exists!`). Помогает `config/fml.toml` в паке:
+
+  ```toml
+  [dependencyOverrides]
+  kubejs = ["+createoreexcavation"]
+  ```
+
+  Добавляй его в одном PR с Create Ore Excavation: без этого мода клиент при каждом запуске показывает экран с предупреждением.
+- Warring Nations перехватывает `/reload`: команда перечитывает его конфиг, а не рецепты и скрипты. С `commandNamespacePrefixEnabled = true` его команды уходят под `/wn`, и `/reload` снова работает. Но после любой перезагрузки datapacks все команды Warring Nations пропадают до рестарта сервера.
+- Nether и End закрыты файлами в `kubejs/`. Уже зажженные порталы и уже сгенерированные strongholds остаются, поэтому карту мира создаем после этого изменения. Админ по-прежнему может попасть туда командой.
+- По умолчанию в Warring Nations создание нации и объявление войны ждут одобрения админа (`requireNationApproval`, `requireWarApproval`).
+- Circuit Design Table из Power Grid 0.6.2 не читает свои данные после перезагрузки чанка (NullPointerException), содержимое, скорее всего, теряется.
+- Рецепт `createimmersivetacz:nitropowder_fluid` не загружается без Create Big Cannons.
 
 ## Процесс
 

@@ -2,7 +2,7 @@
 
 Модпак для Minecraft 1.21.1 / NeoForge, который соединяет автоматизацию и исследования в стиле Factorio с войной фракций. Собран на [packwiz](https://packwiz.infra.link/).
 
-> **Статус: идет пересборка (декабрь 2026).** Пак собирается заново с нуля. Старый пак 0.3.1 сохранен в ветке [`archive/0.3.1`](https://github.com/mexasae86/steal-the-sun/tree/archive/0.3.1). Каждый мод и каждую систему выбираем заново; см. [docs/PLAN.md](docs/PLAN.md) и [docs/DECISIONS.md](docs/DECISIONS.md).
+> **Статус: идет пересборка, готовим Alpha 1.** Пак собирается заново с нуля. Сейчас команда голосует за дизайн и список модов в [#129](https://github.com/mexasae86/steal-the-sun/issues/129). Старый пак 0.3.1 сохранен в ветке [`archive/0.3.1`](https://github.com/mexasae86/steal-the-sun/tree/archive/0.3.1). Каждый мод и каждую систему выбираем заново; см. [docs/PLAN.md](docs/PLAN.md) и [docs/DECISIONS.md](docs/DECISIONS.md).
 
 ## Видение
 Если ты это читаешь, тебя пригласили в этот модпак или тебе просто интересно. Он объединяет механики из множества игр, и все они служат двум общим целям:
@@ -25,5 +25,6 @@
 
 - Как настроить Prism Launcher для тестирования пака: [CONTRIBUTING.md](CONTRIBUTING.md).
 - Как мы работаем (доска, ветки, PR, деплой): [CLAUDE.md](CLAUDE.md) и [docs/PLAN.md](docs/PLAN.md).
+- Что строим в Alpha 1: дерево исследований [docs/TIERS.md](docs/TIERS.md), бой [docs/COMBAT.md](docs/COMBAT.md), экономика [docs/ECONOMY.md](docs/ECONOMY.md), фракции и война [docs/FACTIONS.md](docs/FACTIONS.md), список модов [docs/MODS.md](docs/MODS.md).
 - Чему мы научились с 0.1 по 0.4, чтобы не повторять ошибок: [docs/PITFALLS.md](docs/PITFALLS.md).
 - Старые наработки, которые стоит переиспользовать: [docs/REUSE.md](docs/REUSE.md).
