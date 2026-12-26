@@ -378,21 +378,6 @@ hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
 
 [[files]]
-file = "mods/fastfurnace.pw.toml"
-hash = "632f283dcdbb6a5011c03fa1d3e2fa84b1686e8f718550ccaae427b5b9880403"
-metafile = true
-
-[[files]]
-file = "mods/fastsuite.pw.toml"
-hash = "336456ba2dae48ef86917e5777d8ca24a174dd6def2a8631853afe7c1b468baa"
-metafile = true
-
-[[files]]
-file = "mods/fastworkbench.pw.toml"
-hash = "a72d0e28aaf0b93d674ac2ba92d9713e63cb91df21739bc7d72db5477a299f32"
-metafile = true
-
-[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
@@ -535,11 +520,6 @@ metafile = true
 [[files]]
 file = "mods/petrols-parts.pw.toml"
 hash = "97ecac620b7fec18787204383a14f41605f526bb6847e166bfc8439febc49e15"
-metafile = true
-
-[[files]]
-file = "mods/placebo.pw.toml"
-hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
