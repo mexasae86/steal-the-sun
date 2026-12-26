@@ -173,6 +173,10 @@ file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/stronghold.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/server_scripts/claim_shops.js"
+hash = "ce639fc03e0bd69803041eef6be15a97272f4296a1861299a3c941d33309a93c"
+
+[[files]]
 file = "kubejs/server_scripts/fix_tags.js"
 hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
@@ -264,6 +268,11 @@ hash = "12a90beeb5a46b46dfdc7ba2a5510107fbc60915e6cf1af129d365e20b99ce2d"
 metafile = true
 
 [[files]]
+file = "mods/create-numismatics-utils.pw.toml"
+hash = "29379fa84ebabb8259f464d0fecde16a5b3bc787da161916b7ed886d6a9a6859"
+metafile = true
+
+[[files]]
 file = "mods/create-ore-excavation-better-finder.pw.toml"
 hash = "6cc0c27d524cf582bedd12e5ecad520ce83db15a69a511fdfa8f2ec66105ef14"
 metafile = true
@@ -276,6 +285,21 @@ metafile = true
 [[files]]
 file = "mods/create-pipe-connector.pw.toml"
 hash = "2ba96d6aa9811552b6266a8bb4499692e4092e05b292773181f79a0bd9b4b6fb"
+metafile = true
+
+[[files]]
+file = "mods/create-railways-navigator.pw.toml"
+hash = "b039f8e5e7a1882bf34689501e69a16583ed2aef7d36b40eb11ddd63732695c7"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails.pw.toml"
+hash = "11ddb3264929fab895aab7149f271dce9454242b46e5ea286f5b196a70140d6e"
+metafile = true
+
+[[files]]
+file = "mods/create-train-parts.pw.toml"
+hash = "aa95da8759ede68e82ca40fefe20634ab5ecb809970e222895b6b13c3991ed80"
 metafile = true
 
 [[files]]
@@ -296,6 +320,11 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+metafile = true
+
+[[files]]
+file = "mods/dragonlib.pw.toml"
+hash = "724608c8b04584f2644867fffaff0d9620f469268b2ab3a796ec9e4f3b243dfa"
 metafile = true
 
 [[files]]
@@ -401,6 +430,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
+metafile = true
+
+[[files]]
+file = "mods/numismatics.pw.toml"
+hash = "840eb517a83c586b9f543ab9781d4c8529b6fedf2d679f411577c7a583e50fe5"
 metafile = true
 
 [[files]]
