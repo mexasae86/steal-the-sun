@@ -9,3 +9,9 @@ const addMidgardWood = event => {
 
 ServerEvents.tags('item', addMidgardWood)
 ServerEvents.tags('block', addMidgardWood)
+
+// Пила Create ищет бревна только вверх, поэтому свисающие ветки Midgard оставались в воздухе.
+// От блоков с тегом create:roots она ищет и вниз.
+ServerEvents.tags('block', event => {
+  event.add('create:roots', MIDGARD_TRUNK.map(w => `midgard:${w}_branch`).concat('midgard:rough_aspen_branch', MIDGARD_TRUNK.map(w => `midgard:${w}_trunk`), 'midgard:rough_aspen_trunk', 'midgard:furrowed_aspen_trunk'))
+})
