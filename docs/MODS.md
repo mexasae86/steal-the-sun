@@ -38,6 +38,8 @@
 | KubeJS | 0.3, 0.4 | foundation | Свой контент и рецепты (charter 9) |  | `берем` |
 | Rhino | 0.3, 0.4 | foundation | Библиотека для KubeJS |  | `берем` |
 | KubeJS Create | 0.3, 0.4 | foundation | Рецепты Create из KubeJS |  | `берем` |
+| [KubeJS TFMG](https://modrinth.com/mod/kubejs-tfmg) | новый | progression | Рецепты TFMG из KubeJS (coke, литье, дистилляция, vat). Ставить вместе с TFMG, нужна версия TFMG 1.3.3a или новее |  | `берем` |
+| [LootJS](https://modrinth.com/mod/lootjs) | новый | foundation | Меняет добычу из сундуков и мобов: убрать зачарованные книги и другое, что запрещают правила дизайна |  | `берем` |
 | Ponder for KubeJS | 0.3, 0.4 | quality | Свои сцены Ponder; когда появится свой контент |  | `позже` |
 | ProbeJS | 0.3 | foundation | Типы для редактора; только для разработки, в пак не идет |  | `нет` |
 | Create Heat JS | 0.4 | progression | Уровни нагрева Create из KubeJS; когда понадобятся |  | `позже` |
