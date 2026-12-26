@@ -1,0 +1,13 @@
+name = "Create Low-Heated"
+filename = "createlowheated-neoforge-1.21.1-6.0.10-4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hd0gHVlC/versions/JiqRu1dV/createlowheated-neoforge-1.21.1-6.0.10-4.jar"
+hash-format = "sha512"
+hash = "325a70381d82ce22545de777b85bb28df1f58fbe0cc02ae0e843dd86dd6545451b2a26f62244036e2f4fb141a8ee99e327b0534e1040905ea37f84d7cdcbc423"
+
+[update]
+[update.modrinth]
+mod-id = "hd0gHVlC"
+version = "JiqRu1dV"
