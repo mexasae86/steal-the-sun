@@ -5,6 +5,7 @@
 ## 0.1.0-dev (rebuild)
 
 - Убраны FastFurnace, FastWorkbench, FastSuite и их библиотека Placebo; Polymorph не берем: все четыре мода обходят блокировку рецептов Researchd (#90).
+- Проверены все рецепты полного набора модов (#128): список — в `docs/RECIPES.md`, `recipe_fixes.js` убирает бесконечный металл из провода, рецепты с одинаковой сеткой, оружие несуществующего пака и ингредиенты из Nether.
 - Партия модов 6 (#137): Farmer's Delight, Sophisticated Backpacks и Storage, Design n' Decor, Copycats+, Tectonic, Jade, Iris и клиентские моды.
 - Партия модов 5 (#137): Steam 'n' Rails, Create Train Parts, Create Railways Navigator, Numismatics и Numismatics Utils; `claim_shops.js` пускает чужих к магазинам внутри claim.
 - Партия модов 4 (#137): Create Ore Excavation, Low-Heated, Ultimate Factory, Create Connected, Petrol's Parts и другие аддоны фабрик; `config/fml.toml` чинит падение KubeJS при старте.
