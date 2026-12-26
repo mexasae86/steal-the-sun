@@ -1,0 +1,18 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 24.0,
+  "amountMultiplierMin": 8.0,
+  "biomeWhitelist": "steal-the-sun:region/badlands",
+  "finite": "default",
+  "icon": {
+    "count": 1,
+    "id": "tfmg:sulfur"
+  },
+  "name": "{\"translate\":\"block.tfmg.sulfur\"}",
+  "placement": {
+    "salt": 900136839,
+    "separation": 8,
+    "spacing": 26
+  },
+  "priority": 0
+}

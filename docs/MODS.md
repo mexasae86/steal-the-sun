@@ -105,9 +105,9 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Almost Unified | 0.3, 0.4 | progression | Не нужен: дубликатов мало, жидкости он не сводит, а в 0.4 сломал 22 рецепта литья. Вместо него скрипт KubeJS из #128 (решение Nikita, 26 дек 2026) | `D7` | `нет` |
-| Create Metallurgy | 0.4 | progression | Литье: Advanced material processing на green. Руда вольфрама только в Nether: добавить ее в генерацию верхнего мира, место — в #121 (решение Nikita, 26 дек 2026) | `D7` `D3` | `берем` |
+| Create Metallurgy | 0.4 | progression | Литье: Advanced material processing на green. Руда вольфрама только в Nether: добавить ее в генерацию верхнего мира, место — в `docs/REGIONS.md` (решение Nikita, 26 дек 2026) | `D7` `D3` | `берем` |
 | Create Ore Excavation + Better Finder | 0.3, 0.4 | economy | Бесконечные жилы, которые ищут сканером; можно раскидать по регионам (charter 7). В том же PR добавить `config/fml.toml`, иначе игра падает при старте (`docs/PITFALLS.md`) |  | `берем` |
-| Create Geo-Resonance | 0.4 | progression | Поиск руды; решит #121, как и компасы |  | `позже` |
+| Create Geo-Resonance | 0.4 | progression | Поиск руды; не в Alpha 1, как и компасы |  | `позже` |
 | Create Zinc Recipe / Crushing Quartz / Cobblestone | 0.4 | progression | Мелкие рецепты; при необходимости сделаем в KubeJS |  | `нет` |
 | Create: Ultimate Factory | 0.3, 0.4 | progression | Рецепты Nether/End-предметов в верхнем мире | помогает с `D3` | `берем` |
 | Create Blazing Hot | 0.4 | progression | Blaze gold, sturdy alloy; завязан на блейзов | `D3` | `позже` |
@@ -245,7 +245,7 @@
 | FTB Xaero compat | 0.4 | lib | Идет за FTB Chunks / Xaero |  | `по родителю` |
 | FTB Chunks Aerospace | 0.4 | lib | Для Sable; идет вместе с авиацией | `OUT-A1` | `позже` |
 | Xaero's Minimap + World Map | 0.3, 0.4 | quality | Карта; нужны на сервере для отслеживания команды |  | `берем` |
-| Explorer's Compass, Nature's Compass | 0.4 | economy | Поиск структур и биомов; влияет на региональный дефицит; тир после green, решит #121 (`docs/TIERS.md`) |  | `позже` |
+| Explorer's Compass, Nature's Compass | 0.4 | economy | Поиск структур и биомов; не в Alpha 1 (`docs/REGIONS.md`) |  | `позже` |
 | Chunky | 0.3 | foundation | Прегенерация мира | `C7` | `берем` |
 | Chunky Border | 0.3 | foundation | Хватает ванильной границы | `C7` | `нет` |
 | [FlexBorder](https://modrinth.com/mod/flexborder) | новый | war | Граница по расписанию и режим battle royale; хватает ванильной границы | `C7` | `нет` |
@@ -309,8 +309,8 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `берем` |
-| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; решает #121 вместе с регионами, до создания мира |  | `кандидат` |
-| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (#121) |  | `кандидат` |
+| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; выбор Nikita (`docs/REGIONS.md`), ждет голосования команды в #129; ставить до создания мира. Сборка 1.1 с CurseForge, пока только в ветке `alpha1` |  | `кандидат` |
+| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (`docs/REGIONS.md`). Oh The Trees You'll Grow — ровно 5.2.0: с 5.2.1 Midgard не запускается |  | `кандидат` |
 | Leaves Be Gone | 0.3, 0.4 | quality | Быстрое опадание листвы |  | `берем` |
 | Falling Leaves | 0.3, 0.4 | quality | Падающие листья |  | `позже` |
 | Vista | 0.4 | quality | Мониторы и камеры; не в Alpha 1 (`docs/TIERS.md`) | `D3` | `позже` |
@@ -396,5 +396,5 @@
 
 - **Альтернатива Nether/End (D3):** ни один мод не подходит хорошо. Вариант — своя структура через KubeJS или datapack, одна спорная точка на регион (charter 9). Решает Nikita.
 - **Таймер респавна только во время войны:** готового мода нет, пишем свой скрипт (`docs/COMBAT.md`).
-- **Регионы (#121):** Midgard и его деревья выбираем вместе с регионами, до создания мира.
+- **Midgard (`docs/REGIONS.md`):** нужен OK от команды.
 - **Рецепты патронов через Create:** в 0.4 их давал TaCZ Creatified, страницу мода найти не удалось. Нужны свои рецепты (#101).

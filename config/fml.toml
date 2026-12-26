@@ -1,0 +1,3 @@
+# KubeJS должен загружаться после Create Ore Excavation, иначе игра падает при старте (docs/PITFALLS.md)
+[dependencyOverrides]
+kubejs = ["+createoreexcavation"]

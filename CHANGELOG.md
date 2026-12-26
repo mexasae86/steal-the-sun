@@ -4,7 +4,19 @@
 
 ## 0.1.0-dev (rebuild)
 
+- Руды и пилы (E6, #121): кварц и вольфрам теперь выглядят как руда в stone и deepslate, пилы Create валят деревья Midgard вместе со свисающими ветками; vein finder, drilling machine и pumpjack проверены в клиенте.
+- Регионы и ресурсы в генерации мира (E6, #121): Midgard, шесть регионов по биомам, особые руды и бесконечные жилы только дома, кварц, сера, вольфрам и nether wart в верхнем мире. Нужен новый мир: `docs/REGIONS.md`, раздел «Что построено».
+- Убраны FastFurnace, FastWorkbench, FastSuite и их библиотека Placebo; Polymorph не берем: все четыре мода обходят блокировку рецептов Researchd (#90).
+- Проверены все рецепты полного набора модов (#128): список — в `docs/RECIPES.md`, `recipe_fixes.js` убирает бесконечный металл из провода, рецепты с одинаковой сеткой, оружие несуществующего пака и ингредиенты из Nether.
+- Docs: `docs/REGIONS.md` — регионы и ресурсы Alpha 1 (E6, #121): шесть регионов по биомам с ресурсами как в реальной жизни, Midgard, граница 3000 блоков, общий старт в центре, бесконечные жилы только в домашнем регионе. Обновлены `docs/TIERS.md`, `docs/ECONOMY.md` и `docs/MODS.md`.
 - Скрипт правил дизайна (#98): нет зачарований, зелья только из белого списка, нет ender chest и других беспроводных хранилищ; списки — в `kubejs/startup_scripts/design_rules.js`.
+- Один владелец на каждый общий материал (#84, #128): `unify_materials.js` переводит 62 рецепта на вариант владельца и вырезает провода, генераторы и накопители TFMG; старые варианты скрыты в JEI (`hide_materials.js`). Списки — в `kubejs/startup_scripts/materials.js`.
+- Партия модов 6 (#137): Farmer's Delight, Sophisticated Backpacks и Storage, Design n' Decor, Copycats+, Tectonic, Jade, Iris и клиентские моды.
+- Партия модов 5 (#137): Steam 'n' Rails, Create Train Parts, Create Railways Navigator, Numismatics и Numismatics Utils; `claim_shops.js` пускает чужих к магазинам внутри claim.
+- Партия модов 4 (#137): Create Ore Excavation, Low-Heated, Ultimate Factory, Create Connected, Petrol's Parts и другие аддоны фабрик; `config/fml.toml` чинит падение KubeJS при старте.
+- Партия модов 3 (#137): TFMG Community Edition, Create: Power Grid, Create Metallurgy, Create Deco, KubeJS TFMG, LootJS; `fix_tags.js` чинит рецепты пластиковых труб TFMG.
+- Партия модов 2 (#137): TaCZ, Create: Immersive TaCZ Integration, манекен MmmMmmMmmMmm, Corpse и совместимость с Curios.
+- Партия модов 1 (#137): FTB Teams и Chunks, Warring Nations 4.0.0, Xaero's Minimap и World Map, Chunky; `war_protection.js` защищает приваты оффлайн-наций, до начала войны и от взрывов без автора.
 - Nether и End закрыты без мода: скрипт KubeJS не дает зажечь портал в Nether, strongholds больше не генерируются (только в новых чанках).
 - Docs: по итогам запуска всех модов `берем` в `docs/MODS.md` исправлены версии FTB для Warring Nations, убраны FTB Backups 3 (бэкапы делает exaroton) и NoDim, добавлены LootJS и KubeJS TFMG; у каждого общего материала один мод-владелец, Almost Unified убран (#84); в `docs/PITFALLS.md` добавлены найденные проблемы и исправление падения KubeJS.
 - Docs: документация приведена к текущему состоянию. В `docs/MODS.md` Polymorph, FastFurnace, FastWorkbench и FastSuite — `нет`, добавлены статус голосования (#129) и ссылки на скрипты; в `docs/FACTIONS.md`, `docs/COMBAT.md` и `docs/ECONOMY.md` записано, что показали тесты; в `docs/PLAN.md` и `CLAUDE.md` — деплой при merge и правило об одобрении модов.

@@ -1,0 +1,55 @@
+{
+  "values": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:forest",
+    "minecraft:flower_forest",
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:dark_forest",
+    {
+      "id": "midgard:aspen_forest",
+      "required": false
+    },
+    {
+      "id": "midgard:autumnal_aspen_forest",
+      "required": false
+    },
+    {
+      "id": "midgard:sparse_aspen_forest",
+      "required": false
+    },
+    {
+      "id": "midgard:sparse_autumnal_aspen_forest",
+      "required": false
+    },
+    {
+      "id": "midgard:maple_forest",
+      "required": false
+    },
+    {
+      "id": "midgard:autumnal_maple_forest",
+      "required": false
+    },
+    {
+      "id": "midgard:pine_forest",
+      "required": false
+    },
+    {
+      "id": "midgard:sparse_pine_forest",
+      "required": false
+    },
+    {
+      "id": "midgard:clearing",
+      "required": false
+    },
+    {
+      "id": "midgard:forest_edge",
+      "required": false
+    },
+    {
+      "id": "midgard:steppe",
+      "required": false
+    }
+  ]
+}

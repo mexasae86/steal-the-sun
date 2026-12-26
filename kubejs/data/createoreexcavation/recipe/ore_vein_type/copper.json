@@ -1,0 +1,18 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 30.0,
+  "amountMultiplierMin": 10.0,
+  "biomeWhitelist": "steal-the-sun:region/desert",
+  "finite": "default",
+  "icon": {
+    "count": 1,
+    "id": "minecraft:raw_copper"
+  },
+  "name": "{\"translate\":\"item.minecraft.raw_copper\"}",
+  "placement": {
+    "salt": 277506605,
+    "separation": 8,
+    "spacing": 32
+  },
+  "priority": 0
+}

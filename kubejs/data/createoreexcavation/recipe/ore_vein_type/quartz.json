@@ -1,0 +1,18 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 24.0,
+  "amountMultiplierMin": 8.0,
+  "biomeWhitelist": "steal-the-sun:region/mountains",
+  "finite": "default",
+  "icon": {
+    "count": 1,
+    "id": "minecraft:quartz"
+  },
+  "name": "{\"translate\":\"item.minecraft.quartz\"}",
+  "placement": {
+    "salt": 1434658661,
+    "separation": 16,
+    "spacing": 56
+  },
+  "priority": 0
+}
