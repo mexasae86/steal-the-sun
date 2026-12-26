@@ -52,7 +52,7 @@
 | JEI | 0.3, 0.4 | progression | Выбран в D5 |  | `берем` |
 | EMI | 0.3, 0.4 | progression | D5: только JEI | `D5` | `нет` |
 | Jade + Jade Addons | 0.3, 0.4 | quality | Подсказка о блоке под прицелом |  | `берем` |
-| Polymorph | 0.3, 0.4 | quality | Выбор при конфликте рецептов |  | `берем` |
+| Polymorph | 0.3, 0.4 | quality | Обходит блокировку рецептов Researchd; конфликты рецептов исправляем в KubeJS (#128) (решение Nikita, 26 дек 2026) |  | `нет` |
 | Better Advanced Tooltips | 0.4 | quality | Подробные подсказки |  | `позже` |
 | Controlling | 0.3, 0.4 | quality | Поиск по клавишам |  | `берем` |
 | Searchables | 0.3, 0.4 | lib | Нужен Controlling |  | `по родителю` |
@@ -333,7 +333,7 @@
 | ServerCore, Lithium, FerriteCore, ModernFix | 0.3, 0.4 | quality | Производительность сервера |  | `берем` |
 | Saturn | 0.3, 0.4 | quality | Экономию памяти уже дают FerriteCore и ModernFix |  | `нет` |
 | Clumps, Alternate Current, Packet Fixer | 0.3, 0.4 | quality | Производительность и сеть |  | `берем` |
-| FastFurnace, FastWorkbench, FastSuite | 0.3, 0.4 | quality | Быстрые рецепты |  | `берем` |
+| FastFurnace, FastWorkbench, FastSuite | 0.3, 0.4 | quality | Обходят блокировку рецептов Researchd: игрок может скрафтить неисследованное (решение Nikita, 26 дек 2026) |  | `нет` |
 | spark | 0.3, 0.4 | quality | Нужен для критерия TPS |  | `берем` |
 | FTB Backups 3 | 0.3 | foundation | Не нужен: бэкапы делает система exaroton (решение Nikita, 26 дек 2026) |  | `нет` |
 | I Have Slept | 0.3, 0.4 | quality | Хватает ванильного gamerule `playersSleepingPercentage` |  | `нет` |
@@ -375,7 +375,7 @@
 | Modern GUI | 0.3/0.4 | lib |  |  | `по родителю` |
 | Moonlight/Selene | 0.3/0.4 | lib |  |  | `по родителю` |
 | owo-lib | 0.3/0.4 | lib |  |  | `по родителю` |
-| Placebo | 0.3/0.4 | lib |  |  | `по родителю` |
+| Placebo | 0.3/0.4 | lib | Была нужна только Fast-модам, ушла вместе с ними |  | `нет` |
 | Player Animation Lib | 0.3/0.4 | lib |  |  | `по родителю` |
 | Porting Dead Libs | 0.3/0.4 | lib |  |  | `по родителю` |
 | Puzzles Lib | 0.3/0.4 | lib |  |  | `по родителю` |
