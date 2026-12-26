@@ -1,0 +1,18 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 24.0,
+  "amountMultiplierMin": 8.0,
+  "biomeWhitelist": "steal-the-sun:region/mountains",
+  "finite": "default",
+  "icon": {
+    "count": 1,
+    "id": "createmetallurgy:raw_tungsten"
+  },
+  "name": "{\"translate\":\"item.createmetallurgy.raw_tungsten\"}",
+  "placement": {
+    "salt": 900144758,
+    "separation": 16,
+    "spacing": 56
+  },
+  "priority": 0
+}

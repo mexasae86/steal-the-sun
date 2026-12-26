@@ -1,0 +1,30 @@
+{
+  "feature": "tfmg:oil_deposit",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:bedrock"
+      }
+    },
+    {
+      "type": "tfmg:world_bottom"
+    },
+    {
+      "type": "tfmg:config_boolean",
+      "enabled_when": true,
+      "option": "tfmg:oil_deposits"
+    }
+  ]
+}

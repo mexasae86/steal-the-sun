@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#steal-the-sun:region/plains_forest",
+  "features": "steal-the-sun:rich_zinc",
+  "step": "underground_ores"
+}
