@@ -4,6 +4,7 @@
 
 ## 0.1.0-dev (rebuild)
 
+- Скрипт правил дизайна (#98): нет зачарований, зелья только из белого списка, нет ender chest и других беспроводных хранилищ; списки — в `kubejs/startup_scripts/design_rules.js`.
 - Один владелец на каждый общий материал (#84, #128): `unify_materials.js` переводит 62 рецепта на вариант владельца и вырезает провода, генераторы и накопители TFMG; старые варианты скрыты в JEI (`hide_materials.js`). Списки — в `kubejs/startup_scripts/materials.js`.
 - Партия модов 6 (#137): Farmer's Delight, Sophisticated Backpacks и Storage, Design n' Decor, Copycats+, Tectonic, Jade, Iris и клиентские моды.
 - Партия модов 5 (#137): Steam 'n' Rails, Create Train Parts, Create Railways Navigator, Numismatics и Numismatics Utils; `claim_shops.js` пускает чужих к магазинам внутри claim.
