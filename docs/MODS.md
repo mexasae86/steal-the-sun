@@ -309,8 +309,8 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `берем` |
-| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; выбор Nikita (`docs/REGIONS.md`), ждет голосования команды в #129; ставить до создания мира |  | `кандидат` |
-| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (`docs/REGIONS.md`) |  | `кандидат` |
+| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; выбор Nikita (`docs/REGIONS.md`), ждет голосования команды в #129; ставить до создания мира. Сборка 1.1 с CurseForge, пока только в ветке `alpha1` |  | `кандидат` |
+| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (`docs/REGIONS.md`). Oh The Trees You'll Grow — ровно 5.2.0: с 5.2.1 Midgard не запускается |  | `кандидат` |
 | Leaves Be Gone | 0.3, 0.4 | quality | Быстрое опадание листвы |  | `берем` |
 | Falling Leaves | 0.3, 0.4 | quality | Падающие листья |  | `позже` |
 | Vista | 0.4 | quality | Мониторы и камеры; не в Alpha 1 (`docs/TIERS.md`) | `D3` | `позже` |
@@ -396,5 +396,5 @@
 
 - **Альтернатива Nether/End (D3):** ни один мод не подходит хорошо. Вариант — своя структура через KubeJS или datapack, одна спорная точка на регион (charter 9). Решает Nikita.
 - **Таймер респавна только во время войны:** готового мода нет, пишем свой скрипт (`docs/COMBAT.md`).
-- **Midgard (`docs/REGIONS.md`):** нужен OK от команды, проверка вместе с Tectonic и с пилами Create.
+- **Midgard (`docs/REGIONS.md`):** нужен OK от команды.
 - **Рецепты патронов через Create:** в 0.4 их давал TaCZ Creatified, страницу мода найти не удалось. Нужны свои рецепты (#101).
