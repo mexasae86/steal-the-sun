@@ -1,7 +1,7 @@
 ---
 name: Playtest
 about: Заметки одного плейтеста (план сессии — docs/PLAYTEST.md)
-title: "Плейтест <N>: <дата>"
+title: "Плейтест <N>"
 labels: ["area:quality"]
 ---
 
