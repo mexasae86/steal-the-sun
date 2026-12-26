@@ -169,8 +169,40 @@ file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_yellow.pn
 hash = "36eabcbc6d66d388dc1b300fb64439db4c4483797d88f60890adf9e48efcb20a"
 
 [[files]]
+file = "kubejs/client_scripts/design_rules.js"
+hash = "969a25e8afd4f93057759a81d0604ada18ebe351b0774115a432c1b89ac89cfc"
+
+[[files]]
 file = "kubejs/client_scripts/hide_materials.js"
 hash = "1cdaf553eb6c7afc234a93e70ca995ab443fccee49dcf005210c7fde2907d7fc"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/non_treasure.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/on_mob_spawn_equipment.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/on_random_loot.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/on_traded_equipment.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/tradeable.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/treasure.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/stronghold.json"
@@ -179,6 +211,10 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 [[files]]
 file = "kubejs/server_scripts/claim_shops.js"
 hash = "ce639fc03e0bd69803041eef6be15a97272f4296a1861299a3c941d33309a93c"
+
+[[files]]
+file = "kubejs/server_scripts/design_rules.js"
+hash = "0051d8033478ceb9e1b27d21c10fd8fc4770f60cf3f08b9a34aafce62c8c6ebd"
 
 [[files]]
 file = "kubejs/server_scripts/fix_tags.js"
@@ -195,6 +231,10 @@ hash = "0ee9a44b80b8d761d9241aee54fab8ec328bfecb2655c5da7c25451e24d6b0c8"
 [[files]]
 file = "kubejs/startup_scripts/close_dimensions.js"
 hash = "f7aedb20cd587576190a2ab2b7e51e5c519fdd23cf9f89582dfff45d7d44ba6d"
+
+[[files]]
+file = "kubejs/startup_scripts/design_rules.js"
+hash = "734b9933b9fb13d29c4f015268187bcdd6057c8b498c62d345371694af281631"
 
 [[files]]
 file = "kubejs/startup_scripts/materials.js"
