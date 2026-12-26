@@ -221,6 +221,10 @@ file = "kubejs/server_scripts/fix_tags.js"
 hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
 [[files]]
+file = "kubejs/server_scripts/recipe_fixes.js"
+hash = "fd7cb98d9583bc9f5638c5007cbdba31027f3306947c79779725071db6f5a28d"
+
+[[files]]
 file = "kubejs/server_scripts/unify_materials.js"
 hash = "a524de8635d5990610e7745840030390a53b858158928aceec9a205eea567238"
 
