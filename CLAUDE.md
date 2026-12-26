@@ -17,7 +17,7 @@ Steal the Sun — модпак для Minecraft 1.21.1 / NeoForge под упр�
 - `config/`: конфиги модов, которые получают клиенты и сервер.
 - `kubejs/startup_scripts/`, `server_scripts/`, `client_scripts/`, `assets/`, `data/`: контент KubeJS. `science_packs.js` регистрирует семь предметов `steal-the-sun:*_science`, `close_dimensions.js` закрывает Nether и End, `design_rules.js` держит списки для правила 8.
 - `server-overrides/`: файлы, которые получает только выделенный сервер (см. его README). Не входят в индекс packwiz.
-- `docs/`: план, решения, грабли, список переиспользования, локальные патчи. Не входят в индекс packwiz.
+- `docs/`: план, решения, грабли, список переиспользования, локальные патчи, план плейтеста (`PLAYTEST.md`). Не входят в индекс packwiz.
 - `scripts/exaroton-deploy/`: скрипт деплоя на exaroton через API (см. `docs/DEPLOY.md`). Не входит в индекс packwiz.
 - `.packwizignore`: файлы только для репо, которые packwiz не должен раздавать.
 

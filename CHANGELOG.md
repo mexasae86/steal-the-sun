@@ -4,6 +4,7 @@
 
 ## 0.1.0-dev (rebuild)
 
+- Playtest kit (Q2, #104): `docs/PLAYTEST.md` — план трех плейтестов, команды spark, вопросы для разбора; шаблон заметок открывается через New issue → Playtest.
 - Скрипт правил дизайна (#98): нет зачарований, зелья только из белого списка, нет ender chest и других беспроводных хранилищ; списки — в `kubejs/startup_scripts/design_rules.js`.
 - Nether и End закрыты без мода: скрипт KubeJS не дает зажечь портал в Nether, strongholds больше не генерируются (только в новых чанках).
 - Docs: по итогам запуска всех модов `берем` в `docs/MODS.md` исправлены версии FTB для Warring Nations, убраны FTB Backups 3 (бэкапы делает exaroton) и NoDim, добавлены LootJS и KubeJS TFMG; у каждого общего материала один мод-владелец, Almost Unified убран (#84); в `docs/PITFALLS.md` добавлены найденные проблемы и исправление падения KubeJS.
