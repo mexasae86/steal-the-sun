@@ -118,6 +118,34 @@
 - Изменения рецептов, без которых дерево не проходится (TFMG и Power Grid, общие материалы, Vein finder), — в #128. Кварц (нужен на red для electron tube) и вольфрам дает генерация верхнего мира: место — в `docs/REGIONS.md` (#121) (решение Nikita, 26 дек 2026).
 - Подобрать числа стоимости на плейтесте.
 
+## Что построено (Researchd, ветка `alpha1`)
+
+33 исследования и около 4 600 закрытых рецептов: `kubejs/server_scripts/research_tree.js` (дерево, стоимость) и `research_recipes.js` (списки рецептов). Экран исследований — клавиша R.
+
+**Первые шаги:** иметь water wheel → рецепт red pack; иметь 32 andesite alloy → первые red-исследования. Предметы не тратятся, но исследование надо выбрать и нажать Start.
+
+**Отличия от карты выше.** Они нужны, чтобы ни одно исследование не требовало закрытый предмет. Ждут OK от Nikita:
+
+| Что | Где на карте | Где в игре | Почему |
+| --- | --- | --- | --- |
+| Encased fan, propeller | Resource gathering | Automation | Basic Burner дает нагрев для brass только с вентилятором |
+| Sandpaper | Resource gathering | Electronics | electron tube нужен polished rose quartz |
+| Clutch и chain drive, которым нужны electron tube или железные листы Create Connected, параллельные и brass gearbox | Kinetic energy 1 | Kinetic energy 2 | материалы открываются позже |
+| Super glue | нет | Resource gathering | |
+| Transmitter, elevator pulley | нет | Automation 2 | |
+| Арматура (rebar), дробление limestone | Concrete | Steel processing | нужны для стали |
+| Create Immersive TaCZ (детали оружия), переключатели и намотка TFMG | нет | после Alpha 1 | |
+
+Лишние стрелки по той же причине: Steel processing требует Automation 2; Mining drills — Logistics 2; Kinetic energy 2 — Resource gathering; Electric energy 1 — Automation 2 и Resource gathering; Logistics network 1 — Storage 1.
+
+**Временное:**
+
+- Рецепты red, green и black pack — заглушки (`science_pack_placeholders.js`), настоящие делаем в #97. Blue pack рецепта не имеет и держит закрытым узел After Alpha 1.
+- Стоимость: red 10 → 75 пакетов, green 50 → 250. Весь green — около 2 600 пакетов каждого цвета, скорее всего много для трех сессий: подбираем на плейтестах.
+- Декор (палитры, бетонные блоки) отдельно не закрыт: его закрывают материалы. Рюкзаки можно найти в сундуках до Toolbelt.
+
+**Leak audit:** по данным рецептов у каждого исследования есть все нужное из открытого до него, и ни одна машина или деталь не делается раньше своего исследования. Раньше срока можно получить только сырье и переработку в него.
+
 ## Открытые вопросы
 
 - Электричество: сеть — Create Power Grid (решение Nikita). Какие части TFMG убираем (провода, генераторы и прочее) — в `docs/MODS.md`. Мотор TFMG от Device Connector в игре работает, остальные машины не проверены. По метаданным Power Grid 0.6.2 поддерживает TFMG от 1.3.0 до 1.4.0 (не включая).
