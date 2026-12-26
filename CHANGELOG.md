@@ -6,6 +6,7 @@
 
 - Убраны FastFurnace, FastWorkbench, FastSuite и их библиотека Placebo; Polymorph не берем: все четыре мода обходят блокировку рецептов Researchd (#90).
 - Проверены все рецепты полного набора модов (#128): список — в `docs/RECIPES.md`, `recipe_fixes.js` убирает бесконечный металл из провода, рецепты с одинаковой сеткой, оружие несуществующего пака и ингредиенты из Nether.
+- Docs: `docs/REGIONS.md` — регионы и ресурсы Alpha 1 (E6, #121): шесть регионов по биомам с ресурсами как в реальной жизни, Midgard, граница 3000 блоков, общий старт в центре, бесконечные жилы только в домашнем регионе. Обновлены `docs/TIERS.md`, `docs/ECONOMY.md` и `docs/MODS.md`.
 - Скрипт правил дизайна (#98): нет зачарований, зелья только из белого списка, нет ender chest и других беспроводных хранилищ; списки — в `kubejs/startup_scripts/design_rules.js`.
 - Один владелец на каждый общий материал (#84, #128): `unify_materials.js` переводит 62 рецепта на вариант владельца и вырезает провода, генераторы и накопители TFMG; старые варианты скрыты в JEI (`hide_materials.js`). Списки — в `kubejs/startup_scripts/materials.js`.
 - Партия модов 6 (#137): Farmer's Delight, Sophisticated Backpacks и Storage, Design n' Decor, Copycats+, Tectonic, Jade, Iris и клиентские моды.
