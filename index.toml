@@ -9,6 +9,22 @@ file = "config/fml.toml"
 hash = "7954dd01ad42e110c9b881db58a99495824ef937ffe559d36d7337629dcc993a"
 
 [[files]]
+file = "kubejs/assets/createmetallurgy/textures/block/wolframite_ore.png"
+hash = "cdaf5a6dbd44915e32ef783e2ceb97fda2ae9cac3f84fb4f96be48aeedfa8890"
+
+[[files]]
+file = "kubejs/assets/minecraft/lang/en_us.json"
+hash = "f5edb29c7b913aded2ae492a7532e2350436bb39550d806e1971da8b6c22553e"
+
+[[files]]
+file = "kubejs/assets/minecraft/lang/ru_ru.json"
+hash = "ed2ce3d7938733ccbbf339e9a2d4a8408e240c5522013552225332bd9f089de0"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/block/nether_quartz_ore.png"
+hash = "720d27b9558d1e0d13c14b23e733f06d724bbab57874a8bce417c58e25d2b1d9"
+
+[[files]]
 file = "kubejs/assets/steal-the-sun/lang/en_us.json"
 hash = "ce809d62b0deec8b51b98281e1c77defc2ba5d28a935d764bf94ed1fc073d3c0"
 
@@ -79,6 +95,14 @@ hash = "71da349f111fe4a506a28b7b513bc5b46a7bf8821332c428c2c5615180ddf47e"
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/yellow_science.json"
 hash = "6646c89d15d5cc7e7a6826d2beb152ae2b1fecfba5a50961985d551e0ea0a5a2"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/block/deepslate_quartz_ore.png"
+hash = "ef55b59a63f1e43dfa63cf82a19b8cf73e13bab3bb1ceee9eb86d435786a5358"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/block/deepslate_wolframite_ore.png"
+hash = "f893dfd84a230ef3be046c12288b8bc67fa7f63df3fdca507e13bc1c8b6944f4"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/science_pack/dark_top.png"
@@ -186,7 +210,7 @@ hash = "724361aafa4b08e07b9ec9097b0c6503d580aaec63342bd4f5556dc6bcc2d959"
 
 [[files]]
 file = "kubejs/data/createmetallurgy/worldgen/configured_feature/wolframite_ore.json"
-hash = "e4cb70ac34027f1f950896a432803691b5fc43c941401e63146cdbfd16b5b551"
+hash = "a1f0c679b2c17a87fee4de08a170a8ac1846397741a371f84f95eceb570cba52"
 
 [[files]]
 file = "kubejs/data/createmetallurgy/worldgen/placed_feature/wolframite_ore.json"
@@ -267,6 +291,14 @@ hash = "b9d9f18ba0c5b07d2981dd524e35403440a4e457d82d4181a06fdbbdf56e0763"
 [[files]]
 file = "kubejs/data/minecraft/worldgen/placed_feature/ore_copper_large.json"
 hash = "3965672ce2c719ac9ece55100e7d570e3b38f67ce11d913913435f1a42fd14f2"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/loot_table/blocks/deepslate_quartz_ore.json"
+hash = "7a1e750d4d83a6c13897ab3e247c3869da563c3451deb903c33fa7ff8a502936"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/loot_table/blocks/deepslate_wolframite_ore.json"
+hash = "ef94db28648c598b4e1078f07ddfa30024c7fa12efdccaadbd9f2ec5185ada86"
 
 [[files]]
 file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/0_midgard_ores_0_add.json"
@@ -390,7 +422,7 @@ hash = "be64421e73d5fef1f5aacaad7ff192259a3198665a90fd571211d3f6f2628c0f"
 
 [[files]]
 file = "kubejs/data/steal-the-sun/worldgen/configured_feature/quartz_ore.json"
-hash = "fade3baf3babaaa5f22a94fc8818354c43fc20d969551460fea810b99a53e4d6"
+hash = "85f924f6468e70d36fa37770e5d1c659fa8f1d707d162fa67f39b548a979feeb"
 
 [[files]]
 file = "kubejs/data/steal-the-sun/worldgen/placed_feature/nether_wart_patch.json"
@@ -486,7 +518,7 @@ hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
 [[files]]
 file = "kubejs/server_scripts/midgard_wood.js"
-hash = "3409cc834b945b76e13ff83b675d51c2111fd8a84d0bcd594bdb524170ea6da1"
+hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
@@ -511,6 +543,10 @@ hash = "734b9933b9fb13d29c4f015268187bcdd6057c8b498c62d345371694af281631"
 [[files]]
 file = "kubejs/startup_scripts/materials.js"
 hash = "6337d16fb5f3a7834a038ac352193c69b08be8ee7cc28e984ed0fa9a170173d9"
+
+[[files]]
+file = "kubejs/startup_scripts/ores.js"
+hash = "66d4713a1ca3ee257533573ff794d20b54606056cadd491f26c0d056d7faaea0"
 
 [[files]]
 file = "kubejs/startup_scripts/science_packs.js"

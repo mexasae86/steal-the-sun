@@ -15,7 +15,7 @@
       },
       {
         "state": {
-          "Name": "createmetallurgy:wolframite_ore"
+          "Name": "steal-the-sun:deepslate_wolframite_ore"
         },
         "target": {
           "predicate_type": "minecraft:tag_match",

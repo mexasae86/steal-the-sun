@@ -15,7 +15,7 @@
       },
       {
         "state": {
-          "Name": "minecraft:nether_quartz_ore"
+          "Name": "steal-the-sun:deepslate_quartz_ore"
         },
         "target": {
           "predicate_type": "minecraft:tag_match",
