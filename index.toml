@@ -5,6 +5,10 @@ file = "config/createimmersivetacz-client.toml"
 hash = "e3800962f91e80dddef2f7e541d22bce1bca936ecce8389481fd7cb145fcf7a4"
 
 [[files]]
+file = "config/fml.toml"
+hash = "7954dd01ad42e110c9b881db58a99495824ef937ffe559d36d7337629dcc993a"
+
+[[files]]
 file = "kubejs/assets/steal-the-sun/lang/en_us.json"
 hash = "ce809d62b0deec8b51b98281e1c77defc2ba5d28a935d764bf94ed1fc073d3c0"
 
@@ -272,8 +276,28 @@ hash = "50f0fe22bec82ed6336a259931394271a1ebb71bb77e682ee233d96134305ccd"
 metafile = true
 
 [[files]]
+file = "mods/create-connected.pw.toml"
+hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
+metafile = true
+
+[[files]]
 file = "mods/create-deco.pw.toml"
 hash = "3f767e8bd0f5b73838dfdb902737992e3ea0130e2c49fe4849438a3817980b31"
+metafile = true
+
+[[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
+metafile = true
+
+[[files]]
+file = "mods/create-factory-controller.pw.toml"
+hash = "92aade8321c4ae83cc443d2e365f747fa4ff491c276f23527f3718c6f3ba9e0a"
+metafile = true
+
+[[files]]
+file = "mods/create-fast-schematic-cannon.pw.toml"
+hash = "cdac9d70458d9a413dfb8f91f3e51ec5608fef9eba1ae16b72bd4a8d28b67d1e"
 metafile = true
 
 [[files]]
@@ -282,8 +306,38 @@ hash = "26aebdd87fd2910de161de5837469e81ea775f3fcf6fed1440a0ff927a25dd76"
 metafile = true
 
 [[files]]
+file = "mods/create-low-heated.pw.toml"
+hash = "2208707e4fe24cda8571cfccfcda84a59193c4ea246a038ed341c66f208be622"
+metafile = true
+
+[[files]]
 file = "mods/create-metallurgy.pw.toml"
 hash = "12a90beeb5a46b46dfdc7ba2a5510107fbc60915e6cf1af129d365e20b99ce2d"
+metafile = true
+
+[[files]]
+file = "mods/create-ore-excavation-better-finder.pw.toml"
+hash = "6cc0c27d524cf582bedd12e5ecad520ce83db15a69a511fdfa8f2ec66105ef14"
+metafile = true
+
+[[files]]
+file = "mods/create-ore-excavation.pw.toml"
+hash = "10d3389f72e8e8f78518f5b6786ccec4e62dbad117491d2970e8e1f75e390251"
+metafile = true
+
+[[files]]
+file = "mods/create-pipe-connector.pw.toml"
+hash = "2ba96d6aa9811552b6266a8bb4499692e4092e05b292773181f79a0bd9b4b6fb"
+metafile = true
+
+[[files]]
+file = "mods/create-ultimate-factory.pw.toml"
+hash = "34d808989e71221b8e01a44bc8031f20af1c94981acb0cba4669e0e58be69629"
+metafile = true
+
+[[files]]
+file = "mods/create-water-wheel-bearing.pw.toml"
+hash = "8e7daecea46bd8daf96d6cc09102ec4f1605c1929bcf9c705128281864066fe8"
 metafile = true
 
 [[files]]
@@ -402,8 +456,23 @@ hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
 metafile = true
 
 [[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
+metafile = true
+
+[[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
+metafile = true
+
+[[files]]
+file = "mods/petrolpark.pw.toml"
+hash = "810cdae131108d4365b10fa5cbbbc8c10486dcda28a7e0f9d1ac0441b118f7c4"
+metafile = true
+
+[[files]]
+file = "mods/petrols-parts.pw.toml"
+hash = "97ecac620b7fec18787204383a14f41605f526bb6847e166bfc8439febc49e15"
 metafile = true
 
 [[files]]
@@ -459,6 +528,11 @@ metafile = true
 [[files]]
 file = "mods/timeless-and-classics-zero.pw.toml"
 hash = "ffef989771989c1bbb96b20c26f32d2a388ed16269a8cec984c09151fe1e8229"
+metafile = true
+
+[[files]]
+file = "mods/torchmaster.pw.toml"
+hash = "08aa1a2574bde997cb575648a6ff67b630b68f3783849579b8399ffb3a3829dc"
 metafile = true
 
 [[files]]
