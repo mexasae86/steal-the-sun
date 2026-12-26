@@ -309,7 +309,7 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `берем` |
-| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; выбор Nikita (`docs/REGIONS.md`), ждет голосования команды в #129; ставить до создания мира |  | `кандидат` |
+| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; выбор Nikita (`docs/REGIONS.md`), ждет OK команды (в текущее голосование в #129 не входит); ставить до создания мира |  | `кандидат` |
 | Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (`docs/REGIONS.md`) |  | `кандидат` |
 | Leaves Be Gone | 0.3, 0.4 | quality | Быстрое опадание листвы |  | `берем` |
 | Falling Leaves | 0.3, 0.4 | quality | Падающие листья |  | `позже` |
