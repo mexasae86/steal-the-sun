@@ -105,7 +105,7 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Almost Unified | 0.3, 0.4 | progression | Не нужен: дубликатов мало, жидкости он не сводит, а в 0.4 сломал 22 рецепта литья. Вместо него скрипт KubeJS из #128 (решение Nikita, 26 дек 2026) | `D7` | `нет` |
-| Create Metallurgy | 0.4 | progression | Литье: Advanced material processing на green. Руда вольфрама только в Nether: скрыть вольфрам или добавить руду в верхний мир | `D7` `D3` | `берем` |
+| Create Metallurgy | 0.4 | progression | Литье: Advanced material processing на green. Руда вольфрама только в Nether: добавить ее в генерацию верхнего мира, место — в #121 (решение Nikita, 26 дек 2026) | `D7` `D3` | `берем` |
 | Create Ore Excavation + Better Finder | 0.3, 0.4 | economy | Бесконечные жилы, которые ищут сканером; можно раскидать по регионам (charter 7). В том же PR добавить `config/fml.toml`, иначе игра падает при старте (`docs/PITFALLS.md`) |  | `берем` |
 | Create Geo-Resonance | 0.4 | progression | Поиск руды; решит #121, как и компасы |  | `позже` |
 | Create Zinc Recipe / Crushing Quartz / Cobblestone | 0.4 | progression | Мелкие рецепты; при необходимости сделаем в KubeJS |  | `нет` |
