@@ -193,8 +193,16 @@ file = "kubejs/data/minecraft/tags/enchantment/treasure.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/stronghold.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
 file = "kubejs/server_scripts/design_rules.js"
 hash = "0051d8033478ceb9e1b27d21c10fd8fc4770f60cf3f08b9a34aafce62c8c6ebd"
+
+[[files]]
+file = "kubejs/startup_scripts/close_dimensions.js"
+hash = "f7aedb20cd587576190a2ab2b7e51e5c519fdd23cf9f89582dfff45d7d44ba6d"
 
 [[files]]
 file = "kubejs/startup_scripts/design_rules.js"
