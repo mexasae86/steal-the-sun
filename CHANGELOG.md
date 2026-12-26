@@ -5,6 +5,7 @@
 ## 0.1.0-dev (rebuild)
 
 - Скрипт правил дизайна (#98): нет зачарований, зелья только из белого списка, нет ender chest и других беспроводных хранилищ; списки — в `kubejs/startup_scripts/design_rules.js`.
+- Партия модов 1 (#137): FTB Teams и Chunks, Warring Nations 4.0.0, Xaero's Minimap и World Map, Chunky; `war_protection.js` защищает приваты оффлайн-наций, до начала войны и от взрывов без автора.
 - Nether и End закрыты без мода: скрипт KubeJS не дает зажечь портал в Nether, strongholds больше не генерируются (только в новых чанках).
 - Docs: по итогам запуска всех модов `берем` в `docs/MODS.md` исправлены версии FTB для Warring Nations, убраны FTB Backups 3 (бэкапы делает exaroton) и NoDim, добавлены LootJS и KubeJS TFMG; у каждого общего материала один мод-владелец, Almost Unified убран (#84); в `docs/PITFALLS.md` добавлены найденные проблемы и исправление падения KubeJS.
 - Деплой на exaroton запускается автоматически при merge в `main`, если изменились файлы пака; `docs/DEPLOY.md` и правило 6 в `CLAUDE.md` обновлены.
