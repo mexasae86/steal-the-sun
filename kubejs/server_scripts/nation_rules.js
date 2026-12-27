@@ -3,11 +3,13 @@
 //  2. перемирие: отмена запускает срок уведомления, война раньше срока объявляется на весь сервер как нарушение;
 //  3. союзники не строят в чужом привате;
 //  4. админ создает нации командой /newnation <лидер> <название>;
-//  5. нет телепорта домой, отказа от PvP и вступления в нацию без админа.
+//  5. нет телепорта домой, отказа от PvP и вступления в нацию без админа;
+//  6. после войны те же две нации не могут объявить друг другу новую 48 часов.
 // Настройки самого мода: config/warring-nations/wn-core-server.toml
 const NATION_RULES = {
   capitalHoldSeconds: 300,  // сколько держать чужую столицу без защитников в чанке
-  truceNoticeHours: 48      // срок уведомления после отмены перемирия, реальное время
+  truceNoticeHours: 48,     // срок уведомления после отмены перемирия, реальное время
+  warPauseHours: 48         // пауза между войнами одной пары наций, реальное время
 }
 
 const $WnSavedData = Java.loadClass('dev.tacyeet.warringnations.save.WnSavedDataIO')
@@ -247,3 +249,34 @@ function closeCommand(event) {
 }
 ServerEvents.command('nation', closeCommand)
 ServerEvents.command('pvp', closeCommand)
+
+// ---- Пауза после войны ----
+
+// Когда снова можно воевать этой паре, мс. Историю войн хранит сам мод, поэтому рестарт паузу не сбрасывает
+function warPauseEnd(api, firstId, secondId) {
+  let end = 0
+  api.warHistoryOf(firstId, 100).forEach(war => {
+    const sides = [String(war.attacker()), String(war.defender())]
+    if (sides.includes(String(secondId))) end = Math.max(end, Number(war.endedAt()) + NATION_RULES.warPauseHours * 3600000)
+  })
+  return end
+}
+
+// Кнопка в меню отправляет эту же команду. Проверяем первый шаг: без него "confirm" не работает
+ServerEvents.command('war', event => {
+  const declared = /^\/?war (?:declare|declare-as \S+) (.+)$/.exec(String(event.input).trim())
+  const player = event.parseResults.context.source.player
+  const optional = $WnApi.get() // $WnApi: war_protection.js
+  if (!declared || !player || !optional.isPresent()) return
+  const api = optional.get()
+  const own = api.nationOf(player.uuid)
+  // Мод сравнивает названия без учета регистра и считает "_" пробелом
+  const normal = name => String(name).trim().replace(/_/g, ' ').toLowerCase()
+  const target = api.allNations().stream().filter(nation => normal(nation.name()) == normal(declared[1])).findFirst()
+  if (!own.isPresent() || !target.isPresent()) return
+  const left = warPauseEnd(api, own.get().id(), target.get().id()) - Date.now()
+  if (left <= 0) return
+  const minutes = Math.ceil(left / 60000)
+  player.tell(Text.red(`Your last war with ${target.get().name()} ended recently. You can declare a new one in ${Math.floor(minutes / 60)} h ${minutes % 60} min.`))
+  event.cancel()
+})
