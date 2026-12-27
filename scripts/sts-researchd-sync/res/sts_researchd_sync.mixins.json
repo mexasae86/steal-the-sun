@@ -9,6 +9,8 @@
     "ResearchTeamMapMixin",
     "GunSmithTableMenuMixin",
     "CraftingUpgradeContainerMixin",
+    "CrafterBlockMixin",
+    "CrafterMenuMixin",
     "SyncTeamPayloadMixin",
     "SyncTeamDataPayloadMixin",
     "SyncTeamEffectDataPayloadMixin",

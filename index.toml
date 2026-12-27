@@ -634,11 +634,11 @@ hash = "c085c232a5266015883de294a0e99b9abda670a982914e3750033b7efd2875f4"
 
 [[files]]
 file = "kubejs/server_scripts/research_tree.js"
-hash = "a3f0917a709a66db0cb8a57e31a4f145748d00ab87f9be700d28f0be06872d2b"
+hash = "61b44a72ee13c85e21f4b62a772381661fbdb1db8099bdf23101f171f2f1395e"
 
 [[files]]
-file = "kubejs/server_scripts/science_pack_placeholders.js"
-hash = "b3616b12d5af39876ada3bd97e5fcce0bf505793a633b5eb70cc93f3e80d447b"
+file = "kubejs/server_scripts/science_pack_recipes.js"
+hash = "a747fb70590de7073393a5a62f9492cc7341bb231e2a81091a19e15d4f3a0b22"
 
 [[files]]
 file = "kubejs/server_scripts/unify_materials.js"
@@ -1120,8 +1120,8 @@ file = "mods/sts_numismatics_fix-1.0.0.jar"
 hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
 
 [[files]]
-file = "mods/sts_researchd_sync-1.2.0.jar"
-hash = "da6c58bed0b6772e759ddf8709eeba35830c263a7113045de70f3804f192abcc"
+file = "mods/sts_researchd_sync-1.3.0.jar"
+hash = "c944471af98e6690f4002e59a7f480766ba4547061b87761ce1f23c9003e78fa"
 
 [[files]]
 file = "mods/tectonic.pw.toml"
