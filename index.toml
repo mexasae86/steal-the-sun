@@ -9,6 +9,18 @@ file = "config/fml.toml"
 hash = "7954dd01ad42e110c9b881db58a99495824ef937ffe559d36d7337629dcc993a"
 
 [[files]]
+file = "config/researchd-client.toml"
+hash = "5ce93cd3cea5245280406ec722f5b49f95ad6d277a9015ba1ad387386d64ac62"
+
+[[files]]
+file = "config/researchd-common.toml"
+hash = "f6d76c67d35e2080ff7797eaba64d559b88d0bec182185e30ad85f84b69f9ee4"
+
+[[files]]
+file = "config/researchd-server.toml"
+hash = "6532ce0e09bfe10ebd4edaa488ff3d8c2dc6ca0cf2a77484c96bb7a5ddba57ad"
+
+[[files]]
 file = "kubejs/assets/createmetallurgy/textures/block/wolframite_ore.png"
 hash = "cdaf5a6dbd44915e32ef783e2ceb97fda2ae9cac3f84fb4f96be48aeedfa8890"
 
@@ -25,8 +37,24 @@ file = "kubejs/assets/minecraft/textures/block/nether_quartz_ore.png"
 hash = "720d27b9558d1e0d13c14b23e733f06d724bbab57874a8bce417c58e25d2b1d9"
 
 [[files]]
+file = "kubejs/assets/researchd/lang/en_us.json"
+hash = "fe7437196cb159b6f9a4a8cf9d45dd2fb010313882d1b8c1a68df97604f7ef96"
+
+[[files]]
+file = "kubejs/assets/researchd/lang/ru_ru.json"
+hash = "89cb5deb511ac7f907a02cbb5139821a1103b830e118012b1efab667249c4382"
+
+[[files]]
+file = "kubejs/assets/researchd/models/item/research_pack.json"
+hash = "e935d252da1b7db08926391faf56724e3775532aae91a4cd811facaa1490e70d"
+
+[[files]]
 file = "kubejs/assets/steal-the-sun/lang/en_us.json"
-hash = "ce809d62b0deec8b51b98281e1c77defc2ba5d28a935d764bf94ed1fc073d3c0"
+hash = "79f2b1a80746584c9cf4a11cae070109fc98f4e32c43590812fd3ac0af21b500"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/lang/ru_ru.json"
+hash = "8d5cbe5241beff13050df5653ac8b67a0a12d577138dd9b70cc5f0bb17f33a45"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/black_science.json"
@@ -525,6 +553,22 @@ file = "kubejs/server_scripts/recipe_fixes.js"
 hash = "fd7cb98d9583bc9f5638c5007cbdba31027f3306947c79779725071db6f5a28d"
 
 [[files]]
+file = "kubejs/server_scripts/research_recipes.js"
+hash = "b199ea09856772a3bf2c14c6957c2b0601f9078e511a67dc381774fab0cbebb5"
+
+[[files]]
+file = "kubejs/server_scripts/research_team_sync.js"
+hash = "c085c232a5266015883de294a0e99b9abda670a982914e3750033b7efd2875f4"
+
+[[files]]
+file = "kubejs/server_scripts/research_tree.js"
+hash = "f9d32b23143eab1aed40ac436be2a4c271cdda4b44af446daef4626ff2e21624"
+
+[[files]]
+file = "kubejs/server_scripts/science_pack_placeholders.js"
+hash = "b3616b12d5af39876ada3bd97e5fcce0bf505793a633b5eb70cc93f3e80d447b"
+
+[[files]]
 file = "kubejs/server_scripts/unify_materials.js"
 hash = "a524de8635d5990610e7745840030390a53b858158928aceec9a205eea567238"
 
@@ -549,8 +593,12 @@ file = "kubejs/startup_scripts/ores.js"
 hash = "66d4713a1ca3ee257533573ff794d20b54606056cadd491f26c0d056d7faaea0"
 
 [[files]]
+file = "kubejs/startup_scripts/research_pack_models.js"
+hash = "70d3dfffd937fa9b61551595f92fedc6a8b4dfedec1f759fb2d80cb3056e3fc4"
+
+[[files]]
 file = "kubejs/startup_scripts/science_packs.js"
-hash = "2e6b780f5b48894c26f36cab04a24cd6d9b7adb923e52237ac91cb7d77c54d68"
+hash = "d13073b82438d23f4662b63b73ddeb9868c78af1a15e441f71eff56f2c434753"
 
 [[files]]
 file = "mods/alternate-current.pw.toml"
@@ -893,6 +941,11 @@ hash = "97ecac620b7fec18787204383a14f41605f526bb6847e166bfc8439febc49e15"
 metafile = true
 
 [[files]]
+file = "mods/porting-dead-libs.pw.toml"
+hash = "d61c90584238aa0cbe411c8e532b6efc7f3b335f172bcd6e7fbae604d61fdf0e"
+metafile = true
+
+[[files]]
 file = "mods/power-grid.pw.toml"
 hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
@@ -905,6 +958,11 @@ metafile = true
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+metafile = true
+
+[[files]]
+file = "mods/researchd.pw.toml"
+hash = "9369a4b6f4a176572f6749bd75e212c209455ed12288c50ef396f52eeb8f445d"
 metafile = true
 
 [[files]]
@@ -976,6 +1034,10 @@ metafile = true
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
+
+[[files]]
+file = "mods/sts_researchd_sync-1.2.0.jar"
+hash = "da6c58bed0b6772e759ddf8709eeba35830c263a7113045de70f3804f192abcc"
 
 [[files]]
 file = "mods/tectonic.pw.toml"

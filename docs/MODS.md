@@ -63,8 +63,8 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Researchd | 0.4 | progression | Дерево как в Factorio; только если spike пройдет с 2 командами и 4 игроками | `OFFLINE` | `кандидат` |
-| sts_researchd_sync | 0.4 | progression | Наш mixin-мод для Researchd 1.2.5; raw jar, нужен `LOCAL-PATCHES.md` и OK design lead | raw jar | `кандидат` |
+| Researchd | 0.4 | progression | Дерево как в Factorio; только если spike пройдет с 2 командами и 4 игроками | `OFFLINE` | `кандидат` (стоит в `alpha1`) |
+| sts_researchd_sync | 0.4 | progression | Наш mixin-мод для Researchd 1.2.5, шесть исправлений: `docs/LOCAL-PATCHES.md`; нужен OK design lead | raw jar | `кандидат` (стоит в `alpha1`) |
 | FTB Quests | 0.3 | progression | Альтернатива в D4, плюс сюжет и flavor text |  | `кандидат` |
 | ProgressiveStages | 0.3 | progression | Recipe stages для варианта с FTB Quests |  | `кандидат` |
 | FTB Library | 0.3, 0.4 | lib | Для модов FTB |  | `по родителю` |

@@ -1,0 +1,13 @@
+name = "Researchd"
+filename = "researchd-1.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Z7WCVLWd/versions/a7jVXEhN/researchd-1.2.5.jar"
+hash-format = "sha512"
+hash = "8755e5799556214cd35710f13f2266db197ee3c0d1a2dd28e10775c18e6a4d4fba601209aceb527b61dd93beb21b6ec5984b85aaa35a6f810b56653e11c2479a"
+
+[update]
+[update.modrinth]
+mod-id = "Z7WCVLWd"
+version = "a7jVXEhN"

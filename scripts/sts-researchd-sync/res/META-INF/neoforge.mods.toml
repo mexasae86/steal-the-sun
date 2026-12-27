@@ -1,0 +1,47 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "sts_researchd_sync"
+version = "1.2.0"
+displayName = "Steal the Sun: Researchd Sync Fix"
+authors = "Steal the Sun"
+description = '''
+Fixes five Researchd 1.2.5 problems. 1) Stops it sending one packet per research per team to every player on each login and /reload.
+It already sends the full team effect map right after, so nothing is lost. 2) Stops the research team screen crashing the client (NullPointerException in onClose).
+3) Gives every new research team its own queue, progress and invites. Researchd shares one object between all teams created since the server start.
+4) Makes the TaCZ gun smith tables and the Sophisticated Core crafting upgrade respect the research locks.
+5) Sends a copy of the team data, so players no longer get kicked with a ConcurrentModificationException when two join at once.
+'''
+
+[[mixins]]
+config = "sts_researchd_sync.mixins.json"
+
+[[dependencies.sts_researchd_sync]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.sts_researchd_sync]]
+modId = "researchd"
+type = "required"
+versionRange = "[1.2.5,1.2.6)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.sts_researchd_sync]]
+modId = "tacz"
+type = "required"
+versionRange = "[1.2.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.sts_researchd_sync]]
+modId = "sophisticatedcore"
+type = "required"
+versionRange = "[1.5,)"
+ordering = "AFTER"
+side = "BOTH"
