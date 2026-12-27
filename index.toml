@@ -630,7 +630,7 @@ hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
 
 [[files]]
 file = "kubejs/server_scripts/nation_rules.js"
-hash = "234a9a0590c5906d1fefe22280efc149886f73c52faed205326e9d11a50f6df1"
+hash = "2b5ad3f62cc2fe24a673eda1bfa3da7b37df9843a24bb8ad6aaa525b929e0f81"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
@@ -646,7 +646,7 @@ hash = "ed29305d3ece7f4690f51070b0ff8ea78fe470f5567880f7e1560f7b830caa05"
 
 [[files]]
 file = "kubejs/server_scripts/research_team_sync.js"
-hash = "c085c232a5266015883de294a0e99b9abda670a982914e3750033b7efd2875f4"
+hash = "21cc366c5949f8a35326fa1979a6b72310f93c989f97bdf37c8e8617fb396d20"
 
 [[files]]
 file = "kubejs/server_scripts/research_tree.js"

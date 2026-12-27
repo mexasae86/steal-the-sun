@@ -15,6 +15,7 @@ const NATION_RULES = {
 
 const $WnSavedData = Java.loadClass('dev.tacyeet.warringnations.save.WnSavedDataIO')
 const $NbtCompound = Java.loadClass('net.minecraft.nbt.CompoundTag')
+const $FakePlayers = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayerFactory')
 
 // API мода не отдает столицы и перемирия, поэтому читаем их из его сохраняемых данных
 function readWnData(server, name) {
@@ -111,7 +112,8 @@ function startWar(server, api, war) {
   return { capitals: capitals, held: {} }
 }
 
-function countInChunk(server, api, chunk, nationId) {
+// Сколько бойцов этих наций стоит в чанке
+function countInChunk(server, api, chunk, nationIds) {
   let count = 0
   server.playerList.players.forEach(player => {
     if (!player.alive || player.creative || player.spectator) return
@@ -120,17 +122,27 @@ function countInChunk(server, api, chunk, nationId) {
     if (String(player.level.dimension) != chunk.dimension) return
     if (player.blockX >> 4 != chunk.x || player.blockZ >> 4 != chunk.z) return
     const nation = api.nationOf(player.uuid)
-    if (nation.isPresent() && String(nation.get().id()) == nationId) count++
+    if (nation.isPresent() && nationIds.includes(String(nation.get().id()))) count++
   })
   return count
+}
+
+// Нация и ее союзники, которые сами воюют с этим врагом: такой союзник тоже защищает столицу
+function defendersOf(api, nationId, enemyId) {
+  const defenders = [nationId]
+  api.allNations().forEach(nation => {
+    const id = String(nation.id())
+    if (api.areAllied(UUID.fromString(id), UUID.fromString(nationId)) && hasActiveWar(api, id, enemyId)) defenders.push(id)
+  })
+  return defenders
 }
 
 function updateCapital(server, api, record, loser, winner) {
   const capital = record.capitals[loser]
   if (!capital || isOffline(loser)) return false // isOffline: war_protection.js
   const held = record.held[loser] || 0
-  const attackers = countInChunk(server, api, capital, winner)
-  const defenders = countInChunk(server, api, capital, loser)
+  const attackers = countInChunk(server, api, capital, [winner])
+  const defenders = countInChunk(server, api, capital, defendersOf(api, loser, winner))
   if (!attackers) {
     record.held[loser] = Math.max(0, held - 1)
     return false
@@ -140,6 +152,17 @@ function updateCapital(server, api, record, loser, winner) {
   tellNation(server, api, loser, status, true)
   tellNation(server, api, winner, status, true)
   return record.held[loser] >= NATION_RULES.capitalHoldSeconds
+}
+
+// Команда "/war forcewin" заканчивает победой все войны нации, даже с теми, кого не победили.
+// Поэтому заканчиваем одну войну: проигравшая нация сдается от имени лидера, он может быть оффлайн
+function loseWar(server, api, loser, winner) {
+  const leader = server.profileCache.get(api.nationById(UUID.fromString(loser)).get().leader())
+  // Сервер забывает ник того, кто не заходил месяц. Тогда остается только команда мода
+  if (!leader.isPresent()) return server.runCommandSilent(`war forcewin ${nationName(api, winner)}`)
+  const source = $FakePlayers.get(server.overworld(), leader.get()).createCommandSourceStack().withSuppressedOutput()
+  server.commands.performPrefixedCommand(source, `war surrender ${nationName(api, winner)}`)
+  server.commands.performPrefixedCommand(source, 'war surrender confirm')
 }
 
 function updateWars(server, api, state) {
@@ -157,8 +180,7 @@ function updateWars(server, api, state) {
     if (!winner) return
     const loser = winner == attacker ? defender : attacker
     broadcast(server, `${nationName(api, winner)} captured the capital of ${nationName(api, loser)} and won the war.`)
-    // Команда мода заканчивает победой все войны победителя, отдельной для одной войны нет
-    server.runCommandSilent(`war forcewin ${nationName(api, winner)}`)
+    loseWar(server, api, loser, winner)
     delete wars[id]
   })
   state.wars = wars
@@ -286,7 +308,8 @@ function rememberSurrender(server, api, nationId) {
 ServerEvents.command('war', event => {
   const player = event.parseResults.context.source.player
   const optional = $WnApi.get()
-  if (!player || !optional.isPresent() || !/^\/?war surrender\b/.test(String(event.input).trim())) return
+  if (!player || player.fake) return // fake: столица захвачена, см. loseWar
+  if (!optional.isPresent() || !/^\/?war surrender\b/.test(String(event.input).trim())) return
   const nation = optional.get().nationOf(player.uuid)
   if (!nation.isPresent()) return
   const server = event.server
@@ -294,9 +317,10 @@ ServerEvents.command('war', event => {
   server.scheduleInTicks(2, () => rememberSurrender(server, optional.get(), nation.get().id()))
 })
 
-// Кнопка в меню отправляет эту же команду. Проверяем первый шаг: без него "confirm" не работает
+// Вступить в войну союзника (reinforce) — тоже новая война. Кнопка в меню отправляет эту же команду.
+// Проверяем первый шаг: без него "confirm" не работает
 ServerEvents.command('war', event => {
-  const declared = /^\/?war (?:declare|declare-as \S+) (.+)$/.exec(String(event.input).trim())
+  const declared = /^\/?war (?:declare|declare-as \S+|reinforce (?:"[^"]*"|\S+)) (.+)$/.exec(String(event.input).trim())
   const player = event.parseResults.context.source.player
   const optional = $WnApi.get() // $WnApi: war_protection.js
   if (!declared || !player || !optional.isPresent()) return
