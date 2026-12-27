@@ -593,6 +593,10 @@ file = "kubejs/server_scripts/fix_tags.js"
 hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
 [[files]]
+file = "kubejs/server_scripts/gun_balance.js"
+hash = "248627b615c9d2b96a07fb9c856263a87ba1bf3d22c691650505712fa76a7f94"
+
+[[files]]
 file = "kubejs/server_scripts/gun_recipes.js"
 hash = "4947e271829ea9593ca3d24e32efe4da989f3f691d8004a6ad6c1f9a42e7b37c"
 
