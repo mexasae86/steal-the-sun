@@ -7,6 +7,7 @@ const $Protection = Java.loadClass('dev.ftb.mods.ftbchunks.api.Protection')
 ServerEvents.tags('block', event => {
   event.add('ftbchunks:interact_whitelist', [
     'numismatics:vendor',
+    'numismatics:salepoint',
     'numismatics:bank_terminal',
     'numismatics:andesite_depositor',
     'numismatics:brass_depositor',
