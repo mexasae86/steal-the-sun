@@ -614,7 +614,7 @@ hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
 
 [[files]]
 file = "kubejs/server_scripts/nation_rules.js"
-hash = "2d7049d7ae034177bca4347d71a836e8a80ec6e73ee37cd605d40088780b8fa5"
+hash = "ae537edbf9ed97b4b6959fa321447e21e89bb401b864ff7834c5c434f51c4e2d"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"

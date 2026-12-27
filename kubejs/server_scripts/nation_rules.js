@@ -4,7 +4,8 @@
 //  3. союзники не строят в чужом привате;
 //  4. админ создает нации командой /newnation <лидер> <название>;
 //  5. нет телепорта домой, отказа от PvP и вступления в нацию без админа;
-//  6. после войны те же две нации не могут объявить друг другу новую 48 часов.
+//  6. после войны те же две нации не могут объявить друг другу новую 48 часов;
+//     если одна сторона сдалась, другая может объявить сразу.
 // Настройки самого мода: config/warring-nations/wn-core-server.toml
 const NATION_RULES = {
   capitalHoldSeconds: 300,  // сколько держать чужую столицу без защитников в чанке
@@ -253,14 +254,44 @@ ServerEvents.command('pvp', closeCommand)
 // ---- Пауза после войны ----
 
 // Когда снова можно воевать этой паре, мс. Историю войн хранит сам мод, поэтому рестарт паузу не сбрасывает
-function warPauseEnd(api, firstId, secondId) {
-  let end = 0
-  api.warHistoryOf(firstId, 100).forEach(war => {
+function warPauseEnd(server, api, ownId, targetId) {
+  let last = null
+  api.warHistoryOf(ownId, 100).forEach(war => {
     const sides = [String(war.attacker()), String(war.defender())]
-    if (sides.includes(String(secondId))) end = Math.max(end, Number(war.endedAt()) + NATION_RULES.warPauseHours * 3600000)
+    if (sides.includes(String(targetId)) && (!last || war.endedAt() > last.endedAt())) last = war
   })
-  return end
+  if (!last) return 0
+  // Сдача бесплатна, поэтому она не дает сдавшемуся защиты: победитель не ждет
+  const surrendered = loadNationState(server).surrendered || {}
+  if (surrendered[String(last.warId())] && String(last.winner()) == String(ownId)) return 0
+  return Number(last.endedAt()) + NATION_RULES.warPauseHours * 3600000
 }
+
+// В истории мода сдача выглядит как обычное поражение, поэтому запоминаем такие войны сами
+function rememberSurrender(server, api, nationId) {
+  const state = loadNationState(server)
+  const surrendered = state.surrendered || {}
+  Object.keys(surrendered).forEach(id => {
+    if (surrendered[id] < Date.now() - NATION_RULES.warPauseHours * 3600000) delete surrendered[id]
+  })
+  api.warHistoryOf(nationId, 100).forEach(war => {
+    const justEnded = Number(war.endedAt()) > Date.now() - 5000
+    if (justEnded && String(war.loser()) == String(nationId)) surrendered[String(war.warId())] = Number(war.endedAt())
+  })
+  state.surrendered = surrendered
+  server.persistentData.putString('stsNations', JSON.stringify(state))
+}
+
+ServerEvents.command('war', event => {
+  const player = event.parseResults.context.source.player
+  const optional = $WnApi.get()
+  if (!player || !optional.isPresent() || !/^\/?war surrender\b/.test(String(event.input).trim())) return
+  const nation = optional.get().nationOf(player.uuid)
+  if (!nation.isPresent()) return
+  const server = event.server
+  // Команда выполнится после этого события
+  server.scheduleInTicks(2, () => rememberSurrender(server, optional.get(), nation.get().id()))
+})
 
 // Кнопка в меню отправляет эту же команду. Проверяем первый шаг: без него "confirm" не работает
 ServerEvents.command('war', event => {
@@ -274,7 +305,7 @@ ServerEvents.command('war', event => {
   const normal = name => String(name).trim().replace(/_/g, ' ').toLowerCase()
   const target = api.allNations().stream().filter(nation => normal(nation.name()) == normal(declared[1])).findFirst()
   if (!own.isPresent() || !target.isPresent()) return
-  const left = warPauseEnd(api, own.get().id(), target.get().id()) - Date.now()
+  const left = warPauseEnd(event.server, api, own.get().id(), target.get().id()) - Date.now()
   if (left <= 0) return
   const minutes = Math.ceil(left / 60000)
   player.tell(Text.red(`Your last war with ${target.get().name()} ended recently. You can declare a new one in ${Math.floor(minutes / 60)} h ${minutes % 60} min.`))
