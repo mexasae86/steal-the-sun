@@ -9,6 +9,8 @@
 //  This script checks every online player every 5 s (and on login) and fixes it:
 //    party member  -> only in the research team owned by the party owner
 //    no party      -> only in a research team they own (created if missing)
+//  If the party gets a new owner, the research team passes to them, so the old
+//  owner can't leave with the party's research.
 //  After a fix the player is told to relog so the client reloads recipe locks.
 //
 //  KubeJS shares one scope between server scripts: var + sts* names only.
@@ -41,14 +43,41 @@ function stsRtsSync(stsTeam) {
   try { $StsPackets.sendToAllPlayers(new $StsSyncTeam(stsTeam)) } catch (e) { console.warn('[sts-rts] sync: ' + e) }
 }
 
+// The FTB party of a UUID (works offline), or null.
+function stsRtsParty(stsUuid) {
+  var stsFtb = $StsFtbApi.api().getManager().getTeamForPlayerID(stsUuid)
+  return stsFtb.isPresent() && stsFtb.get().isPartyTeam() ? stsFtb.get() : null
+}
+
+// The party got a new owner: make them the owner of its research team too.
+// Looks at every member of the player's team, so the order of players doesn't matter.
+function stsRtsHandOver(stsMgr, stsUuid) {
+  stsMgr.getTeams().forEach(function (stsT) {
+    var stsOwner = stsT.getOwner()
+    if (stsOwner == null || !stsT.hasMember(stsUuid)) return
+    var stsOld = stsOwner.player()
+    var stsOldParty = stsRtsParty(stsOld)
+    if (stsOldParty != null && stsOldParty.getOwner().equals(stsOld)) return
+    var stsNew = null
+    stsT.getMembers().forEach(function (stsM) {
+      var stsParty = stsRtsParty(stsM.player())
+      if (stsParty != null && stsT.hasMember(stsParty.getOwner())) stsNew = stsParty.getOwner()
+    })
+    if (stsNew == null) return
+    stsT.setRole(stsOld, $StsRdRole.MEMBER)
+    stsT.setRole(stsNew, $StsRdRole.OWNER)
+    stsRtsSync(stsT)
+    console.info('[sts-rts] research team "' + stsT.getName() + '" passed to the new party owner')
+  })
+}
+
 function stsRtsCheck(stsPlayer) {
   var stsLevel = stsPlayer.server.overworld()
   var stsMgr = $StsRdApi.getTeamManager(stsLevel)
   if (stsMgr == null) return
   var stsMe = stsPlayer.uuid
-
-  var stsFtb = $StsFtbApi.api().getManager().getTeamForPlayer(stsPlayer)
-  var stsParty = stsFtb.isPresent() && stsFtb.get().isPartyTeam() ? stsFtb.get() : null
+  stsRtsHandOver(stsMgr, stsMe)
+  var stsParty = stsRtsParty(stsMe)
 
   // 1. which research team this player should be in
   var stsTarget
