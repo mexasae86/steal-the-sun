@@ -25,6 +25,14 @@ file = "config/researchd-server.toml"
 hash = "6532ce0e09bfe10ebd4edaa488ff3d8c2dc6ca0cf2a77484c96bb7a5ddba57ad"
 
 [[files]]
+file = "config/reviveme/reviveme-common.toml"
+hash = "c4fa2f43577a2cf656245a015904526c39e703e963a16969aa0c83293ae707d8"
+
+[[files]]
+file = "config/reviveme/reviveme-items.json"
+hash = "269dae50ea0be56418c50d51259910d64bfb3145c14c6f1d51b9e4c27e66d19d"
+
+[[files]]
 file = "config/warring-nations/wn-core-server.toml"
 hash = "f8ad57e4db01abf295cc599220fdf273fbaa70cb5fd1514222b74eaefd5d72cb"
 
@@ -171,6 +179,10 @@ hash = "81896e1f11453713fcadb0cb322472829085712be3fc09142895d7d9ba047448"
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/light_receiver.png"
 hash = "54630116fa62799bf70be5fef3cbc917137d2f304bb923c08a640f7e9a38cb48"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/medkit.png"
+hash = "94a8f927d3787f5b68ff7e27d2b4c0f59470f4f2e55d6f862d67b49e45d8a000"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/pistol_frame.png"
@@ -597,6 +609,10 @@ file = "kubejs/server_scripts/design_rules.js"
 hash = "0051d8033478ceb9e1b27d21c10fd8fc4770f60cf3f08b9a34aafce62c8c6ebd"
 
 [[files]]
+file = "kubejs/server_scripts/downed.js"
+hash = "06fc1451ac9e99b016fe0b85664ce682f1eadf550a52d89af4a6198575499a22"
+
+[[files]]
 file = "kubejs/server_scripts/fix_tags.js"
 hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
@@ -614,7 +630,7 @@ hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
 
 [[files]]
 file = "kubejs/server_scripts/nation_rules.js"
-hash = "ae537edbf9ed97b4b6959fa321447e21e89bb401b864ff7834c5c434f51c4e2d"
+hash = "234a9a0590c5906d1fefe22280efc149886f73c52faed205326e9d11a50f6df1"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
@@ -667,6 +683,10 @@ hash = "a99813491b371ebf85c32deae27444a66828734ac966278eb654338f97c1df59"
 [[files]]
 file = "kubejs/startup_scripts/materials.js"
 hash = "6337d16fb5f3a7834a038ac352193c69b08be8ee7cc28e984ed0fa9a170173d9"
+
+[[files]]
+file = "kubejs/startup_scripts/medkit.js"
+hash = "fe154021c6af812719646b7bd06ad76a4d0061f181ee7690f334dbd6d62ca75a"
 
 [[files]]
 file = "kubejs/startup_scripts/ores.js"
@@ -900,6 +920,11 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/invocore-utility-mod.pw.toml"
+hash = "ea6933f4da94e3f5cd4979942de988fc4713d40cb938c88061b4d367d13c7d2c"
+metafile = true
+
+[[files]]
 file = "mods/iris-flw-compat.pw.toml"
 hash = "ed85b2ed42beb6523223eef6f0ae397ed29f8059b2bf5aa08d8598de04865614"
 metafile = true
@@ -1047,6 +1072,11 @@ metafile = true
 [[files]]
 file = "mods/researchd.pw.toml"
 hash = "9369a4b6f4a176572f6749bd75e212c209455ed12288c50ef396f52eeb8f445d"
+metafile = true
+
+[[files]]
+file = "mods/revive-me.pw.toml"
+hash = "bf72a5da125b653457f91a85cf2a9cedd03e739935da444b578d996fef051986"
 metafile = true
 
 [[files]]
