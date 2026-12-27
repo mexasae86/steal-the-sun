@@ -134,7 +134,8 @@
 | Super glue | нет | Resource gathering | |
 | Transmitter, elevator pulley | нет | Automation 2 | |
 | Арматура (rebar), дробление limestone | Concrete | Steel processing | нужны для стали |
-| Create Immersive TaCZ (детали оружия), переключатели и намотка TFMG | нет | после Alpha 1 | |
+| Верстаки TaCZ | нет | после Alpha 1 | оружие и патроны делает Create (`docs/COMBAT.md`), верстак понадобится для обвесов |
+| Переключатели и намотка TFMG | нет | после Alpha 1 | |
 
 Лишние стрелки по той же причине: Steel processing требует Automation 2; Mining drills — Logistics 2; Kinetic energy 2 — Resource gathering; Electric energy 1 — Automation 2 и Resource gathering; Logistics network 1 — Storage 1.
 
