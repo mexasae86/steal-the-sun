@@ -634,7 +634,7 @@ hash = "c085c232a5266015883de294a0e99b9abda670a982914e3750033b7efd2875f4"
 
 [[files]]
 file = "kubejs/server_scripts/research_tree.js"
-hash = "61b44a72ee13c85e21f4b62a772381661fbdb1db8099bdf23101f171f2f1395e"
+hash = "62562969caba008900d8edba7ad132589db0a435cb9d8fe3e140ffb41ed11445"
 
 [[files]]
 file = "kubejs/server_scripts/science_pack_recipes.js"
