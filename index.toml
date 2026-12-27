@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/createfastschematiccannon-common.toml"
-hash = "8671f2ea3c338f518101ecfb993dbc7989d3b8fec843b875b22446d12b9d0fa5"
-
-[[files]]
 file = "config/createimmersivetacz-client.toml"
 hash = "e3800962f91e80dddef2f7e541d22bce1bca936ecce8389481fd7cb145fcf7a4"
 
@@ -818,11 +814,6 @@ metafile = true
 [[files]]
 file = "mods/create-factory-controller.pw.toml"
 hash = "92aade8321c4ae83cc443d2e365f747fa4ff491c276f23527f3718c6f3ba9e0a"
-metafile = true
-
-[[files]]
-file = "mods/create-fast-schematic-cannon.pw.toml"
-hash = "cdac9d70458d9a413dfb8f91f3e51ec5608fef9eba1ae16b72bd4a8d28b67d1e"
 metafile = true
 
 [[files]]
