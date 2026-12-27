@@ -16,6 +16,11 @@
 - Машина без владельца (поставлена командой `setblock`, а не игроком) не видит ни одного рецепта basin. В тестах ставь машины от имени игрока.
 - Лаборатория принимает только `researchd:research_pack` с компонентом цвета, а не свои предметы. Поэтому science packs — это он, а наша 3D-модель выбирается по цвету (`research_pack_models.js`).
 
+## Numismatics (1.1.0)
+
+- **Salepoint роняет выделенный сервер**, как только ему задана цель: сервер строит подсказку клиентским кодом (`SalepointBlockEntity.createTooltip`, `net.minecraft.client.Minecraft`). Блок остается в мире, поэтому сервер падает снова при каждой загрузке чанка. В одиночной игре этого не видно. Salepoint выключен в `kubejs/startup_scripts/design_rules.js`.
+- `Numismatics.BANK.getAccount(...)` из KubeJS нужно вызывать с полной подписью метода, иначе Rhino не может выбрать между двумя вариантами.
+
 ## Offline mode
 
 - В offline mode сервер знает игроков по offline UUID, а клиенты используют свой Mojang UUID. FTB Teams пишет "Local player id … was not found" при каждом входе, и совместимость FTB × Xaero отключается. Любой мод для команд проверяй в offline mode до того, как брать его.

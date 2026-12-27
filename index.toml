@@ -9,6 +9,10 @@ file = "config/fml.toml"
 hash = "7954dd01ad42e110c9b881db58a99495824ef937ffe559d36d7337629dcc993a"
 
 [[files]]
+file = "config/numismatics-server.toml"
+hash = "1aa9b3aea014d765c49c6086434e2e2c07d3cca09098db9fbeee4626d9c150c5"
+
+[[files]]
 file = "config/researchd-client.toml"
 hash = "5ce93cd3cea5245280406ec722f5b49f95ad6d277a9015ba1ad387386d64ac62"
 
@@ -58,11 +62,11 @@ hash = "e935d252da1b7db08926391faf56724e3775532aae91a4cd811facaa1490e70d"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/lang/en_us.json"
-hash = "79f2b1a80746584c9cf4a11cae070109fc98f4e32c43590812fd3ac0af21b500"
+hash = "b2907fd42102ee5d391ece45b7c4ef241d5b534c3af77a3a6b2af9ca79db3669"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/lang/ru_ru.json"
-hash = "8d5cbe5241beff13050df5653ac8b67a0a12d577138dd9b70cc5f0bb17f33a45"
+hash = "ffa122bb1eaad82b72db9a59b1fecaf372779075927a23944470515d37dd5c93"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/black_science.json"
@@ -581,8 +585,12 @@ file = "kubejs/data/tfmg/worldgen/placed_feature/sulfur.json"
 hash = "6ca6f1dc06c4af578d1d87a05b877ce50e94629312ed2cd60b8fa4a701b31186"
 
 [[files]]
+file = "kubejs/server_scripts/allowance.js"
+hash = "45501cb52048c10862f2abdbcd8b324f50acc7e43d5ab22169dd14329299f5b4"
+
+[[files]]
 file = "kubejs/server_scripts/claim_shops.js"
-hash = "ce639fc03e0bd69803041eef6be15a97272f4296a1861299a3c941d33309a93c"
+hash = "124a954b84907c366d1b81643d46ff684c4470d8ffcea6b61cfb56fd4fd60dbe"
 
 [[files]]
 file = "kubejs/server_scripts/design_rules.js"
@@ -618,7 +626,7 @@ hash = "a9ffe33390c4a1a2b97588e52d1d988d7fac6602bf26a8717b9301a086d29e4d"
 
 [[files]]
 file = "kubejs/server_scripts/research_recipes.js"
-hash = "23ba36e979f89a9b5236461833e7297d17124b06be4420a40469d610635a61ca"
+hash = "4239e208decbfdd42dcc51332a2d3cc8a9f4c9ec1b707e463ce64269ac206054"
 
 [[files]]
 file = "kubejs/server_scripts/research_team_sync.js"
@@ -646,7 +654,7 @@ hash = "f7aedb20cd587576190a2ab2b7e51e5c519fdd23cf9f89582dfff45d7d44ba6d"
 
 [[files]]
 file = "kubejs/startup_scripts/design_rules.js"
-hash = "734b9933b9fb13d29c4f015268187bcdd6057c8b498c62d345371694af281631"
+hash = "58d7ac99d7464971b43d5b43ef73e09702f89c08a89841e3d4cd7e8a01621971"
 
 [[files]]
 file = "kubejs/startup_scripts/gun_parts.js"
@@ -667,6 +675,10 @@ hash = "70d3dfffd937fa9b61551595f92fedc6a8b4dfedec1f759fb2d80cb3056e3fc4"
 [[files]]
 file = "kubejs/startup_scripts/science_packs.js"
 hash = "d13073b82438d23f4662b63b73ddeb9868c78af1a15e441f71eff56f2c434753"
+
+[[files]]
+file = "kubejs/startup_scripts/shop_keepers.js"
+hash = "946727207544c0bbf842e5091ce27b19af79ac3cbb18d59a39dd006921b28405"
 
 [[files]]
 file = "mods/alternate-current.pw.toml"
