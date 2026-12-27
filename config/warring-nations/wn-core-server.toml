@@ -76,7 +76,7 @@
 	#Require the founder to already have a linked Discord account (see wn-discord's /account link) before founding a nation. Only has an effect while wn-discord is installed and connected -- a server without it sees no behavior change regardless of this value, since nothing exists to check the link against. Default true (assumes wn-discord is the common case).
 	requireLinkedAccountForNationCreation = false
 	#Require staff to approve a nation's custom-painted banner (/wn admin banner approve <nation>) before it replaces the current one
-	requireBannerApproval = true
+	requireBannerApproval = false
 	#Strip FTB Teams' and FTB Chunks' own top-level commands (/ftbteams, /ftbteams_add_fake_player, /ftbchunks, /create_gui, /chunks) once they finish registering, since those mods' own commands let a player found a team or claim/unclaim land straight through them, bypassing every WN gate (requireNationApproval, requireLinkedAccountForNationCreation, claim protection). Safe to enable: WN's own FTB integration talks to FTB Teams'/FTB Chunks' Java API directly, never through their commands. Does not touch either mod's other commands (e.g. FTB Chunks' waypoint/loaded-chunk commands) or GUI screens. Default false (opt in deliberately).
 	suppressFtbCommands = true
 	#Grace window, in ticks, during which a nation with no member online anywhere is immune to every composable war engine's capture progress. Measured from the last member's most recent login/logout. 0 disables offline raid protection.
