@@ -329,11 +329,6 @@ hash = "92aade8321c4ae83cc443d2e365f747fa4ff491c276f23527f3718c6f3ba9e0a"
 metafile = true
 
 [[files]]
-file = "mods/create-fast-schematic-cannon.pw.toml"
-hash = "cdac9d70458d9a413dfb8f91f3e51ec5608fef9eba1ae16b72bd4a8d28b67d1e"
-metafile = true
-
-[[files]]
 file = "mods/create-immersive-tacz-integration.pw.toml"
 hash = "26aebdd87fd2910de161de5837469e81ea775f3fcf6fed1440a0ff927a25dd76"
 metafile = true

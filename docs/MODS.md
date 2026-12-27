@@ -151,7 +151,7 @@
 | Paddle Wheels | 0.4 | progression | Гребные колеса |  | `позже` |
 | Create Treadmill | 0.4 | progression | Беговая дорожка |  | `нет` |
 | Create Quality of Life | 0.4 | quality | Удобства для Create | `D3` (shadow steel) | `позже` |
-| Create Fast Schematic Cannon | 0.4 | quality | Быстрая пушка схем |  | `берем` |
+| Create Fast Schematic Cannon | 0.4 | quality | Быстрая пушка схем | Пушка работает с обычной скоростью Create, поэтому мод не нужен (решение Nikita) | `нет` |
 | Schematic Checker, Blueprinted | 0.4 | quality | Схемы |  | `позже` |
 | Mech Trowel, Olaf's Relative Blocks | 0.4 | quality | Стройка | `D3` (шаблоны) | `позже` |
 | Create Factory Controller | 0.4 | progression | Один экран для всех factory gauge |  | `берем` |
