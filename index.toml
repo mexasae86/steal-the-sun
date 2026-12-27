@@ -453,6 +453,10 @@ file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/rich_zinc.json"
 hash = "21171a6a50ad60de19f8a1543145a2e47bedc0c7934fd414bbe870df5cf67adb"
 
 [[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/river_kelp.json"
+hash = "6af45dc6fe3b9aae889ee748b165bc41f783a7982ffe845d1b5ed9ccdc50eed0"
+
+[[files]]
 file = "kubejs/data/steal-the-sun/recipe/drilling/lead.json"
 hash = "d6b11b484f01b3ecc32b2160b3844a62e21097c79ace217bbeda33269cc0e997"
 
@@ -543,6 +547,10 @@ hash = "42231f212d421fa730e04130354be20552af00ef2c4a9bc5559c4d18d42f56e5"
 [[files]]
 file = "kubejs/data/steal-the-sun/worldgen/placed_feature/rich_zinc.json"
 hash = "67c3f99b64bdfc0c823991645485b0638ea0167218839ed3f231f3b7ec80fd8b"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/placed_feature/river_kelp.json"
+hash = "50f568cbfbc8e1ab91681bef5195ebab6ac3e6f964b9bcb121c39a73dd33b712"
 
 [[files]]
 file = "kubejs/data/tfmg/neoforge/biome_modifier/galena.json"

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:river",
+  "features": "steal-the-sun:river_kelp",
+  "step": "vegetal_decoration"
+}
