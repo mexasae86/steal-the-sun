@@ -62,11 +62,11 @@ hash = "e935d252da1b7db08926391faf56724e3775532aae91a4cd811facaa1490e70d"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/lang/en_us.json"
-hash = "b2907fd42102ee5d391ece45b7c4ef241d5b534c3af77a3a6b2af9ca79db3669"
+hash = "79f2b1a80746584c9cf4a11cae070109fc98f4e32c43590812fd3ac0af21b500"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/lang/ru_ru.json"
-hash = "ffa122bb1eaad82b72db9a59b1fecaf372779075927a23944470515d37dd5c93"
+hash = "8d5cbe5241beff13050df5653ac8b67a0a12d577138dd9b70cc5f0bb17f33a45"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/black_science.json"
@@ -590,7 +590,7 @@ hash = "45501cb52048c10862f2abdbcd8b324f50acc7e43d5ab22169dd14329299f5b4"
 
 [[files]]
 file = "kubejs/server_scripts/claim_shops.js"
-hash = "124a954b84907c366d1b81643d46ff684c4470d8ffcea6b61cfb56fd4fd60dbe"
+hash = "2f988076f8cf8aef4fc0de00b47556e88d68c53866d2fbb923e8c5c8ee50da4d"
 
 [[files]]
 file = "kubejs/server_scripts/design_rules.js"
@@ -626,7 +626,7 @@ hash = "a9ffe33390c4a1a2b97588e52d1d988d7fac6602bf26a8717b9301a086d29e4d"
 
 [[files]]
 file = "kubejs/server_scripts/research_recipes.js"
-hash = "4239e208decbfdd42dcc51332a2d3cc8a9f4c9ec1b707e463ce64269ac206054"
+hash = "23ba36e979f89a9b5236461833e7297d17124b06be4420a40469d610635a61ca"
 
 [[files]]
 file = "kubejs/server_scripts/research_team_sync.js"
@@ -654,7 +654,7 @@ hash = "f7aedb20cd587576190a2ab2b7e51e5c519fdd23cf9f89582dfff45d7d44ba6d"
 
 [[files]]
 file = "kubejs/startup_scripts/design_rules.js"
-hash = "58d7ac99d7464971b43d5b43ef73e09702f89c08a89841e3d4cd7e8a01621971"
+hash = "734b9933b9fb13d29c4f015268187bcdd6057c8b498c62d345371694af281631"
 
 [[files]]
 file = "kubejs/startup_scripts/gun_parts.js"
@@ -1114,6 +1114,10 @@ metafile = true
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
+
+[[files]]
+file = "mods/sts_numismatics_fix-1.0.0.jar"
+hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
 
 [[files]]
 file = "mods/sts_researchd_sync-1.2.0.jar"

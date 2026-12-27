@@ -88,7 +88,7 @@
 | **Railway** | рельсы, станция, детали поезда (Create, Create Train Parts, Steam 'n' Rails) | Logistics 2, Steel processing |
 | **Rail signals** | расписание, сигналы, навигация | Railway |
 | **Logistics network 1** | пакеты Create 6: packager, stock link, **stock ticker**, postbox, frogport; display link | Logistics 2 |
-| **Trade** | Numismatics: Vendor, Depositor, Bank Terminal; Salepoint пока выключен (`docs/ECONOMY.md`) | Automation 2 (Salepoint — еще Fluid handling, магазины Table Cloth — Logistics network 1) |
+| **Trade** | Numismatics: Vendor, Depositor, Bank Terminal, Salepoint (`docs/ECONOMY.md`) | Automation 2 (Salepoint — еще Fluid handling, магазины Table Cloth — Logistics network 1) |
 | **Storage 2** | тиры Sophisticated Storage, controller, медные и железные сундуки (**без shulker boxes**, пока End закрыт) | Storage 1, Logistic science pack |
 | **Toolbelt** | апгрейды Sophisticated Backpacks | Storage 1, Logistic science pack |
 | **Agriculture** | tree fertilizer, Create Integrated Farming (сеть, насест, vacuum harvester) — **без Create Buzzy Beez** | Automation 2 |

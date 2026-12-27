@@ -883,6 +883,7 @@ var stsResearchRecipes = {
     'numismatics:crafting/red_authorized_card',
     'numismatics:crafting/red_card',
     'numismatics:crafting/red_id_card',
+    'numismatics:crafting/salepoint',
     'numismatics:crafting/vendor',
     'numismatics:crafting/white_authorized_card',
     'numismatics:crafting/white_card',
