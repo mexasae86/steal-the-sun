@@ -1186,6 +1186,10 @@ hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
+file = "mods/sts_claim_fire_fix-1.0.0.jar"
+hash = "7f7c077431d25b3105286d5ff15cd4a3f3e0fc5c3b2cb26ccc9722778ab20cea"
+
+[[files]]
 file = "mods/sts_numismatics_fix-1.0.0.jar"
 hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
 
