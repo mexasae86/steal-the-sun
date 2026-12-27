@@ -112,6 +112,7 @@ function countInChunk(server, api, chunk, nationId) {
   let count = 0
   server.playerList.players.forEach(player => {
     if (!player.alive || player.creative || player.spectator) return
+    if (isWaiting(player)) return // ждет респавна (respawn_timer.js): неуязвим, поэтому не защищает и не захватывает
     if (String(player.level.dimension) != chunk.dimension) return
     if (player.blockX >> 4 != chunk.x || player.blockZ >> 4 != chunk.z) return
     const nation = api.nationOf(player.uuid)
