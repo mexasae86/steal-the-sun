@@ -1,0 +1,9 @@
+{
+  "medkit": {
+    "displayName": "Medkit",
+    "description": "Revives a downed player. Used up on each revive.",
+    "itemResourceLocation": "steal-the-sun:medkit",
+    "itemUser": "REVIVER",
+    "countRequired": 1
+  }
+}
