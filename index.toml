@@ -642,7 +642,7 @@ hash = "a9ffe33390c4a1a2b97588e52d1d988d7fac6602bf26a8717b9301a086d29e4d"
 
 [[files]]
 file = "kubejs/server_scripts/research_recipes.js"
-hash = "23ba36e979f89a9b5236461833e7297d17124b06be4420a40469d610635a61ca"
+hash = "ed29305d3ece7f4690f51070b0ff8ea78fe470f5567880f7e1560f7b830caa05"
 
 [[files]]
 file = "kubejs/server_scripts/research_team_sync.js"

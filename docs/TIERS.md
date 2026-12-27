@@ -169,6 +169,7 @@
 | Арматура (rebar), дробление limestone | Concrete | Steel processing | нужны для стали |
 | Верстаки TaCZ | нет | после Alpha 1 | оружие и патроны делает Create (`docs/COMBAT.md`), верстак понадобится для обвесов |
 | Переключатели и намотка TFMG | нет | после Alpha 1 | |
+| Empty Blaze Burner, Blaze Cake | нет | после Alpha 1 | блейзов в Alpha 1 нет, греет Basic Burner |
 
 Лишние стрелки по той же причине: Steel processing требует Automation 2; Mining drills — Logistics 2; Kinetic energy 2 — Resource gathering; Electric energy 1 — Automation 2 и Resource gathering; Logistics network 1 — Storage 1.
 
@@ -178,6 +179,25 @@
 - Декор (палитры, бетонные блоки) отдельно не закрыт: его закрывают материалы. Рюкзаки можно найти в сундуках до Toolbelt.
 
 **Leak audit:** по данным рецептов у каждого исследования есть все нужное из открытого до него, и ни одна машина или деталь не делается раньше своего исследования. Раньше срока можно получить только сырье и переработку в него.
+
+**Прохождение по порядку:** все 32 исследования Alpha 1 пройдены на сервере подряд, с настоящими пакетами в Research Lab. До исследования его рецепты закрыты, после него открыты, пакетов уходит столько, сколько в таблице стоимости. Застрять негде: на пакеты, триггеры и саму лабораторию всегда хватает того, что уже открыто.
+
+Некоторым предметам нужна еще и другая ветка. На дерево это не влияет:
+
+| Предмет | Открывает | Еще нужно |
+| --- | --- | --- |
+| Лампы Create Metallurgy, расплавленный вольфрам | Advanced material processing | Electric energy 1 |
+| Conductor caps, narrow и wide track | Rail signals, Railway | Resource gathering (mechanical saw) |
+| Locometal flywheel | Railway | Kinetic energy 2 |
+| Monorail track | Railway | Kinetic energy 1 |
+| Vacuum harvester | Agriculture | Resource gathering |
+| Redstone programmer | Kinetic energy 2 | Circuit network |
+| Friction heater | Kinetic energy 2 | Electric energy 1 |
+| Generator clutch | Electric energy 1 | Kinetic energy 1 |
+| Portable Bank Terminal | Trade | Circuit network |
+| Bank meter | Logistics network 1 | Trade |
+
+Netherrack, blackstone и soul sand в Alpha 1 можно найти только в структурах, поэтому millstone и crushing wheel из них, haunting и smoking catalyst, haunted bell и cinder flour block — редкость.
 
 ## Открытые вопросы
 
