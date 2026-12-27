@@ -11,8 +11,8 @@
   "name": "{\"translate\":\"item.createmetallurgy.raw_tungsten\"}",
   "placement": {
     "salt": 900144758,
-    "separation": 16,
-    "spacing": 56
+    "separation": 8,
+    "spacing": 32
   },
   "priority": 0
 }

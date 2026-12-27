@@ -326,7 +326,7 @@ hash = "59e51cbff0d05611890bf678d437482dd2515954da4859415f1fd2257abfe200"
 
 [[files]]
 file = "kubejs/data/createoreexcavation/recipe/ore_vein_type/quartz.json"
-hash = "72e7a1f761b29e73b4b5ae28bbc1b9e0e31accf73d1e4878cf7034a71c9f3b5d"
+hash = "fa21fef77977ed0504af2d05809377338c4662a74a4b32dc22094c5156c9c321"
 
 [[files]]
 file = "kubejs/data/createoreexcavation/recipe/ore_vein_type/redstone.json"
@@ -482,7 +482,7 @@ hash = "b2c10ec7c0446a055e2b3c91f059c16dc26fc320e07d9c7b3996939e84ce3bd0"
 
 [[files]]
 file = "kubejs/data/steal-the-sun/recipe/ore_vein_type/tungsten.json"
-hash = "faea58facc755448477449127115e49e034f1a5464c4a4539e66f0f829e74d46"
+hash = "a256babe228c82349eff2a502da5cdbaaaaa72a6c39924f452c1d0af74886107"
 
 [[files]]
 file = "kubejs/data/steal-the-sun/tags/worldgen/biome/region/badlands.json"

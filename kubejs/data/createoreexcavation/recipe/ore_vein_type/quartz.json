@@ -11,8 +11,8 @@
   "name": "{\"translate\":\"item.minecraft.quartz\"}",
   "placement": {
     "salt": 1434658661,
-    "separation": 16,
-    "spacing": 56
+    "separation": 8,
+    "spacing": 32
   },
   "priority": 0
 }
