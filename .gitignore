@@ -24,7 +24,7 @@ usernamecache.json
 
 # Map and local data
 journeymap/
-xaero/
+/xaero/
 local/
 
 # Exported builds

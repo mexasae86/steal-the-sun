@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/createfastschematiccannon-common.toml"
+hash = "8671f2ea3c338f518101ecfb993dbc7989d3b8fec843b875b22446d12b9d0fa5"
+
+[[files]]
 file = "config/createimmersivetacz-client.toml"
 hash = "e3800962f91e80dddef2f7e541d22bce1bca936ecce8389481fd7cb145fcf7a4"
 
@@ -9,8 +13,16 @@ file = "config/fml.toml"
 hash = "7954dd01ad42e110c9b881db58a99495824ef937ffe559d36d7337629dcc993a"
 
 [[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "643a218b73dcca0c35214dd1898edbee43d4b4f7620a9ffc7b6a0d2c7758f7d7"
+
+[[files]]
 file = "config/numismatics-server.toml"
 hash = "1aa9b3aea014d765c49c6086434e2e2c07d3cca09098db9fbeee4626d9c150c5"
+
+[[files]]
+file = "config/railways-server.toml"
+hash = "474f1c91e471843f7017b3d70c5fa1a5c1b3105477880af44abf01234deee2cc"
 
 [[files]]
 file = "config/researchd-client.toml"
@@ -33,12 +45,24 @@ file = "config/reviveme/reviveme-items.json"
 hash = "269dae50ea0be56418c50d51259910d64bfb3145c14c6f1d51b9e4c27e66d19d"
 
 [[files]]
+file = "config/tacz-common.toml"
+hash = "cd287d880f541a790b433bb5fc18dbb411c97f5aa3bc9cecd04ff72cc2164ea9"
+
+[[files]]
 file = "config/warring-nations/wn-core-server.toml"
-hash = "f8ad57e4db01abf295cc599220fdf273fbaa70cb5fd1514222b74eaefd5d72cb"
+hash = "e626e6713908d11335725c3dd9bbe56d2368cbbdc40ffa5b2d5c1054e3bc2140"
 
 [[files]]
 file = "config/warringnations/war_types/chunk_capture.json"
 hash = "ae8871f65a6f88910da87d5ff5c0fc9e4eb5009bd5e8397dcf1a96ea5399f7de"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "371e33fe00300910089d57cbfdb82687497150bbb89292c1ed0132ed8f3200fe"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/entity_radar_categories/default.cfg.json"
+hash = "6fac52c5214014cc03ce5a984dc0da17804899b658f65bc22931e91ed5d017a6"
 
 [[files]]
 file = "kubejs/assets/createmetallurgy/textures/block/wolframite_ore.png"
@@ -618,11 +642,15 @@ hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
 [[files]]
 file = "kubejs/server_scripts/gun_balance.js"
-hash = "248627b615c9d2b96a07fb9c856263a87ba1bf3d22c691650505712fa76a7f94"
+hash = "414f753ae2b15aa58796ee7426a6ebfd38debd3c51e648c3a6f74f3c1df5b440"
 
 [[files]]
 file = "kubejs/server_scripts/gun_recipes.js"
 hash = "4947e271829ea9593ca3d24e32efe4da989f3f691d8004a6ad6c1f9a42e7b37c"
+
+[[files]]
+file = "kubejs/server_scripts/gun_rules.js"
+hash = "e3178059805d2a4cda949ff1fabc0d47cd8b8b8f6efe2ab8caafdd505660b84d"
 
 [[files]]
 file = "kubejs/server_scripts/midgard_wood.js"
@@ -659,6 +687,10 @@ hash = "6fd554679f1fad4690257d70ec7922b31830baa977888ab90f6a475e4a0aaed6"
 [[files]]
 file = "kubejs/server_scripts/science_pack_recipes.js"
 hash = "a747fb70590de7073393a5a62f9492cc7341bb231e2a81091a19e15d4f3a0b22"
+
+[[files]]
+file = "kubejs/server_scripts/server_rules.js"
+hash = "03cff03e68ce229a99e5cf3db51d085d26ff88823afc2e6343f1728810f0f44f"
 
 [[files]]
 file = "kubejs/server_scripts/unify_materials.js"

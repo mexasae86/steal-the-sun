@@ -26,5 +26,6 @@
 - Как настроить Prism Launcher для тестирования пака: [CONTRIBUTING.md](CONTRIBUTING.md).
 - Как мы работаем (доска, ветки, PR, деплой): [CLAUDE.md](CLAUDE.md) и [docs/PLAN.md](docs/PLAN.md).
 - Что строим в Alpha 1: дерево исследований [docs/TIERS.md](docs/TIERS.md), бой [docs/COMBAT.md](docs/COMBAT.md), экономика [docs/ECONOMY.md](docs/ECONOMY.md), фракции и война [docs/FACTIONS.md](docs/FACTIONS.md), список модов [docs/MODS.md](docs/MODS.md).
+- Какие настройки модов мы выбрали и где их менять: [docs/CONFIGS.md](docs/CONFIGS.md).
 - Чему мы научились с 0.1 по 0.4, чтобы не повторять ошибок: [docs/PITFALLS.md](docs/PITFALLS.md).
 - Старые наработки, которые стоит переиспользовать: [docs/REUSE.md](docs/REUSE.md).
