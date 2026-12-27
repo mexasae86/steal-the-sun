@@ -51,7 +51,7 @@ ResearchdEvents.registerResearches(event => {
     ['electronics', 'create:electron_tube', ['automation'], ['red'], 20, 200],
     ['resource_gathering', 'create:mechanical_drill', ['automation'], ['red'], 25, 200],
     ['storage_1', 'sophisticatedstorage:chest', ['logistics'], ['red'], 30, 200],
-    ['firearms_1', 'tacz:gun_smith_table', ['automation'], ['red'], 40, 200],
+    ['firearms_1', 'steal-the-sun:pistol_frame', ['automation'], ['red'], 40, 200],
     ['logistic_science_pack', 'green', ['logistics', 'electronics'], ['red'], 75, 200],
     // Green
     ['fluid_handling', 'create:fluid_pipe', ['logistic_science_pack'], ['red', 'green'], 50, 400],

@@ -40,6 +40,28 @@
 - **Броня** — только ванильная.
 - Тиры оружия позже переработаем.
 
+## Как делается оружие (построено в #101)
+
+Рецепты — в `kubejs/server_scripts/gun_recipes.js`, детали — в `kubejs/startup_scripts/gun_parts.js`. Верстак TaCZ (Gun Smith Table) оружие и патроны Firearms I–II больше не делает: рецепты верстака убраны, а сам он открывается после Alpha 1, вместе с обвесами.
+
+| | Firearms I (red) | Firearms II (green) |
+| --- | --- | --- |
+| Детали | Mechanical press над basin: ствол, спуск, рамка пистолета, деревянный приклад | Sequenced assembly (deployer, press, spout): нарезной ствол, затвор, light receiver, газоотводный механизм для AK |
+| Оружие | Mechanical press над basin | Mechanical crafter, у каждого оружия своя форма |
+| Патроны | Press и basin, гильза из меди | Press и basin, гильза из латуни |
+
+Firearms I не использует mechanical crafter и deployer, потому что по `docs/TIERS.md` они открываются только на green.
+
+**Состав тиров.** Как в 0.4, только дефолтный пак TaCZ:
+
+- **Firearms I (12):** b93r, cz75, glock_17, hk_mk23, m1911, m9a4, p320, taurus943, tec_9; db_long, db_short; springfield1873. Патроны: 9mm, .22 WMR, .45 ACP, .45-70, 12g.
+- **Firearms II (19):** магнумы deagle, deagle_golden, lonetrail, rhino357, taurus500, timeless50; SMG hk_mp5a5, hk_mp7a1, p90, ump45, uzi, vector45; дробовики m870, m1014, m1897; винтовки kar98, m700, m1866; ak47. Патроны: .357, .50 AE, .500, 4.6x30, 5.7x28, 7.62x39, .30-06, 7.92x57.
+- m1014 — самозарядный, но в 0.4 он стоял среди помповых, поэтому остается в Firearms II.
+
+**Как собрать автоматическую линию.** Поставь в basin фильтр на результат (любое оружие, любой патрон TaCZ или нужную деталь). Без фильтра press успеет сжать четыре листа в декоративный sheet metal из Create Deco, пока едут остальные ингредиенты. Одно оружие от другого фильтр не отличает, поэтому у каждого рецепта есть своя добавка, например cogwheel у taurus943.
+
+Числа деталей и патронов взяты от рецептов TaCZ и временные: подбираем на плейтестах.
+
 ## Смерть, downed и респавн
 
 - **Downed и revive:** мод выбирает spike на сервере (Revive Me! или Second Wind!, см. `docs/MODS.md`). Нативных библиотек быть не должно (D9). Revive Me! на облачном сервере работает; чтобы упавшего можно было добить, нужна настройка `Damage_Source_Whitelist`. Second Wind! еще не проверяли.

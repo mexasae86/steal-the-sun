@@ -141,6 +141,42 @@ file = "kubejs/assets/steal-the-sun/textures/block/deepslate_wolframite_ore.png"
 hash = "f893dfd84a230ef3be046c12288b8bc67fa7f63df3fdca507e13bc1c8b6944f4"
 
 [[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/bolt_assembly.png"
+hash = "2b1692f1b82d417a2d57aaf22a52fef4c1cb3015882f202a3b1a5c3afd43655d"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/gas_operated_action.png"
+hash = "4fafbe0e52b9cb304ed698dbb53526bb8e8202b858bb1779001d222ab5cb4549"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/incomplete_bolt_assembly.png"
+hash = "dc86b9e4bf71b174e4e8fc523c7f672eece617737db33b89de438be42a4ee5c4"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/incomplete_gas_operated_action.png"
+hash = "cb3741c58754d26bb7375165dd1cdd4887b228e32706671f26bff623398ecd1b"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/incomplete_light_receiver.png"
+hash = "ff0dc5846955ca2bda70c45e8701dd1d8054793bed2229c0e40117ee6c8c5152"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/incomplete_rifled_barrel.png"
+hash = "81896e1f11453713fcadb0cb322472829085712be3fc09142895d7d9ba047448"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/light_receiver.png"
+hash = "54630116fa62799bf70be5fef3cbc917137d2f304bb923c08a640f7e9a38cb48"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/pistol_frame.png"
+hash = "9e6c4113dab118fe2985c8334a93caf86051876fe75cb7c679fbbb01e627105a"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/rifled_barrel.png"
+hash = "2b50602362f5d368864c3f7b4321e1395ed233df328dd0139ae3bd5e8a15ba46"
+
+[[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/science_pack/dark_top.png"
 hash = "d5ff22b75243232e01487f068124db2bc9b4b4eb2bd9696f465ecacf8c0ea7f3"
 
@@ -227,6 +263,10 @@ hash = "4f62b227b326b3802ba6052a7b45a9d0c6e7caf3168b49e0dadc1d40b5b0a9be"
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_yellow.png"
 hash = "36eabcbc6d66d388dc1b300fb64439db4c4483797d88f60890adf9e48efcb20a"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/wooden_stock.png"
+hash = "46cbe08457b16b3ce9c9e243efa8363c2de93eb63ee3b54df8fbc7b1c691c921"
 
 [[files]]
 file = "kubejs/client_scripts/design_rules.js"
@@ -553,6 +593,10 @@ file = "kubejs/server_scripts/fix_tags.js"
 hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
 [[files]]
+file = "kubejs/server_scripts/gun_recipes.js"
+hash = "4947e271829ea9593ca3d24e32efe4da989f3f691d8004a6ad6c1f9a42e7b37c"
+
+[[files]]
 file = "kubejs/server_scripts/midgard_wood.js"
 hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
 
@@ -565,8 +609,12 @@ file = "kubejs/server_scripts/recipe_fixes.js"
 hash = "fd7cb98d9583bc9f5638c5007cbdba31027f3306947c79779725071db6f5a28d"
 
 [[files]]
+file = "kubejs/server_scripts/research_machine_cache.js"
+hash = "a9ffe33390c4a1a2b97588e52d1d988d7fac6602bf26a8717b9301a086d29e4d"
+
+[[files]]
 file = "kubejs/server_scripts/research_recipes.js"
-hash = "b199ea09856772a3bf2c14c6957c2b0601f9078e511a67dc381774fab0cbebb5"
+hash = "23ba36e979f89a9b5236461833e7297d17124b06be4420a40469d610635a61ca"
 
 [[files]]
 file = "kubejs/server_scripts/research_team_sync.js"
@@ -574,7 +622,7 @@ hash = "c085c232a5266015883de294a0e99b9abda670a982914e3750033b7efd2875f4"
 
 [[files]]
 file = "kubejs/server_scripts/research_tree.js"
-hash = "f9d32b23143eab1aed40ac436be2a4c271cdda4b44af446daef4626ff2e21624"
+hash = "a3f0917a709a66db0cb8a57e31a4f145748d00ab87f9be700d28f0be06872d2b"
 
 [[files]]
 file = "kubejs/server_scripts/science_pack_placeholders.js"
@@ -595,6 +643,10 @@ hash = "f7aedb20cd587576190a2ab2b7e51e5c519fdd23cf9f89582dfff45d7d44ba6d"
 [[files]]
 file = "kubejs/startup_scripts/design_rules.js"
 hash = "734b9933b9fb13d29c4f015268187bcdd6057c8b498c62d345371694af281631"
+
+[[files]]
+file = "kubejs/startup_scripts/gun_parts.js"
+hash = "a99813491b371ebf85c32deae27444a66828734ac966278eb654338f97c1df59"
 
 [[files]]
 file = "kubejs/startup_scripts/materials.js"
