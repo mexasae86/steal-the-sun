@@ -21,6 +21,14 @@ file = "config/researchd-server.toml"
 hash = "6532ce0e09bfe10ebd4edaa488ff3d8c2dc6ca0cf2a77484c96bb7a5ddba57ad"
 
 [[files]]
+file = "config/warring-nations/wn-core-server.toml"
+hash = "f8ad57e4db01abf295cc599220fdf273fbaa70cb5fd1514222b74eaefd5d72cb"
+
+[[files]]
+file = "config/warringnations/war_types/chunk_capture.json"
+hash = "ae8871f65a6f88910da87d5ff5c0fc9e4eb5009bd5e8397dcf1a96ea5399f7de"
+
+[[files]]
 file = "kubejs/assets/createmetallurgy/textures/block/wolframite_ore.png"
 hash = "cdaf5a6dbd44915e32ef783e2ceb97fda2ae9cac3f84fb4f96be48aeedfa8890"
 
@@ -547,6 +555,10 @@ hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 [[files]]
 file = "kubejs/server_scripts/midgard_wood.js"
 hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
+
+[[files]]
+file = "kubejs/server_scripts/nation_rules.js"
+hash = "394536cd56c04026c6684206faaefc8b3ddaec84bf7be0e0af53125c64a3bfdc"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
