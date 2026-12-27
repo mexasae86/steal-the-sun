@@ -11,7 +11,6 @@
 | Сон | Ночь пропускается, если спит половина игроков | там же |
 | Creeper | Ранит, но не ломает блоки нигде. Остальные мобы работают как обычно | там же |
 | Огонь | Не переходит через границу привата | `config/ftbchunks-world.snbt`, `fire_spread_protection`, и наш мод `sts_claim_fire_fix` (`docs/LOCAL-PATCHES.md`) |
-| Schematicannon | Обычная скорость Create, без ускорения в 20 раз | `config/createfastschematiccannon-common.toml`, `EnableCannonSpeedUp` |
 | Поезда | Без топлива еле ползут: скорость и разгон в 20 раз меньше | `config/railways-server.toml`, `realisticTrains` |
 | Выстрелы | Слышно на 256 блоков, с глушителем на 39–46, как раньше | `config/tacz-common.toml`, `DefaultGunFireSoundDistance`; глушители в `kubejs/server_scripts/gun_balance.js` |
 | Баннер нации | Админ его не одобряет | `config/warring-nations/wn-core-server.toml`, `requireBannerApproval` |
@@ -30,6 +29,7 @@
 | Нефть (TFMG) заканчивается, хотя рудные жилы бесконечные | Оставляем |
 | Сколько буров можно поставить на одну жилу | Без лимита |
 | Карта пещер на миникарте | Оставляем |
+| Schematicannon строит со скоростью Create, мод для ускорения убран | Оставляем |
 | Toolbox (10 блоков) и магнит рюкзака (3 и 5 блоков) | Разрешены. Это исключение из правила 8 |
 
 ## Как проверить
