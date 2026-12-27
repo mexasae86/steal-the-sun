@@ -17,6 +17,8 @@ global.DESIGN_RULES = {
     'sophisticatedcore:ender_linker',
     'sophisticatedstorage:storage_link',
     // Подключает сундук к controller на расстоянии, без соединения
-    'sophisticatedstorage:storage_tool'
+    'sophisticatedstorage:storage_tool',
+    // Не про правило 8: настроенный Salepoint роняет выделенный сервер (Numismatics 1.1.0, docs/PITFALLS.md)
+    'numismatics:salepoint'
   ]
 }
