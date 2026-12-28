@@ -73,8 +73,52 @@ file = "kubejs/assets/minecraft/lang/ru_ru.json"
 hash = "ed2ce3d7938733ccbbf339e9a2d4a8408e240c5522013552225332bd9f089de0"
 
 [[files]]
+file = "kubejs/assets/minecraft/texts/splashes.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
 file = "kubejs/assets/minecraft/textures/block/nether_quartz_ore.png"
 hash = "720d27b9558d1e0d13c14b23e733f06d724bbab57874a8bce417c58e25d2b1d9"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_0.png"
+hash = "b9763189b97a177c84b4034eea62d38c2ee876af34e5dda420506729eb3d2b69"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_1.png"
+hash = "92c172caec50160e0100b89a648abe37bd3934a51b1a7702ee51da8ff8788859"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_2.png"
+hash = "d2d58ccbb09520abfac237f123dedd5c00b1d0bef3c6007de0446b0ad96760cf"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_3.png"
+hash = "a1bc6a65e9e22cf3785626c9cd5f0a715bfb9a68297c2e24074e2f06d34719a8"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_4.png"
+hash = "bbc9f34ed5c2ac06e1871e8381a63733d9fa69966c087e15d147fc00f8405b4b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_5.png"
+hash = "b3fe7959826bdb6c31d6f7e5599b04507ac77da503d9e998bb6362727265680f"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_overlay.png"
+hash = "10b0ca71eb9622370849568c6e1c18355a9d73f82c93dc0c5697ad96d7cfe4b1"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/edition.png"
+hash = "f96135d63dc2692f405a928511cd7d0343114743c706313d482553a3495ab651"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minceraft.png"
+hash = "dde53b4cf911c773848d93d929baea95eb7e15c396ab680bf12b24e2ccbbc772"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png"
+hash = "dde53b4cf911c773848d93d929baea95eb7e15c396ab680bf12b24e2ccbbc772"
 
 [[files]]
 file = "kubejs/assets/researchd/lang/en_us.json"
@@ -171,6 +215,10 @@ hash = "ef55b59a63f1e43dfa63cf82a19b8cf73e13bab3bb1ceee9eb86d435786a5358"
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/block/deepslate_wolframite_ore.png"
 hash = "f893dfd84a230ef3be046c12288b8bc67fa7f63df3fdca507e13bc1c8b6944f4"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/gui/logo.png"
+hash = "8076421df0b89fbcad8e989afe3a5c6a7f8fa4d97287177d35de1076f6507a4d"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/bolt_assembly.png"
@@ -719,6 +767,10 @@ hash = "6337d16fb5f3a7834a038ac352193c69b08be8ee7cc28e984ed0fa9a170173d9"
 [[files]]
 file = "kubejs/startup_scripts/medkit.js"
 hash = "fe154021c6af812719646b7bd06ad76a4d0061f181ee7690f334dbd6d62ca75a"
+
+[[files]]
+file = "kubejs/startup_scripts/menu_logo.js"
+hash = "9d3700a210c7058837cc949d2a44c646b4b40b0a55a3f0a8dc93b35c7ebd5ba2"
 
 [[files]]
 file = "kubejs/startup_scripts/ores.js"

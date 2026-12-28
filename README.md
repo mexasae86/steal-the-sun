@@ -29,3 +29,15 @@
 - Какие настройки модов мы выбрали и где их менять: [docs/CONFIGS.md](docs/CONFIGS.md).
 - Чему мы научились с 0.1 по 0.4, чтобы не повторять ошибок: [docs/PITFALLS.md](docs/PITFALLS.md).
 - Старые наработки, которые стоит переиспользовать: [docs/REUSE.md](docs/REUSE.md).
+
+## Благодарности
+
+Фон главного меню снят в Minecraft. В сцене использованы постройки игроков с [createmod.com](https://createmod.com), перекрашенные под палитру пака:
+
+- паровоз — [Alloy steampunk create train](https://createmod.com/schematics/alloy-steampunk-create-train), Ishouldmake;
+- склад — [Large workshop / warehouse](https://createmod.com/schematics/large-workshop-warehouse-empty), Mattypixel;
+- кран — [Cargo crane B](https://createmod.com/schematics/cargo-crane-b), Sketmen;
+- баржа — [Barge](https://createmod.com/schematics/barge), Cwlty;
+- дома — [Steampunkish house](https://createmod.com/schematics/steampunkish-house), Plasmaneer;
+- мельница — [Casa steampunk v2](https://createmod.com/schematics/casa-steampunk-v2), Anadinn;
+- дальний завод — [Automated steel mill](https://createmod.com/schematics/automated-steel-mill), Wiktorco.
