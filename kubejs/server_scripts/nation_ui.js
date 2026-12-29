@@ -2,13 +2,16 @@
 // Клиент знает от Warring Nations нации, роли, отношения и войны, но не знает столиц, казны, таймеров и наших правил.
 // Раз в секунду каждому игроку уходит JSON, если он изменился. Чужие координаты столицы не отправляем: ее нужно найти.
 const $WnConfig = Java.loadClass('dev.tacyeet.warringnations.config.WnServerConfig')
+const $WarVotes = Java.loadClass('dev.sts.nationui.WarVotes') // наш мод, scripts/sts-nation-ui
+const runningVotes = {}  // id нации -> голосование секунду назад
 const sentToClient = {} // uuid игрока -> последний отправленный JSON
 
 const secondsLeft = end => Math.max(0, Math.ceil((end - Date.now()) / 1000))
 const minutesLeft = end => Math.ceil(secondsLeft(end) / 60)
 
-function uiRules(config) {
+function uiRules(server, config) {
   return {
+    peaceMinutes: peaceMinutesLeft(server),       // peace_time.js
     holdSeconds: NATION_RULES.capitalHoldSeconds, // NATION_RULES: nation_rules.js
     truceHours: NATION_RULES.truceNoticeHours,
     pauseHours: NATION_RULES.warPauseHours,
@@ -75,6 +78,50 @@ function uiForceLoaded(server, ownId) {
   return count
 }
 
+// Голосование нации за войну. Мод хранит его в памяти и никому, кроме голосующего, о нем не говорит
+function uiVote(server, config, api, nation) {
+  const vote = $WarVotes.current(api, nation.id(), server.tickCount)
+  if (vote == null) return undefined
+  const votes = {}
+  vote.yesVoters().forEach(id => votes[String(id)] = true)
+  vote.noVoters().forEach(id => votes[String(id)] = false)
+  const yes = vote.yesVoters().size()
+  const cast = yes + vote.noVoters().size()
+  const members = nation.memberIds().size()
+  const needed = Math.max(0, Math.ceil(members * config.warVoteQuorumPercent() / 100) - cast)
+  return {
+    target: String(vote.target().value()),
+    votes: votes,
+    yes: yes,
+    no: cast - yes,
+    members: members,
+    needed: needed,
+    left: Math.max(0, Math.ceil((vote.expiresAtTick() - server.tickCount) / 20)),
+    passed: needed == 0 && yes * 100 >= cast * config.warVoteApprovalPercent()
+  }
+}
+
+// Начало, решение и провал голосования: всей нации в чат
+function announceVote(server, api, ownId, vote) {
+  const before = runningVotes[ownId]
+  runningVotes[ownId] = vote
+  const last = vote || before
+  if (!last) return
+  const target = api.nationById(UUID.fromString(last.target))
+  if (!target.isPresent()) return
+  const name = target.get().name()
+  const tell = text => tellNation(server, api, ownId, text) // tellNation: nation_rules.js
+  const started = vote && (!before || before.target != vote.target)
+  if (vote && vote.passed && (started || !before.passed)) {
+    tell(`Your nation voted for a war with ${name}. A leader can declare it in the nation menu.`)
+  } else if (started) {
+    tell(`Your nation is voting on a war with ${name}. Open the nation menu to vote, ${Math.ceil(vote.left / 60)} minutes left.`)
+  } else if (!vote) {
+    const atWar = api.activeWars().stream().anyMatch(war => war.involves(UUID.fromString(ownId)) && war.involves(UUID.fromString(before.target)))
+    if (!atWar) tell(before.passed ? `Nobody declared the war with ${name} in time. A new vote is needed.` : `The vote on a war with ${name} did not pass.`)
+  }
+}
+
 function uiForNation(server, api, state, config, nation) {
   const ownId = String(nation.id())
   const pauses = {}
@@ -91,6 +138,8 @@ function uiForNation(server, api, state, config, nation) {
   const inWar = Object.keys(state.wars).map(id => state.wars[id].capitals[ownId]).find(capital => capital)
   const capital = inWar || capitalOf(server, api, ownId)
   if (capital) capital.name = String(nation.capitalName() || '')
+  const vote = uiVote(server, config, api, nation)
+  announceVote(server, api, ownId, vote)
   const account = $Numismatics.BANK['getAccount(java.util.UUID)'](nation.id()) // $Numismatics: allowance.js
   return {
     capital: capital,
@@ -100,7 +149,8 @@ function uiForNation(server, api, state, config, nation) {
     forceLoaded: uiForceLoaded(server, ownId),
     wars: uiWars(server, api, state, config, ownId),
     pauses: pauses,
-    notices: notices
+    notices: notices,
+    vote: vote
   }
 }
 
@@ -112,7 +162,7 @@ ServerEvents.tick(event => {
   const api = optional.get()
   const state = loadNationState(server)
   const config = $WnConfig.get()
-  const common = { rules: uiRules(config), nations: uiNations(server, api) }
+  const common = { rules: uiRules(server, config), nations: uiNations(server, api) }
   const ready = {} // id нации -> JSON, одинаковый для всех ее игроков
   server.playerList.players.forEach(player => {
     const nation = api.nationOf(player.uuid)

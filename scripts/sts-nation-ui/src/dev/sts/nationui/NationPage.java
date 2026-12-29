@@ -26,8 +26,10 @@ final class NationPage implements NationScreen.Page {
         message(ui, x, bottom - Ui.BUTTON, w);
     }
 
-    /** Самое срочное: просьба другой нации, иначе сообщение дня. */
+    /** Самое срочное: голосование, просьба другой нации, иначе сообщение дня. */
     private int notice(NationScreen screen, Ui ui, int x, int y, int w) {
+        int below = VoteCard.draw(screen, ui, x, y, w);
+        if (below > y) return below;
         List<NationEntry> asking = Nations.others().stream().filter(nation -> Nations.hasRequest(nation.nationId())).toList();
         if (!asking.isEmpty()) {
             ui.box(x, y, w, 36, 0xFF3A2414, Ui.ORANGE);

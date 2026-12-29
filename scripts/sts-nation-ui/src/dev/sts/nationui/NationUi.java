@@ -30,6 +30,10 @@ public final class NationUi {
             if (WarHud.isWarBar(event.getBossEvent().getName().getString())) event.setCanceled(true);
         });
         NeoForge.EVENT_BUS.addListener(ClientChatReceivedEvent.System.class, event -> {
+            if (Nations.voteNoise(event.getMessage().getString())) {
+                event.setCanceled(true);
+                return;
+            }
             if (!event.isOverlay() && Nations.awaitsReply() && Minecraft.getInstance().screen instanceof NationScreen screen) screen.reply(event.getMessage());
         });
         NeoForge.EVENT_BUS.addListener(ClientPlayerNetworkEvent.LoggingOut.class, event -> {

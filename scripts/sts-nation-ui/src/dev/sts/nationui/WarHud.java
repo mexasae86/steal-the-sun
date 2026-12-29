@@ -1,5 +1,6 @@
 package dev.sts.nationui;
 
+import dev.tacyeet.warringnations.nation.NationPermission;
 import dev.tacyeet.warringnations.network.WnClientState.CaptureEntry;
 import dev.tacyeet.warringnations.network.WnClientState.NationEntry;
 import dev.tacyeet.warringnations.network.WnClientState.WarEntry;
@@ -36,7 +37,7 @@ final class WarHud {
         List<WarEntry> wars = Nations.ownWars();
         for (WarEntry war : wars.stream().limit(3).toList()) y = war(war, (g.guiWidth() - W) / 2, y) + 5;
         capture(g, y);
-        request(g);
+        if (!vote(g)) request(g);
     }
 
     static boolean isWarBar(String title) {
@@ -96,6 +97,16 @@ final class WarHud {
         }
     }
 
+    /** Висит, пока игрок не проголосует; у того, кто может объявить войну, и после решения. */
+    private static boolean vote(GuiGraphics g) {
+        ServerData.Vote vote = ServerData.vote(Nations.me());
+        if (vote == null || (vote.passed() ? !Nations.can(NationPermission.DECLARE_WAR) : vote.mine() != null)) return false;
+        NationEntry target = Nations.state().nationById(vote.target()).orElse(null);
+        if (target == null) return false;
+        box(g, target, VoteCard.title(vote, target), (vote.passed() ? "Declare it" : "Vote") + " in the nation menu. " + Ui.clock(vote.left()));
+        return true;
+    }
+
     private static void request(GuiGraphics g) {
         Set<String> now = new HashSet<>();
         for (NationEntry nation : Nations.others()) {
@@ -110,14 +121,16 @@ final class WarHud {
         SEEN.clear();
         SEEN.addAll(now);
         if (notice == null || Util.getMillis() > noticeUntil || !Nations.hasRequest(notice.nationId())) return;
-        String text = DiplomacyPage.requestText(notice);
-        String hint = "Open the nation menu to answer.";
-        int w = Math.min(200, Math.max(UI.font.width(text), UI.font.width(hint)) + 42);
+        box(g, notice, DiplomacyPage.requestText(notice), "Open the nation menu to answer.");
+    }
+
+    private static void box(GuiGraphics g, NationEntry nation, String text, String hint) {
+        int w = Math.min(220, Math.max(UI.font.width(text), UI.font.width(hint)) + 42);
         int x = g.guiWidth() - w - 6;
         int y = g.guiHeight() / 4;
         UI.g.fill(x - 1, y - 1, x + w + 1, y + 37, Ui.OUTLINE);
         UI.box(x, y, w, 36, FILL, Ui.ORANGE);
-        UI.pennant(notice, x + 8, y + 8);
+        UI.pennant(nation, x + 8, y + 8);
         UI.text(text, x + 32, y + 8, w - 38, Ui.INK);
         UI.text(hint, x + 32, y + 20, w - 38, Ui.MUTED);
     }

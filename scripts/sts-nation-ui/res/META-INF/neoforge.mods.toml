@@ -8,7 +8,7 @@ version = "1.0.0"
 displayName = "Steal the Sun: Nation Screens"
 authors = "Steal the Sun"
 description = '''
-Our own nation, war and diplomacy screens for Warring Nations. Reads the client data of Warring Nations and sends its normal commands. Client only.
+Our own nation, war and diplomacy screens for Warring Nations. Reads the client data of Warring Nations and sends its normal commands. On the server it only lets our scripts read war votes.
 '''
 
 [[mixins]]

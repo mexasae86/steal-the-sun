@@ -40,6 +40,18 @@ final class Nations {
         return Util.getMillis() - sentAt < 3000;
     }
 
+    private static long votedAt = Long.MIN_VALUE / 2;
+
+    static void vote(boolean yes) {
+        votedAt = Util.getMillis();
+        WnClientCommand.send("war vote " + (yes ? "yes" : "no")); // итог видно на карточке, ответ в окне не нужен
+    }
+
+    /** После решающего голоса мод сам пробует объявить войну и ругает обычного игрока за нехватку прав. */
+    static boolean voteNoise(String message) {
+        return Util.getMillis() - votedAt < 3000 && message.contains("lacks permission");
+    }
+
     /** Для аргументов из одного слова: мод читает "_" как пробел. */
     static String word(String name) {
         return name.replace(' ', '_');
@@ -139,9 +151,13 @@ final class Nations {
         NationEntry own = own();
         if (own == null) return "You are not in a nation.";
         if (!can(NationPermission.DECLARE_WAR)) return "Your role can't declare wars.";
+        int peace = ServerData.rule("peaceMinutes");
+        if (peace > 0) return "Peace time: " + Ui.duration(peace) + " of server time left. No wars until then.";
         if (warWith(id) != null) return "You are already at war with them.";
         if (allied(id)) return "They are your ally. End the alliance first.";
         if (state().napActive().contains(id)) return "You have a truce. End it first.";
+        ServerData.Vote vote = ServerData.vote(me());
+        if (vote != null && !(vote.passed() && vote.target().equals(id))) return "Your nation is voting on a war now. Wait for the result.";
         int pause = ServerData.pauseMinutes(id);
         if (pause > 0) return "You fought each other recently. Wait " + Ui.duration(pause) + ".";
         int ratio = ServerData.rule("sizeRatio");

@@ -87,6 +87,19 @@ public final class ServerData {
         return new Presence(integer(entry, "members"), integer(entry, "online"), bool(entry, "raidable"));
     }
 
+    /** Голосование своей нации за войну. mine: null, если игрок еще не голосовал. passed: осталось объявить войну. */
+    record Vote(UUID target, int yes, int no, int members, int needed, int left, boolean passed, Boolean mine) {}
+
+    /** null, если голосования нет. */
+    static Vote vote(UUID player) {
+        JsonObject vote = object(data, "vote");
+        if (!vote.has("target")) return null;
+        JsonObject votes = object(vote, "votes");
+        String id = player.toString();
+        return new Vote(UUID.fromString(string(vote, "target")), integer(vote, "yes"), integer(vote, "no"), integer(vote, "members"),
+            integer(vote, "needed"), integer(vote, "left"), bool(vote, "passed"), votes.has(id) ? bool(votes, id) : null);
+    }
+
     /** Сколько минут еще нельзя объявить войну этой нации. */
     static int pauseMinutes(UUID nation) {
         return integer(object(data, "pauses"), nation.toString());

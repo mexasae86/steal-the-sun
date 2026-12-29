@@ -19,6 +19,9 @@ final class WarPage implements NationScreen.Page {
     @Override
     public void draw(NationScreen screen, Ui ui, int x, int y, int w, int h) {
         List<WarEntry> wars = Nations.ownWars();
+        int below = VoteCard.draw(screen, ui, x, y, w);
+        h -= below - y;
+        y = below;
         if (wars.isEmpty()) {
             peace(screen, ui, x, y, w, h);
             return;
@@ -136,7 +139,9 @@ final class WarPage implements NationScreen.Page {
         ui.card(x, y, w, 40);
         Icon.SHIELD.draw(ui.g, x + 10, y + 11, 2, Ui.GREEN);
         ui.text("At peace", x + 38, y + 10, Ui.INK);
-        ui.text("No one can break your blocks or open your chests. Wars start in Diplomacy.", x + 38, y + 23, w - 46, Ui.MUTED);
+        int peace = ServerData.rule("peaceMinutes");
+        ui.text(peace > 0 ? "Peace time: nobody can declare war for " + Ui.duration(peace) + " of server time."
+            : "No one can break your blocks or open your chests. Wars start in Diplomacy.", x + 38, y + 23, w - 46, Ui.MUTED);
         y += 46;
         for (Call call : calls().stream().limit(2).toList()) {
             ui.box(x, y, w, 36, 0xFF3A2414, Ui.ORANGE);
@@ -193,6 +198,7 @@ final class WarPage implements NationScreen.Page {
                 fact(ui, Icon.SWORD, "Fight", "up to " + Ui.duration(ServerData.rule("warMinutes")) + ", if time runs out they win", x + 22, y + 78);
                 fact(ui, Icon.CROWN, "To win", "hold their capital for " + ServerData.rule("holdSeconds") / 60 + " minutes", x + 22, y + 92);
                 String blocked = Nations.warBlocked(target);
+                boolean voting = own.warVoteRequired() && ServerData.vote(Nations.me()) == null;
                 int line = y + 120;
                 if (blocked != null) {
                     ui.wrap(blocked, x + 16, line, w - 32, 3, Ui.RED);
@@ -201,10 +207,10 @@ final class WarPage implements NationScreen.Page {
                         + Ui.duration(ServerData.noticeMinutes(target.nationId())) + " to avoid that.", x + 16, line, w - 32, 3, Ui.ORANGE);
                 } else {
                     ui.wrap(own.memberCount() + " of you against " + target.memberCount() + " of them. "
-                        + (own.warVoteRequired() ? "Your nation votes first: members type /war vote yes or /war vote no." : "The whole server will see it."), x + 16, line, w - 32, 3, Ui.MUTED);
+                        + (voting ? "Your nation votes first. More than half of the members have to vote, and most of those votes must be yes. Yours counts as yes." : "The whole server will see it."), x + 16, line, w - 32, 3, Ui.MUTED);
                 }
                 ui.button("Cancel", x + 14, y + h - 34, 100, Style.NORMAL, screen::closeModal);
-                ui.button("Declare war for " + Ui.money(cost), x + 122, y + h - 34, w - 136, Style.DANGER, blocked, () -> {
+                ui.button(voting ? "Start the vote" : "Declare war for " + Ui.money(cost), x + 122, y + h - 34, w - 136, Style.DANGER, blocked, () -> {
                     screen.closeModal();
                     String action = ally == null ? "declare " : "reinforce ";
                     Nations.send("war " + action + (ally == null ? "" : Nations.word(ally.name()) + " ") + target.name());
