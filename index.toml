@@ -709,6 +709,10 @@ file = "kubejs/server_scripts/nation_rules.js"
 hash = "064003711574d14fa4d8a3573f0e8709d09061342ba9edef077791e03a34c382"
 
 [[files]]
+file = "kubejs/server_scripts/nation_shops.js"
+hash = "ddfa6543b04b96086f8f0a18dacbe1775c29c1cffb1fa8a1cd8c280ea9de2f0d"
+
+[[files]]
 file = "kubejs/server_scripts/nation_treasury.js"
 hash = "ff5a4bc70950a81159aa4e109c90475a3fb7069eebe59c597e6e662929d7bf3a"
 
@@ -781,6 +785,10 @@ file = "kubejs/startup_scripts/menu_logo.js"
 hash = "9d3700a210c7058837cc949d2a44c646b4b40b0a55a3f0a8dc93b35c7ebd5ba2"
 
 [[files]]
+file = "kubejs/startup_scripts/nation_shops_rule.js"
+hash = "b59eb2bd89ceac16c9c18fbc9c9d7402b987e415fc3b8ae61f0285a968f5dd93"
+
+[[files]]
 file = "kubejs/startup_scripts/ores.js"
 hash = "66d4713a1ca3ee257533573ff794d20b54606056cadd491f26c0d056d7faaea0"
 
@@ -794,7 +802,7 @@ hash = "d13073b82438d23f4662b63b73ddeb9868c78af1a15e441f71eff56f2c434753"
 
 [[files]]
 file = "kubejs/startup_scripts/shop_keepers.js"
-hash = "946727207544c0bbf842e5091ce27b19af79ac3cbb18d59a39dd006921b28405"
+hash = "9b9dca147041adf52d3595eb855a527690f16af53a71889eca6db3d8c5a13bbf"
 
 [[files]]
 file = "kubejs/startup_scripts/treasury_bridge.js"
