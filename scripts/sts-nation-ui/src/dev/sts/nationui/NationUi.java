@@ -7,7 +7,9 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.client.event.ClientChatReceivedEvent;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.CustomizeGuiOverlayEvent;
@@ -22,7 +24,8 @@ public final class NationUi {
     private static final String RESEARCH_TEAM = "com.portingdeadmods.researchd.client.screens.team.";
     private static final String FTB = "dev.ftb.mods.ftbteams.client.gui.";
 
-    public NationUi(IEventBus bus) {
+    public NationUi(IEventBus bus, ModContainer mod) {
+        mod.registerConfig(ModConfig.Type.CLIENT, Settings.SPEC);
         bus.addListener(RegisterGuiLayersEvent.class, event ->
             event.registerAboveAll(ResourceLocation.fromNamespaceAndPath("sts_nation_ui", "war"), (graphics, delta) -> WarHud.draw(graphics)));
         NeoForge.EVENT_BUS.addListener(ScreenEvent.Opening.class, NationUi::replace);

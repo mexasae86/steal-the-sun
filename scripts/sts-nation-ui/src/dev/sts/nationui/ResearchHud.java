@@ -15,7 +15,7 @@ final class ResearchHud {
     static int draw(GuiGraphics g) {
         Minecraft mc = Minecraft.getInstance();
         List<Research.Entry> queue = Research.queue();
-        if (queue.isEmpty() || mc.screen instanceof NationScreen) return 0;
+        if (queue.isEmpty() || !Settings.researchBox() || mc.screen instanceof NationScreen) return 0;
         UI.begin(g, -1000, -1000, 0);
         int x = g.guiWidth() - W - 5;
         // Тот же угол занимают значки эффектов, а на узком экране и таймер войны

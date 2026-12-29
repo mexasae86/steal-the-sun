@@ -1264,8 +1264,12 @@ file = "mods/sts_claim_fire_fix-1.0.0.jar"
 hash = "7f7c077431d25b3105286d5ff15cd4a3f3e0fc5c3b2cb26ccc9722778ab20cea"
 
 [[files]]
+file = "mods/sts_nation_map-1.0.0.jar"
+hash = "3918b2af2645da398f864db340ef9b96c0a91293eaa665389e98f42ca65b5063"
+
+[[files]]
 file = "mods/sts_nation_ui-1.1.0.jar"
-hash = "39ccc9f8432e9a895673e74beb634d40accb4af01347d45c166b0f8a42fbd019"
+hash = "b452d88dfb6963145ac86dceb5613a4dcb63d5b82055bb46272b0e9c3e92c72d"
 
 [[files]]
 file = "mods/sts_numismatics_fix-1.0.0.jar"

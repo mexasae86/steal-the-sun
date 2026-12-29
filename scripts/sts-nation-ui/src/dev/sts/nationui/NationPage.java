@@ -95,6 +95,8 @@ final class NationPage implements NationScreen.Page {
         ui.card(x, y, w, 54);
         ui.label(Icon.FLASK, "Research", x + 8, y + 8);
         ui.button("Open tree", x + w - 78, y + 24, 70, Style.NORMAL, Research::openTree);
+        boolean box = Settings.researchBox();
+        ui.toggle("Show while playing", x + w - 118, y + 5, 110, box, null, () -> Settings.researchBox(!box));
         if (queue.isEmpty()) {
             ui.text("Nothing chosen. Pick a research in the tree.", x + 8, y + 30, w - 96, Ui.ORANGE);
             return;
