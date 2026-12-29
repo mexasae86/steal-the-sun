@@ -13,6 +13,18 @@ file = "config/numismatics-server.toml"
 hash = "1aa9b3aea014d765c49c6086434e2e2c07d3cca09098db9fbeee4626d9c150c5"
 
 [[files]]
+file = "config/researchd-client.toml"
+hash = "5ce93cd3cea5245280406ec722f5b49f95ad6d277a9015ba1ad387386d64ac62"
+
+[[files]]
+file = "config/researchd-common.toml"
+hash = "f6d76c67d35e2080ff7797eaba64d559b88d0bec182185e30ad85f84b69f9ee4"
+
+[[files]]
+file = "config/researchd-server.toml"
+hash = "6532ce0e09bfe10ebd4edaa488ff3d8c2dc6ca0cf2a77484c96bb7a5ddba57ad"
+
+[[files]]
 file = "config/reviveme/reviveme-common.toml"
 hash = "c4fa2f43577a2cf656245a015904526c39e703e963a16969aa0c83293ae707d8"
 
@@ -89,8 +101,24 @@ file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png"
 hash = "dde53b4cf911c773848d93d929baea95eb7e15c396ab680bf12b24e2ccbbc772"
 
 [[files]]
+file = "kubejs/assets/researchd/lang/en_us.json"
+hash = "fe7437196cb159b6f9a4a8cf9d45dd2fb010313882d1b8c1a68df97604f7ef96"
+
+[[files]]
+file = "kubejs/assets/researchd/lang/ru_ru.json"
+hash = "89cb5deb511ac7f907a02cbb5139821a1103b830e118012b1efab667249c4382"
+
+[[files]]
+file = "kubejs/assets/researchd/models/item/research_pack.json"
+hash = "e935d252da1b7db08926391faf56724e3775532aae91a4cd811facaa1490e70d"
+
+[[files]]
 file = "kubejs/assets/steal-the-sun/lang/en_us.json"
-hash = "ce809d62b0deec8b51b98281e1c77defc2ba5d28a935d764bf94ed1fc073d3c0"
+hash = "4cc00978e18d797e39c11c8553560a0aa718e36657c84aab5b545de115f40507"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/lang/ru_ru.json"
+hash = "24759b6b81f6750366433c30c35b5673743a94ece8544dbb2d78b37c52dad67c"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/black_science.json"
@@ -610,11 +638,31 @@ hash = "74a393ef760ed561f808a4e092cb44076d6f35d55184d1ca4d568b9da5bf252f"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
-hash = "fd7cb98d9583bc9f5638c5007cbdba31027f3306947c79779725071db6f5a28d"
+hash = "bb8ebe585dd8535eb97547bc033a4219b5b15f908bc0537342f8f10b0f5915dc"
+
+[[files]]
+file = "kubejs/server_scripts/research_machine_cache.js"
+hash = "a9ffe33390c4a1a2b97588e52d1d988d7fac6602bf26a8717b9301a086d29e4d"
+
+[[files]]
+file = "kubejs/server_scripts/research_recipes.js"
+hash = "dbd5614aa12d5ecf3032638d2d5c3dd3d571d5b0e955548f2c1c54c0951d04c4"
+
+[[files]]
+file = "kubejs/server_scripts/research_team_sync.js"
+hash = "21cc366c5949f8a35326fa1979a6b72310f93c989f97bdf37c8e8617fb396d20"
+
+[[files]]
+file = "kubejs/server_scripts/research_tree.js"
+hash = "38a2f155d4598b9208bffca5e03542989c90739b5ff6151da35b28fd5495e0fa"
 
 [[files]]
 file = "kubejs/server_scripts/respawn_timer.js"
 hash = "6fd554679f1fad4690257d70ec7922b31830baa977888ab90f6a475e4a0aaed6"
+
+[[files]]
+file = "kubejs/server_scripts/science_pack_recipes.js"
+hash = "a747fb70590de7073393a5a62f9492cc7341bb231e2a81091a19e15d4f3a0b22"
 
 [[files]]
 file = "kubejs/server_scripts/unify_materials.js"
@@ -653,8 +701,12 @@ file = "kubejs/startup_scripts/ores.js"
 hash = "66d4713a1ca3ee257533573ff794d20b54606056cadd491f26c0d056d7faaea0"
 
 [[files]]
+file = "kubejs/startup_scripts/research_pack_models.js"
+hash = "70d3dfffd937fa9b61551595f92fedc6a8b4dfedec1f759fb2d80cb3056e3fc4"
+
+[[files]]
 file = "kubejs/startup_scripts/science_packs.js"
-hash = "2e6b780f5b48894c26f36cab04a24cd6d9b7adb923e52237ac91cb7d77c54d68"
+hash = "d13073b82438d23f4662b63b73ddeb9868c78af1a15e441f71eff56f2c434753"
 
 [[files]]
 file = "kubejs/startup_scripts/shop_keepers.js"
@@ -1000,6 +1052,11 @@ hash = "97ecac620b7fec18787204383a14f41605f526bb6847e166bfc8439febc49e15"
 metafile = true
 
 [[files]]
+file = "mods/porting-dead-libs.pw.toml"
+hash = "d61c90584238aa0cbe411c8e532b6efc7f3b335f172bcd6e7fbae604d61fdf0e"
+metafile = true
+
+[[files]]
 file = "mods/power-grid.pw.toml"
 hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
@@ -1012,6 +1069,11 @@ metafile = true
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+metafile = true
+
+[[files]]
+file = "mods/researchd.pw.toml"
+hash = "9369a4b6f4a176572f6749bd75e212c209455ed12288c50ef396f52eeb8f445d"
 metafile = true
 
 [[files]]
@@ -1092,6 +1154,10 @@ metafile = true
 [[files]]
 file = "mods/sts_numismatics_fix-1.0.0.jar"
 hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
+
+[[files]]
+file = "mods/sts_researchd_sync-1.4.0.jar"
+hash = "9307a9bce90f28b318ff8842d02185cc1511e4a3b41204fb9c2824cecabd6904"
 
 [[files]]
 file = "mods/tectonic.pw.toml"
