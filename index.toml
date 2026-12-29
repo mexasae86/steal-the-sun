@@ -714,7 +714,7 @@ hash = "ddfa6543b04b96086f8f0a18dacbe1775c29c1cffb1fa8a1cd8c280ea9de2f0d"
 
 [[files]]
 file = "kubejs/server_scripts/nation_treasury.js"
-hash = "ff5a4bc70950a81159aa4e109c90475a3fb7069eebe59c597e6e662929d7bf3a"
+hash = "b9a484f30f8dd234e055b6497301be54e5f91c1a7e1c998440267e3681278e52"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
