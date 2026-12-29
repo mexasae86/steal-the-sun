@@ -260,7 +260,8 @@ const CLOSED_COMMANDS = [
   [/^nation home go\b/, 'Teleports are disabled on this server.'],
   [/^nation allybuild (on|true|yes|enable)/, 'Allies can pass through your land but not build there.'],
   [/^nation (invite|accept|recruit)\b/, 'An admin assigns players to nations.'],
-  [/^pvp (nation )?opt-out\b/, 'You cannot opt out of PvP on this server.']
+  [/^pvp (nation )?opt-out\b/, 'You cannot opt out of PvP on this server.'],
+  [/^war bet\b/, 'War bets are disabled on this server.'] // заработали вместе с мостом к Numismatics (#124)
 ]
 
 function closeCommand(event) {
@@ -273,6 +274,7 @@ function closeCommand(event) {
 }
 ServerEvents.command('nation', closeCommand)
 ServerEvents.command('pvp', closeCommand)
+ServerEvents.command('war', closeCommand)
 
 // ---- Пауза после войны ----
 

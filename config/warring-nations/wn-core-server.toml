@@ -160,7 +160,7 @@
 	#Master switch for treasury/economy features: nation treasury deposit/withdraw, war declaration cost, claim upkeep, and negotiated-peace reparations/tribute/vassalage/DMZ. Cession and white peace stay available either way. Default true; set false for a server that doesn't want an economy layer at all.
 	economyEnabled = true
 	#Which installed economy/banking mod backs nation treasuries when more than one is present, e.g. "ubs". "auto" (default) uses whichever one the loader detects first. Setting a specific id that isn't actually installed leaves treasury features inert rather than silently using a different provider. Has no effect on the separate personal-wallet bridge (Impactor/Lightman's Currency/SG-Economy) treasury deposit/withdraw also uses.
-	economyProviderId = "auto"
+	economyProviderId = "numismatics"
 	#Nation XP awarded per net-new claimed chunk (drives leveling, see the claims section's per-level bonus)
 	# Default: 10
 	# Range: 0 ~ 100000
@@ -172,7 +172,7 @@
 	#Currency a member must deposit into the nation treasury per 1 nation XP. Counted against the treasury's all-time high, so deposit/withdraw cycling earns nothing; admin balance grants never count. 0 disables it.
 	# Default: 500
 	# Range: 0 ~ 9223372036854775807
-	treasuryDepositCurrencyPerXp = 500
+	treasuryDepositCurrencyPerXp = 0
 	#One-time nation XP for each diplomacy milestone: the nation's first alliance, and its first non-aggression pact. Each pays out at most once per nation. 0 disables it.
 	# Default: 50
 	# Range: 0 ~ 100000
@@ -180,7 +180,7 @@
 	#Treasury cost to declare a war; the declaration is refused if the nation can't afford it. 0 disables the cost (declaring is free).
 	# Default: 0
 	# Range: 0 ~ 9223372036854775807
-	warDeclarationCost = 0
+	warDeclarationCost = 4096
 	#Treasury upkeep charged per claimed chunk, once per in-game day, to every nation holding claims. Never puts a nation in debt. 0 disables upkeep.
 	# Default: 0
 	# Range: 0 ~ 9223372036854775807
