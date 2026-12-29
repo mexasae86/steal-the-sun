@@ -33,7 +33,7 @@
 | Прицелы `scope_reap_ir`, `scope_xl50`, `sight_infitac_fmp13` | Shroomlight есть только в Nether | Glowstone |
 | Цветные industrial cogwheel | Обычной шестерни нет в теге, ни одну цветную нельзя начать | Добавлена в тег |
 | Cabbage rolls в миксере | Пустой тег | Тег заполнен |
-| 40 рецептов Create: Immersive TACZ | Дают оружие, патроны и обвес пака Create Armorer, которого у нас нет | Убраны; свои рецепты — #101 |
+| 40 рецептов Create: Immersive TACZ | Дают оружие, патроны и обвес пака Create Armorer, которого у нас нет | Убраны; свои рецепты — `gun_recipes.js` (#101) |
 | Nitropowder, 3 рецепта | Нужен Create Big Cannons | Убраны |
 
 ## Нужно решение

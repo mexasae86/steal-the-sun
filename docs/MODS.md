@@ -191,7 +191,7 @@
 | Corpse + Corpse x Curios compat | 0.3, 0.4 | war | Снаряжение остается на трупе (charter 6) |  | `берем` |
 | Saros Player Ragdoll | 0.4 | war | Ragdoll при смерти | `D9` | `нет` |
 | [Revive Me!](https://modrinth.com/mod/revive-me) | новый | war | Downed и revive, 50+ настроек; нужен Invocore. Стоит в паке (#92): на облачном сервере с двумя клиентами работает, нативных библиотек нет. Не проверен на exaroton | проверить на сервере | `берем` |
-| [Second Wind!](https://www.curseforge.com/minecraft/mc-mods/secondwind) | новый | war | Запасной вариант для #92. Страница говорит только о revive союзниками; есть самовосстановление за килл, которого нет в `docs/COMBAT.md` | проверить на сервере | `кандидат` |
+| [Second Wind!](https://www.curseforge.com/minecraft/mc-mods/secondwind) | новый | war | Запасной вариант для #92, не проверяли: Revive Me! подошел. Страница говорит только о revive союзниками; есть самовосстановление за килл, которого нет в `docs/COMBAT.md` | проверить на сервере | `кандидат` |
 | [PlayerRevive](https://modrinth.com/mod/playerrevive) | новый | war | Downed с кровотечением (CreativeMD); вернемся, если первые два не пройдут spike | проверить на сервере | `нет` |
 | [Simple Revive](https://modrinth.com/mod/player-revive) | новый | war | Минимальный downed и revive; вернемся, если первые два не пройдут spike |  | `нет` |
 | [Respawn Delay](https://modrinth.com/mod/respawn-delay) | новый | war | Ожидание в свободном spectator, а `docs/COMBAT.md` его запрещает; нет режима «только во время войны». Пишем свой скрипт |  | `нет` |
@@ -396,4 +396,5 @@
 
 - **Альтернатива Nether/End (D3):** ни один мод не подходит хорошо. Вариант — своя структура через KubeJS или datapack, одна спорная точка на регион (charter 9). Решает Nikita.
 - **Таймер респавна только во время войны:** готового мода нет, пишем свой скрипт (`docs/COMBAT.md`).
-- **Рецепты патронов через Create:** в 0.4 их давал TaCZ Creatified, страницу мода найти не удалось. Нужны свои рецепты (#101).
+- **Midgard (`docs/REGIONS.md`):** нужен OK от команды.
+- **Рецепты патронов через Create:** в 0.4 их давал TaCZ Creatified, страницу мода найти не удалось. Свои рецепты написаны: `kubejs/server_scripts/gun_recipes.js` (#101).

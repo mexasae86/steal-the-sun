@@ -1,0 +1,36 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "sts_nation_map"
+version = "1.0.0"
+displayName = "Steal the Sun: Nation Map"
+authors = "Steal the Sun"
+description = '''
+Shares the explored Xaero's World Map between members of one nation, and with nobody else.
+'''
+
+[[mixins]]
+config = "sts_nation_map.mixins.json"
+
+[[dependencies.sts_nation_map]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.sts_nation_map]]
+modId = "ftbteams"
+type = "required"
+versionRange = "[2101.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.sts_nation_map]]
+modId = "xaeroworldmap"
+type = "required"
+versionRange = "[1.47.0]"
+ordering = "AFTER"
+side = "CLIENT"
