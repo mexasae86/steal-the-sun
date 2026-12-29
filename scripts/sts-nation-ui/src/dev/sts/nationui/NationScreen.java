@@ -80,6 +80,7 @@ final class NationScreen extends Screen {
 
     /** Ответ сервера на нашу команду: чат под окном не виден. */
     void reply(Component message) {
+        if (ServerData.vote(Nations.me()) != null) return; // итог голосования видно на карточке
         // Без цветов сообщения: синее название нации на темном не прочитать
         reply = Component.literal(message.getString().replace("[WN] ", ""));
         replyUntil = Util.getMillis() + REPLY_MS;

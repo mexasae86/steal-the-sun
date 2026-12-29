@@ -37,6 +37,9 @@ final class VoteCard {
     }
 
     private static void choice(Ui ui, boolean yes, boolean chosen, int x, int y) {
-        ui.button(yes ? "Yes" : "No", x, y, 50, chosen ? Style.PRIMARY : Style.NORMAL, chosen ? yes ? "You voted yes." : "You voted no." : null, () -> Nations.vote(yes));
+        ui.button(yes ? "Yes" : "No", x, y, 50, chosen ? Style.PRIMARY : Style.NORMAL, null, () -> {
+            if (!chosen) Nations.vote(yes);
+        });
+        if (chosen) ui.hint(x, y, 50, Ui.BUTTON, yes ? "You voted yes." : "You voted no.");
     }
 }

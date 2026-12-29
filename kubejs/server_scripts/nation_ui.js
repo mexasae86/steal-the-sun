@@ -111,14 +111,14 @@ function announceVote(server, api, ownId, vote) {
   if (!target.isPresent()) return
   const name = target.get().name()
   const tell = text => tellNation(server, api, ownId, text) // tellNation: nation_rules.js
+  const atWar = api.activeWars().stream().anyMatch(war => war.involves(UUID.fromString(ownId)) && war.involves(UUID.fromString(last.target)))
   const started = vote && (!before || before.target != vote.target)
   if (vote && vote.passed && (started || !before.passed)) {
     tell(`Your nation voted for a war with ${name}. A leader can declare it in the nation menu.`)
   } else if (started) {
     tell(`Your nation is voting on a war with ${name}. Open the nation menu to vote, ${Math.ceil(vote.left / 60)} minutes left.`)
-  } else if (!vote) {
-    const atWar = api.activeWars().stream().anyMatch(war => war.involves(UUID.fromString(ownId)) && war.involves(UUID.fromString(before.target)))
-    if (!atWar) tell(before.passed ? `Nobody declared the war with ${name} in time. A new vote is needed.` : `The vote on a war with ${name} did not pass.`)
+  } else if (!vote && !atWar) {
+    tell(before.passed ? `Nobody declared the war with ${name} in time. A new vote is needed.` : `The vote on a war with ${name} did not pass.`)
   }
 }
 
@@ -139,7 +139,7 @@ function uiForNation(server, api, state, config, nation) {
   const capital = inWar || capitalOf(server, api, ownId)
   if (capital) capital.name = String(nation.capitalName() || '')
   const vote = uiVote(server, config, api, nation)
-  announceVote(server, api, ownId, vote)
+  server.scheduleInTicks(1, () => announceVote(server, api, ownId, vote)) // после карточки на экране
   const account = $Numismatics.BANK['getAccount(java.util.UUID)'](nation.id()) // $Numismatics: allowance.js
   return {
     capital: capital,

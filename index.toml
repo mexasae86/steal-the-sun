@@ -50,7 +50,7 @@ hash = "cd287d880f541a790b433bb5fc18dbb411c97f5aa3bc9cecd04ff72cc2164ea9"
 
 [[files]]
 file = "config/warring-nations/wn-core-server.toml"
-hash = "691d2dbda3b06d7216d52e834295d0fcba293e38080416da1dc058d2c7ae8f0c"
+hash = "19443fa91bf8df50deaef70d8d8fc48b194e60da657ad695d0ef2672d8a37633"
 
 [[files]]
 file = "config/warringnations/war_types/chunk_capture.json"
@@ -722,7 +722,11 @@ hash = "b9a484f30f8dd234e055b6497301be54e5f91c1a7e1c998440267e3681278e52"
 
 [[files]]
 file = "kubejs/server_scripts/nation_ui.js"
-hash = "e7a13bc1254f5f4d67697a619b5b3ae81c636d76d5aa70f16a9d1d0c37e26830"
+hash = "f6f45397558788bc72e4de696bc5eb9f37df46c04b612f84a18a3e9e050d3461"
+
+[[files]]
+file = "kubejs/server_scripts/peace_time.js"
+hash = "74a393ef760ed561f808a4e092cb44076d6f35d55184d1ca4d568b9da5bf252f"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
@@ -1261,7 +1265,7 @@ hash = "7f7c077431d25b3105286d5ff15cd4a3f3e0fc5c3b2cb26ccc9722778ab20cea"
 
 [[files]]
 file = "mods/sts_nation_ui-1.0.0.jar"
-hash = "0372077f787cb220989a8c42e2ffb64f7cecce82eb2a335ef8a4ba6a1780159b"
+hash = "37b4fe1a62ab356700de3617496716fe1b9bcc7e7c39b95a08596409fe6c0faa"
 
 [[files]]
 file = "mods/sts_numismatics_fix-1.0.0.jar"
