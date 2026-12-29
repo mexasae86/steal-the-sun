@@ -13,12 +13,15 @@
 | Огонь | Не переходит через границу привата | `config/ftbchunks-world.snbt`, `fire_spread_protection`, и наш мод `sts_claim_fire_fix` (`docs/LOCAL-PATCHES.md`) |
 | Поезда | Без топлива еле ползут: скорость и разгон в 20 раз меньше | `config/railways-server.toml`, `realisticTrains` |
 | Выстрелы | Слышно на 256 блоков, с глушителем на 39–46, как раньше | `config/tacz-common.toml`, `DefaultGunFireSoundDistance`; глушители в `kubejs/server_scripts/gun_balance.js` |
+| Незагруженная земля | Игрок ждет на краю, пока сервер ее создает, и не подвешивает сервер. В поезде и на лодке не действует | `config/servercore/config.yml`, `prevent-moving-into-unloaded-chunks` |
+| Мобы далеко от игроков | Животные и жители дальше 16 блоков и монстры дальше 32 (зомби 16) думают раз в секунду. Животные растут, а куры несут яйца как обычно. Фермы мобов могут работать медленнее | там же, `activation-range` |
 | Баннер нации | Админ его не одобряет | `config/warring-nations/wn-core-server.toml`, `requireBannerApproval` |
 
 Подробности, которые легко сломать:
 
 - TaCZ отправляет звук выстрела только тем, у кого загружен chunk стрелка. При view distance 10 это 160 блоков. Остальным до 256 блоков `kubejs/server_scripts/gun_rules.js` играет далекий хлопок с той же стороны.
 - TaCZ ломает стекло пулями в обход приватов. Поэтому `DestroyGlass` в конфиге выключен, а стекло ломает `gun_rules.js`: на своей и ничьей земле всегда, на чужой только в активной войне, пока защитники онлайн.
+- `default-activation-type` в `config/servercore/config.yml` стоит 512, а не 16: под него попадают поезда и движущиеся механизмы Create, их замедлять нельзя.
 - Глушитель у TaCZ вычитает блоки из дальности выстрела. Если менять 256, поменяй и число 192 в `gun_balance.js`.
 
 ## Что оставили как есть
