@@ -50,7 +50,7 @@ hash = "cd287d880f541a790b433bb5fc18dbb411c97f5aa3bc9cecd04ff72cc2164ea9"
 
 [[files]]
 file = "config/warring-nations/wn-core-server.toml"
-hash = "1ee238d402ecf3fa18ccdce2325336a7f54e3e970cb37fed44fd740dcb183bc1"
+hash = "691d2dbda3b06d7216d52e834295d0fcba293e38080416da1dc058d2c7ae8f0c"
 
 [[files]]
 file = "config/warringnations/war_types/chunk_capture.json"

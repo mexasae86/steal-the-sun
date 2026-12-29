@@ -180,7 +180,7 @@
 	#Treasury cost to declare a war; the declaration is refused if the nation can't afford it. 0 disables the cost (declaring is free).
 	# Default: 0
 	# Range: 0 ~ 9223372036854775807
-	warDeclarationCost = 0
+	warDeclarationCost = 4096
 	#Treasury upkeep charged per claimed chunk, once per in-game day, to every nation holding claims. Never puts a nation in debt. 0 disables upkeep.
 	# Default: 0
 	# Range: 0 ~ 9223372036854775807
