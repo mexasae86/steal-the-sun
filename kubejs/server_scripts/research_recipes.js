@@ -880,7 +880,6 @@ var stsResearchRecipes = {
     'numismatics:crafting/red_card',
     'numismatics:crafting/red_id_card',
     'numismatics:crafting/salepoint',
-    'numismatics:crafting/vendor',
     'numismatics:crafting/white_authorized_card',
     'numismatics:crafting/white_card',
     'numismatics:crafting/white_id_card',
@@ -888,6 +887,9 @@ var stsResearchRecipes = {
     'numismatics:crafting/yellow_card',
     'numismatics:crafting/yellow_id_card',
     'numismaticsutils:portable_bank_terminal',
+  ],
+  trade_1: [
+    'numismatics:crafting/vendor',
   ],
   advanced_material_processing: [
     'create:pressing/graphite',

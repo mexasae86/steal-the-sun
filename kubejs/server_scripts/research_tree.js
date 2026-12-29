@@ -1,6 +1,6 @@
 // Дерево исследований Alpha 1: старт, red, green (docs/TIERS.md, Researchd 1.2.5).
 // Списки рецептов лежат в research_recipes.js, тексты в kubejs/assets/steal-the-sun/lang.
-// Стоимость: docs/TIERS.md, «Стоимость». Весь red — 225 пакетов, весь green — 475 каждого цвета (#97).
+// Стоимость: docs/TIERS.md, «Стоимость». Весь red — 245 пакетов, весь green — 475 каждого цвета (#97).
 
 ResearchdEvents.registerResearchPacks(event => {
   const pack = (color, r, g, b, order) => event.create('steal-the-sun:' + color + '_science')
@@ -52,6 +52,7 @@ ResearchdEvents.registerResearches(event => {
     ['resource_gathering', 'create:mechanical_drill', ['automation'], ['red'], 25, 200],
     ['storage_1', 'sophisticatedstorage:chest', ['logistics'], ['red'], 30, 200],
     ['firearms_1', 'steal-the-sun:pistol_frame', ['automation'], ['red'], 40, 200],
+    ['trade_1', 'numismatics:vendor', ['electronics'], ['red'], 20, 200],
     ['logistic_science_pack', 'green', ['logistics', 'electronics'], ['red'], 75, 200],
     // Green
     ['fluid_handling', 'create:fluid_pipe', ['logistic_science_pack'], ['red', 'green'], 10, 400],
@@ -66,7 +67,7 @@ ResearchdEvents.registerResearches(event => {
     ['circuit_network', 'create:redstone_link', ['automation_2'], ['red', 'green'], 20, 400],
     ['kinetic_energy_2', 'create:rotation_speed_controller', ['kinetic_energy_1', 'automation_2', 'resource_gathering'], ['red', 'green'], 20, 400],
     ['agriculture', 'create:tree_fertilizer', ['automation_2'], ['red', 'green'], 20, 400],
-    ['trade', 'numismatics:vendor', ['automation_2'], ['red', 'green'], 20, 400],
+    ['trade', 'numismatics:bank_terminal', ['trade_1', 'automation_2'], ['red', 'green'], 20, 400],
     ['advanced_material_processing', 'createmetallurgy:foundry_mixer', ['steel_processing'], ['red', 'green'], 20, 400],
     ['firearms_2', 'black', ['firearms_1', 'steel_processing'], ['red', 'green'], 25, 400],
     ['mining_drills', 'createoreexcavation:drilling_machine', ['resource_gathering', 'steel_processing', 'logistics_2'], ['red', 'green'], 25, 400],
