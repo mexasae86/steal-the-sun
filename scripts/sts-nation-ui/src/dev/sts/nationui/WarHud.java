@@ -20,6 +20,7 @@ final class WarHud {
     private static final Set<String> SEEN = new HashSet<>();
     private static NationEntry notice;
     private static long noticeUntil;
+    private static int researchBottom;
 
     private WarHud() {}
 
@@ -30,7 +31,9 @@ final class WarHud {
 
     static void draw(GuiGraphics g) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.options.hideGui || mc.player == null || mc.getDebugOverlay().showDebugScreen() || !Nations.state().inNation()) return;
+        if (mc.options.hideGui || mc.player == null || mc.getDebugOverlay().showDebugScreen()) return;
+        researchBottom = ResearchHud.draw(g);
+        if (!Nations.state().inNation()) return;
         UI.begin(g, -1000, -1000, 0);
         if (mc.screen instanceof NationScreen) return;
         int y = 4;
@@ -127,7 +130,7 @@ final class WarHud {
     private static void box(GuiGraphics g, NationEntry nation, String text, String hint) {
         int w = Math.min(220, Math.max(UI.font.width(text), UI.font.width(hint)) + 42);
         int x = g.guiWidth() - w - 6;
-        int y = g.guiHeight() / 4;
+        int y = Math.max(g.guiHeight() / 4, researchBottom + 6);
         UI.g.fill(x - 1, y - 1, x + w + 1, y + 37, Ui.OUTLINE);
         UI.box(x, y, w, 36, FILL, Ui.ORANGE);
         UI.pennant(nation, x + 8, y + 8);

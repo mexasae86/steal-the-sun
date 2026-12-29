@@ -40,6 +40,7 @@ public final class NationUi {
         NeoForge.EVENT_BUS.addListener(ClientPlayerNetworkEvent.LoggingOut.class, event -> {
             ServerData.clear();
             WarHud.forget();
+            Research.forget();
         });
     }
 
