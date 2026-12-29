@@ -14,6 +14,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.chunk.status.ChunkStatus;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.RenderFrameEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.network.PacketDistributor;
@@ -30,7 +31,8 @@ import xaero.map.region.MapUpdateFastConfig;
 public final class NationMapClient {
     private static final Logger LOG = LogUtils.getLogger();
     private static final int SURFACE = Integer.MAX_VALUE;
-    private static final long FRAME_BUDGET_NANOS = 3_000_000;
+    private static final long FRAME_BUDGET_NANOS = 3_000_000, RESEND_PAUSE_MS = 300_000, OLD_REGION_TIMEOUT_MS = 60_000;
+    private static final int UPLOADS_PER_TICK = 5, MAX_QUEUE = 500;
 
     /** Received tiles, grouped by map tile chunk (4x4 chunks), because the picture is rebuilt per group. */
     private record Group(int x, int z, List<NationMap.Tile> tiles) {}
@@ -38,6 +40,16 @@ public final class NationMapClient {
     private static final Map<Long, Integer> KNOWN = new HashMap<>(); // chunk -> hash of the last tile sent or received
     private static final ArrayDeque<Group> TODO = new ArrayDeque<>();
     private static NationMap.Batch current;
+    /** Null until the server has told. */
+    private static Boolean inNation;
+    /** Tiles to upload, one per chunk, and when each chunk was last uploaded. */
+    private static final Map<Long, NationMap.Upload> OUT = new LinkedHashMap<>();
+    private static final Map<Long, Long> SENT_AT = new HashMap<>();
+    /** Regions of the map from before the nation that still have to be uploaded. Null: nothing to do. */
+    private static ArrayDeque<int[]> oldRegions;
+    private static boolean oldListed;
+    private static int oldAt;
+    private static long oldSince;
     /** Batches that are on the map but maybe not on the disk yet: Xaero saves a region about once a minute. */
     private record Unsaved(NationMap.Batch batch, long time, Set<MapRegion> regions) {}
     private static final ArrayDeque<Unsaved> UNSAVED = new ArrayDeque<>();
@@ -46,7 +58,8 @@ public final class NationMapClient {
 
     static void init() {
         NeoForge.EVENT_BUS.addListener((RenderFrameEvent.Pre e) -> frame());
-        NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut e) -> { KNOWN.clear(); TODO.clear(); UNSAVED.clear(); TOUCHED.clear(); current = null; });
+        NeoForge.EVENT_BUS.addListener((ClientTickEvent.Post e) -> upload());
+        NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut e) -> clear());
     }
 
     /** Called right after Xaero's MapWriter finished a tile from a loaded chunk. */
@@ -54,11 +67,53 @@ public final class NationMapClient {
         if (tile.getWrittenCaveStart() != SURFACE) return;
         MapProcessor map = WorldMapSession.getCurrentSession().getMapProcessor();
         if (map.getWorld().dimension() != Level.OVERWORLD) return;
-        byte[] data = TileCodec.write(tile, map.worldBiomeRegistry);
-        Integer old = KNOWN.put(key(tile.getChunkX(), tile.getChunkZ()), Arrays.hashCode(data));
+        if (Boolean.FALSE.equals(inNation)) return;
+        byte[] data = TileCodec.write(tile);
+        long key = key(tile.getChunkX(), tile.getChunkZ());
+        Integer old = KNOWN.put(key, Arrays.hashCode(data));
         if (old != null && old == Arrays.hashCode(data) || data.length > NationMap.MAX_TILE_BYTES) return;
-        uploaded++;
-        PacketDistributor.sendToServer(new NationMap.Upload(new NationMap.Tile(tile.getChunkX(), tile.getChunkZ(), data)));
+        OUT.put(key, new NationMap.Upload(new NationMap.Tile(tile.getChunkX(), tile.getChunkZ(), data), false));
+    }
+
+    /** Log in, or the nation changed: what was not sent yet belongs to the time before, so it is dropped. */
+    static void state(NationMap.State s) {
+        if (inNation != null) {
+            OUT.clear();
+            KNOWN.clear();
+            SENT_AT.clear();
+        }
+        TODO.clear();
+        UNSAVED.clear();
+        current = null;
+        inNation = s.inNation();
+        oldRegions = s.wantOld() ? new ArrayDeque<>() : null;
+        oldListed = false;
+    }
+
+    private static void clear() {
+        KNOWN.clear(); OUT.clear(); SENT_AT.clear(); TODO.clear(); UNSAVED.clear(); TOUCHED.clear();
+        current = null; inNation = null; oldRegions = null;
+    }
+
+    /** At most UPLOADS_PER_TICK tiles, and a tile that was sent before waits: kelp and crops change a tile all the time. */
+    private static void upload() {
+        if (!Boolean.TRUE.equals(inNation) || OUT.isEmpty()) return;
+        long now = System.currentTimeMillis();
+        int n = 0;
+        for (var it = OUT.entrySet().iterator(); it.hasNext() && n < UPLOADS_PER_TICK; ) {
+            var e = it.next();
+            Long before = SENT_AT.get(e.getKey());
+            if (before != null && e.getValue().old()) {
+                it.remove(); // нация уже получила этот кусок, и новее
+                continue;
+            }
+            if (before != null && now - before < RESEND_PAUSE_MS) continue;
+            it.remove();
+            SENT_AT.put(e.getKey(), now);
+            PacketDistributor.sendToServer(e.getValue());
+            uploaded++;
+            n++;
+        }
     }
 
     static void receive(NationMap.Batch batch) {
@@ -72,7 +127,7 @@ public final class NationMapClient {
 
     private static void frame() {
         reportSaved();
-        if (current == null) return;
+        if (current == null && oldRegions == null) return;
         WorldMapSession session = WorldMapSession.getCurrentSession();
         if (session == null || !session.isUsable()) return;
         MapProcessor map = session.getMapProcessor();
@@ -83,6 +138,10 @@ public final class NationMapClient {
                 || !map.isCurrentMultiworldWritable() || map.getWorld() == null || map.isCurrentMapLocked() || map.getMapWorld().isCacheOnlyMode()
                 || map.getWorld() != Minecraft.getInstance().level || map.getWorld().dimension() != Level.OVERWORLD
                 || map.getMapWorld().getCurrentDimensionId() != Level.OVERWORLD) return;
+            if (current == null) {
+                uploadOld(map, start);
+                return;
+            }
             for (int n = TODO.size(); n > 0 && System.nanoTime() - start < FRAME_BUDGET_NANOS; n--) {
                 Group g = TODO.poll();
                 try {
@@ -115,6 +174,68 @@ public final class NationMapClient {
         PacketDistributor.sendToServer(new NationMap.Ack(first.batch.nation(), first.batch.upTo(), true));
     }
 
+    /** True if the region can be read and changed now; otherwise asks Xaero to load it. Call it with the region locked. */
+    private static boolean loaded(MapProcessor map, MapRegion region) {
+        if (region.getLoadState() != 2) {
+            if (region.isResting() && region.canRequestReload_unsynced()) {
+                region.setBeingWritten(true); // иначе Xaero загрузит только картинку без данных
+                map.getMapSaveLoad().requestLoad(region, "nation map");
+            }
+            return false;
+        }
+        region.registerVisit();
+        return region.isResting();
+    }
+
+    /** Goes through the player's own map region by region and queues its tiles. */
+    private static void uploadOld(MapProcessor map, long start) {
+        if (!oldListed) {
+            for (var d : map.getMapWorld().getCurrentDimension().getLayeredMapRegions().getLayer(SURFACE).getLinkedCompleteWorldSaveDetectedRegions())
+                oldRegions.add(new int[] {d.getRegionX(), d.getRegionZ()});
+            oldListed = true;
+            oldAt = 0;
+            oldSince = System.currentTimeMillis();
+        }
+        if (oldRegions.isEmpty()) {
+            if (OUT.values().stream().anyMatch(NationMap.Upload::old)) return;
+            PacketDistributor.sendToServer(new NationMap.OldDone());
+            oldRegions = null;
+            return;
+        }
+        if (OUT.size() > MAX_QUEUE) {
+            oldSince = System.currentTimeMillis();
+            return;
+        }
+        int[] at = oldRegions.peek();
+        MapRegion region = map.getLeafMapRegion(SURFACE, at[0], at[1], true);
+        synchronized (region.writerThreadPauseSync) {
+            boolean ready;
+            synchronized (region) {
+                ready = !region.isWritingPaused() && loaded(map, region);
+            }
+            if (!ready) {
+                if (System.currentTimeMillis() - oldSince < OLD_REGION_TIMEOUT_MS) return;
+                LOG.warn("[sts_nation_map] map region {} {} does not load, its land is not shared", at[0], at[1]);
+                oldAt = 1024;
+            }
+            for (; oldAt < 1024 && System.nanoTime() - start < FRAME_BUDGET_NANOS; oldAt++) {
+                int x = oldAt >> 5, z = oldAt & 31;
+                MapTileChunk chunk = region.getChunk(x >> 2, z >> 2);
+                MapTile tile = chunk == null ? null : chunk.getTile(x & 3, z & 3);
+                if (tile == null || !tile.isLoaded() || tile.getWrittenCaveStart() != SURFACE) continue;
+                byte[] data = TileCodec.write(tile);
+                if (data.length <= NationMap.MAX_TILE_BYTES)
+                    OUT.putIfAbsent(key(tile.getChunkX(), tile.getChunkZ()),
+                        new NationMap.Upload(new NationMap.Tile(tile.getChunkX(), tile.getChunkZ(), data), true));
+            }
+        }
+        if (oldAt >= 1024) {
+            oldRegions.poll();
+            oldAt = 0;
+            oldSince = System.currentTimeMillis();
+        }
+    }
+
     private static boolean apply(MapProcessor map, Group g) throws Exception {
         MapRegion region = map.getLeafMapRegion(SURFACE, g.x >> 3, g.z >> 3, true);
         synchronized (region.writerThreadPauseSync) {
@@ -123,15 +244,7 @@ public final class NationMapClient {
             MapTileChunk chunk;
             boolean created = false;
             synchronized (region) {
-                if (region.getLoadState() != 2) {
-                    if (region.isResting() && region.canRequestReload_unsynced()) {
-                        region.setBeingWritten(true);
-                        map.getMapSaveLoad().requestLoad(region, "nation map");
-                    }
-                    return false;
-                }
-                region.registerVisit();
-                if (!region.isResting()) return false;
+                if (!loaded(map, region)) return false;
                 region.setBeingWritten(true);
                 chunk = region.getChunk(lx, lz);
                 if (chunk == null) {
@@ -203,6 +316,7 @@ public final class NationMapClient {
     /** For tests. */
     public static String report() {
         return "uploaded=" + uploaded + " applied=" + applied + " skipped=" + skipped + " failed=" + failed + " waiting=" + TODO.size() + " unsaved=" + UNSAVED.size()
+            + " queued=" + OUT.size() + " oldRegions=" + (oldRegions == null ? "-" : oldRegions.size())
             + " applyMs=" + applyNanos / 1_000_000 + " worstFrameMs=" + worstNanos / 1_000_000;
     }
 }

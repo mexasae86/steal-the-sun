@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
 modId = "sts_nation_map"
-version = "0.1.0"
+version = "1.0.0"
 displayName = "Steal the Sun: Nation Map"
 authors = "Steal the Sun"
 description = '''
