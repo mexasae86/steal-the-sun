@@ -1268,8 +1268,8 @@ file = "mods/sts_nation_map-1.0.0.jar"
 hash = "3918b2af2645da398f864db340ef9b96c0a91293eaa665389e98f42ca65b5063"
 
 [[files]]
-file = "mods/sts_nation_ui-1.1.0.jar"
-hash = "b452d88dfb6963145ac86dceb5613a4dcb63d5b82055bb46272b0e9c3e92c72d"
+file = "mods/sts_nation_ui-1.1.1.jar"
+hash = "7b628911ebf6cabb82821b95596e9cb84c9c9e9e67b9715661217b8e889061f2"
 
 [[files]]
 file = "mods/sts_numismatics_fix-1.0.0.jar"

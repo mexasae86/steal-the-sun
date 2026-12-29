@@ -31,6 +31,27 @@ final class Nations {
         WnClientCommand.send(command);
     }
 
+    /** Опасные команды мод выполняет только после второй, с confirm. Игрок уже согласился в нашем окне. */
+    static void sendConfirmed(String command, String target) {
+        send(command + " " + target);
+        send(command + " confirm");
+    }
+
+    private static String confirmIfAsked;
+
+    /** Пустую роль мод удаляет сразу, занятую после confirm. Есть ли она у лидера, клиент не знает, поэтому ждем вопроса мода. */
+    static void sendConfirmedIfAsked(String command, String target) {
+        confirmIfAsked = command + " confirm";
+        send(command + " " + target);
+    }
+
+    static void answerConfirm(String message) {
+        if (confirmIfAsked == null || !awaitsReply() || !message.contains("/" + confirmIfAsked)) return;
+        String command = confirmIfAsked;
+        confirmIfAsked = null;
+        send(command);
+    }
+
     static void sent() {
         sentAt = Util.getMillis();
     }

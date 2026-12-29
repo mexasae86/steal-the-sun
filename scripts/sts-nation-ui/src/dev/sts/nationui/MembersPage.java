@@ -129,7 +129,7 @@ final class MembersPage implements NationScreen.Page {
             ui.button(co ? "Remove as co-leader" : "Make co-leader", x + 9, bottom - 70, w - 18, Style.NORMAL,
                 null, () -> Nations.send("nation leader " + (co ? "remove " : "add ") + name));
             ui.button("Hand over the nation", x + 9, bottom - 45, w - 18, Style.NORMAL, me ? "This is you." : null, () -> screen.show(Modal.confirm("Make " + name + " the leader?",
-                "You stop being the leader. Only " + name + " can give it back.", "Hand over", () -> Nations.send("nation transfer " + name))));
+                "You stop being the leader. Only " + name + " can give it back.", "Hand over", () -> Nations.sendConfirmed("nation transfer", name))));
         }
         if (me) {
             ui.button("Leave the nation", x + 9, bottom - 20, w - 18, Style.DANGER, person.leader() ? "Hand over the nation first." : null,
@@ -168,7 +168,7 @@ final class MembersPage implements NationScreen.Page {
     }
 
     private static long holders(RoleEntry role) {
-        return Nations.state().members().stream().filter(each -> !ServerData.isLeader(each.playerId()) && each.roleId().equals(role.roleId())).count();
+        return Nations.state().members().stream().filter(each -> !ServerData.isLeader(each.playerId()) && role.roleId().equals(each.roleId())).count();
     }
 
     private void role(NationScreen screen, Ui ui, NationEntry own, RoleEntry selected, String blocked, int x, int y, int w, int h) {
@@ -205,8 +205,14 @@ final class MembersPage implements NationScreen.Page {
         ui.button("Up", x + 9, bottom, 36, 18, Style.NORMAL, blocked, () -> Nations.send("nation role moveup " + word));
         ui.button("Down", x + 49, bottom, 40, 18, Style.NORMAL, blocked, () -> Nations.send("nation role movedown " + word));
         String keep = blocked != null ? blocked : own.roles().size() == 1 ? "A nation needs at least one role." : null;
-        ui.button("Delete role", x + w - 85, bottom, 76, 18, Style.DANGER, keep, () -> screen.show(Modal.confirm("Delete the role " + title + "?",
-            holders(selected) == 0 ? "Nobody has it now." : Ui.plural(holders(selected), "member") + " will get another role.", "Delete", () -> Nations.send("nation role delete " + word))));
+        ui.button("Delete role", x + w - 85, bottom, 76, 18, Style.DANGER, keep, () -> {
+            // Мод требует назвать новую роль для тех, у кого была эта: берем самую младшую из остальных
+            RoleEntry next = own.roles().stream().filter(each -> each != selected).reduce((one, two) -> two).orElseThrow();
+            long holders = holders(selected);
+            screen.show(Modal.confirm("Delete the role " + title + "?",
+                holders == 0 ? "Nobody has it now." : Ui.plural(holders, "member") + " will become " + Nations.title(next.name()) + ".", "Delete",
+                () -> Nations.sendConfirmedIfAsked("nation role delete", word + " " + Nations.word(next.name()))));
+        });
     }
 
     static void swatches(Ui ui, int x, int y, int current, String blocked, java.util.function.IntConsumer pick) {

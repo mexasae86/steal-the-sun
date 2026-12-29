@@ -88,8 +88,7 @@ final class WarPage implements NationScreen.Page {
         ui.button("Surrender", x + w - 90, y, 90, Style.DANGER, noDeal, () -> screen.show(Modal.confirm("Surrender to " + name + "?",
             "They win the war at once. You can't declare a new war on them for " + ServerData.rule("pauseHours") + " hours, but they can declare one on you.",
             "Surrender", () -> {
-                Nations.send("war surrender " + name);
-                Nations.send("war surrender confirm");
+                Nations.sendConfirmed("war surrender", name);
             })));
     }
 
@@ -212,9 +211,8 @@ final class WarPage implements NationScreen.Page {
                 ui.button("Cancel", x + 14, y + h - 34, 100, Style.NORMAL, screen::closeModal);
                 ui.button(voting ? "Start the vote" : "Declare war for " + Ui.money(cost), x + 122, y + h - 34, w - 136, Style.DANGER, blocked, () -> {
                     screen.closeModal();
-                    String action = ally == null ? "declare " : "reinforce ";
-                    Nations.send("war " + action + (ally == null ? "" : Nations.word(ally.name()) + " ") + target.name());
-                    Nations.send("war " + action + "confirm");
+                    if (ally == null) Nations.sendConfirmed("war declare", target.name());
+                    else Nations.sendConfirmed("war reinforce", Nations.word(ally.name()) + " " + target.name());
                 });
             }
         };
