@@ -52,7 +52,10 @@
   Добавляй его в одном PR с Create Ore Excavation: без этого мода клиент при каждом запуске показывает экран с предупреждением.
 - Warring Nations перехватывает `/reload`: команда перечитывает его конфиг, а не рецепты и скрипты. С `commandNamespacePrefixEnabled = true` его команды уходят под `/wn`, и `/reload` снова работает. Но после любой перезагрузки datapacks все команды Warring Nations пропадают до рестарта сервера.
 - Nether и End закрыты файлами в `kubejs/`. Уже зажженные порталы и уже сгенерированные strongholds остаются, поэтому карту мира создаем после этого изменения. Админ по-прежнему может попасть туда командой.
-- По умолчанию в Warring Nations создание нации и объявление войны ждут одобрения админа (`requireNationApproval`, `requireWarApproval`).
+- По умолчанию в Warring Nations создание нации и объявление войны ждут одобрения админа (`requireNationApproval`, `requireWarApproval`). В паке выключено.
+- В Warring Nations 4.0.0 админ не может создать нацию: `/nation create <название> <игрок>` перехватывает команда игрока. А с `suppressFtbCommands = true` нации не создаются совсем, потому что FTB Teams проверяет, доступна ли игроку `/ftbteams party create`. Обе проблемы обходит `/newnation` из `nation_rules.js`.
+- Типы войн Warring Nations читает из `config/warringnations/war_types/`, а не из datapacks. Файл с тем же `id` заменяет встроенный.
+- Тип войны `breach` в Warring Nations считает целью не столицу, а самый северо-западный приват, поэтому мы его не используем.
 - Circuit Design Table из Power Grid 0.6.2 не читает свои данные после перезагрузки чанка (NullPointerException), содержимое, скорее всего, теряется.
 - Рецепт `createimmersivetacz:nitropowder_fluid` не загружается без Create Big Cannons.
 

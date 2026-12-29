@@ -21,6 +21,14 @@ file = "config/reviveme/reviveme-items.json"
 hash = "269dae50ea0be56418c50d51259910d64bfb3145c14c6f1d51b9e4c27e66d19d"
 
 [[files]]
+file = "config/warring-nations/wn-core-server.toml"
+hash = "f8ad57e4db01abf295cc599220fdf273fbaa70cb5fd1514222b74eaefd5d72cb"
+
+[[files]]
+file = "config/warringnations/war_types/chunk_capture.json"
+hash = "ae8871f65a6f88910da87d5ff5c0fc9e4eb5009bd5e8397dcf1a96ea5399f7de"
+
+[[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
@@ -291,6 +299,14 @@ hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 [[files]]
 file = "kubejs/server_scripts/gun_balance.js"
 hash = "248627b615c9d2b96a07fb9c856263a87ba1bf3d22c691650505712fa76a7f94"
+
+[[files]]
+file = "kubejs/server_scripts/nation_rules.js"
+hash = "bc5c9f56b10b04a57a87edd5f64c670a206c863ab5494b2a1c8f9b9fa234e2ec"
+
+[[files]]
+file = "kubejs/server_scripts/peace_time.js"
+hash = "74a393ef760ed561f808a4e092cb44076d6f35d55184d1ca4d568b9da5bf252f"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
