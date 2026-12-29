@@ -1,0 +1,36 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "sts_nation_ui"
+version = "1.0.0"
+displayName = "Steal the Sun: Nation Screens"
+authors = "Steal the Sun"
+description = '''
+Our own nation, war and diplomacy screens for Warring Nations. Reads the client data of Warring Nations and sends its normal commands. On the server it only lets our scripts read war votes.
+'''
+
+[[mixins]]
+config = "sts_nation_ui.mixins.json"
+
+[[dependencies.sts_nation_ui]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.sts_nation_ui]]
+modId = "warringnations"
+type = "required"
+versionRange = "[4.0.0]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.sts_nation_ui]]
+modId = "ftbteams"
+type = "required"
+versionRange = "[2101.1.11,)"
+ordering = "AFTER"
+side = "BOTH"

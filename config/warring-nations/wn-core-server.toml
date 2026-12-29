@@ -86,11 +86,11 @@
 	#Percent of a nation's members who must vote before a war-declaration vote can resolve, for nations with warVoteRequired on
 	# Default: 50.0
 	# Range: 0.0 ~ 100.0
-	warVoteQuorumPercent = 50.0
+	warVoteQuorumPercent = 51.0
 	#Percent of CAST votes that must be yes for a war-declaration vote to pass once quorum is met
 	# Default: 50.0
 	# Range: 0.0 ~ 100.0
-	warVoteApprovalPercent = 50.0
+	warVoteApprovalPercent = 51.0
 	#Ticks a live war-declaration vote stays open before it's tallied on whatever turnout it has (6000 = 5 min)
 	# Default: 6000
 	# Range: > 20
