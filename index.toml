@@ -742,7 +742,7 @@ hash = "d5f57cb262d501eef5bd38145306a757f721e5e347b3f85f707846adaadc181f"
 
 [[files]]
 file = "kubejs/server_scripts/research_team_sync.js"
-hash = "21cc366c5949f8a35326fa1979a6b72310f93c989f97bdf37c8e8617fb396d20"
+hash = "50d53eaddbb86f20db288eb9621366a9bb18298b785cea09062f3abed3373db1"
 
 [[files]]
 file = "kubejs/server_scripts/research_tree.js"
@@ -1268,8 +1268,8 @@ file = "mods/sts_nation_map-1.0.0.jar"
 hash = "3918b2af2645da398f864db340ef9b96c0a91293eaa665389e98f42ca65b5063"
 
 [[files]]
-file = "mods/sts_nation_ui-1.0.0.jar"
-hash = "37b4fe1a62ab356700de3617496716fe1b9bcc7e7c39b95a08596409fe6c0faa"
+file = "mods/sts_nation_ui-1.1.0.jar"
+hash = "b452d88dfb6963145ac86dceb5613a4dcb63d5b82055bb46272b0e9c3e92c72d"
 
 [[files]]
 file = "mods/sts_numismatics_fix-1.0.0.jar"

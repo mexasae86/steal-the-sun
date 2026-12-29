@@ -19,6 +19,10 @@ final class NationPage implements NationScreen.Page {
         land(ui, x + third + 6, y, third);
         war(screen, ui, x + 2 * (third + 6), y, w - 2 * (third + 6));
         y += 60;
+        if (Research.INSTALLED) {
+            research(ui, x, y, w);
+            y += 60;
+        }
         int cards = bottom - y - 26;
         int half = (w - 6) / 2;
         treasury(screen, ui, x, y, half, cards);
@@ -85,12 +89,57 @@ final class NationPage implements NationScreen.Page {
         ui.onClick(x, y, w, 54, () -> screen.open(Tab.WAR));
     }
 
+    /** Исследования у нации общие: research_team_sync.js держит команду Researchd равной нации. */
+    private void research(Ui ui, int x, int y, int w) {
+        List<Research.Entry> queue = Research.queue();
+        ui.card(x, y, w, 54);
+        ui.label(Icon.FLASK, "Research", x + 8, y + 8);
+        ui.button("Open tree", x + w - 78, y + 24, 70, Style.NORMAL, Research::openTree);
+        boolean box = Settings.researchBox();
+        ui.toggle("Show while playing", x + w - 118, y + 5, 110, box, null, () -> Settings.researchBox(!box));
+        if (queue.isEmpty()) {
+            ui.text("Nothing chosen. Pick a research in the tree.", x + 8, y + 30, w - 96, Ui.ORANGE);
+            return;
+        }
+        Research.Entry now = queue.get(0);
+        slot(ui, now, x + 8, y + 22, false);
+        String percent = Math.round(now.progress() * 100) + "%";
+        ui.text(now.name(), x + 38, y + 24, 122, Ui.INK);
+        ui.right(percent, x + 160, y + 37, Ui.MUTED);
+        ui.bar(x + 38, y + 37, 94, 7, now.progress(), Ui.GOLD);
+        if (queue.size() == 1) return;
+        ui.text("Next", x + 174, y + 8, Ui.MUTED);
+        for (int i = 1; i < Math.min(queue.size(), 7); i++) slot(ui, queue.get(i), x + 174 + (i - 1) * 28, y + 22, true);
+    }
+
+    /** Клик открывает исследование в дереве, крестик на следующих убирает из очереди. */
+    private static void slot(Ui ui, Research.Entry entry, int x, int y, boolean removable) {
+        boolean over = ui.hover(x, y, 24, 24);
+        ui.box(x, y, 24, 24, over ? Ui.lighten(Style.NORMAL.fill) : Style.NORMAL.fill, over ? Ui.INK : Style.NORMAL.line);
+        entry.icon(ui.g, x + 4, y + 4);
+        if (removable && over) {
+            boolean cross = ui.hover(x + 13, y, 11, 11);
+            ui.g.pose().pushPose();
+            ui.g.pose().translate(0, 0, 200); // поверх предмета
+            ui.box(x + 13, y, 11, 11, cross ? Style.DANGER.fill : Ui.OUTLINE, Style.DANGER.line);
+            ui.text("x", x + 16, y + 1, Style.DANGER.text);
+            ui.g.pose().popPose();
+            ui.onClick(x + 13, y, 11, 11, entry::remove);
+            if (cross) {
+                ui.hint(x, y, 24, 24, "Take " + entry.name() + " out of the queue, with everything that needs it.");
+                return;
+            }
+        }
+        ui.hint(x, y, 24, 24, entry.name());
+        ui.onClick(x, y, 24, 24, entry::openInTree);
+    }
+
     private void treasury(NationScreen screen, Ui ui, int x, int y, int w, int h) {
         ui.card(x, y, w, h);
         ui.label(Icon.COIN, "Treasury", x + 8, y + 8);
         ui.text(Ui.money(ServerData.treasury()), x + 8, y + 24, w - 16, Ui.GOLD);
         int cost = ServerData.rule("warCost");
-        ui.wrap(cost > 0 ? "Declaring a war costs " + Ui.money(cost) + "." : "Wars are free.", x + 8, y + 38, w - 16, 2, Ui.MUTED);
+        if (h >= 78) ui.wrap(cost > 0 ? "Declaring a war costs " + Ui.money(cost) + "." : "Wars are free.", x + 8, y + 38, w - 16, 2, Ui.MUTED);
         int half = (w - 22) / 2;
         ui.button("Deposit", x + 8, y + h - 28, half, Style.PRIMARY, () -> screen.show(Modal.amount(true)));
         ui.button("Withdraw", x + 14 + half, y + h - 28, half, Style.NORMAL,

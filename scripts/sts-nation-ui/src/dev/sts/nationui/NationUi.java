@@ -7,7 +7,9 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.client.event.ClientChatReceivedEvent;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.CustomizeGuiOverlayEvent;
@@ -19,9 +21,11 @@ import net.neoforged.neoforge.common.NeoForge;
 @Mod(value = "sts_nation_ui", dist = Dist.CLIENT)
 public final class NationUi {
     private static final String WN = "dev.tacyeet.warringnations.client.screen.";
+    private static final String RESEARCH_TEAM = "com.portingdeadmods.researchd.client.screens.team.";
     private static final String FTB = "dev.ftb.mods.ftbteams.client.gui.";
 
-    public NationUi(IEventBus bus) {
+    public NationUi(IEventBus bus, ModContainer mod) {
+        mod.registerConfig(ModConfig.Type.CLIENT, Settings.SPEC);
         bus.addListener(RegisterGuiLayersEvent.class, event ->
             event.registerAboveAll(ResourceLocation.fromNamespaceAndPath("sts_nation_ui", "war"), (graphics, delta) -> WarHud.draw(graphics)));
         NeoForge.EVENT_BUS.addListener(ScreenEvent.Opening.class, NationUi::replace);
@@ -39,6 +43,7 @@ public final class NationUi {
         NeoForge.EVENT_BUS.addListener(ClientPlayerNetworkEvent.LoggingOut.class, event -> {
             ServerData.clear();
             WarHud.forget();
+            Research.forget();
         });
     }
 
@@ -47,6 +52,10 @@ public final class NationUi {
         if (next instanceof IScreenWrapper wrapper) {
             String name = wrapper.getGui().getClass().getName();
             if (name.equals(FTB + "MyTeamScreen") || name.equals(FTB + "CreatePartyScreen")) event.setNewScreen(NationScreen.reopened());
+            return;
+        }
+        if (next != null && next.getClass().getName().startsWith(RESEARCH_TEAM)) {
+            event.setNewScreen(new NationScreen(Tab.MEMBERS)); // команда исследований — это нация, отдельно в нее не вступают
             return;
         }
         if (next == null || !next.getClass().getName().startsWith(WN)) return;
