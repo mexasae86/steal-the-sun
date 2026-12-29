@@ -50,7 +50,7 @@ hash = "cd287d880f541a790b433bb5fc18dbb411c97f5aa3bc9cecd04ff72cc2164ea9"
 
 [[files]]
 file = "config/warring-nations/wn-core-server.toml"
-hash = "691d2dbda3b06d7216d52e834295d0fcba293e38080416da1dc058d2c7ae8f0c"
+hash = "19443fa91bf8df50deaef70d8d8fc48b194e60da657ad695d0ef2672d8a37633"
 
 [[files]]
 file = "config/warringnations/war_types/chunk_capture.json"
@@ -363,6 +363,10 @@ hash = "969a25e8afd4f93057759a81d0604ada18ebe351b0774115a432c1b89ac89cfc"
 [[files]]
 file = "kubejs/client_scripts/hide_materials.js"
 hash = "1cdaf553eb6c7afc234a93e70ca995ab443fccee49dcf005210c7fde2907d7fc"
+
+[[files]]
+file = "kubejs/client_scripts/nation_ui.js"
+hash = "205c2f269fa6161c519b06dd26261d043812e1e4174cf28240d7d03283ef3aee"
 
 [[files]]
 file = "kubejs/data/create/worldgen/placed_feature/zinc_ore.json"
@@ -706,7 +710,7 @@ hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
 
 [[files]]
 file = "kubejs/server_scripts/nation_rules.js"
-hash = "064003711574d14fa4d8a3573f0e8709d09061342ba9edef077791e03a34c382"
+hash = "aae8b4dfa7a5db1d08bc314bc987a7fe820920212aa482da5d8199226d288ff0"
 
 [[files]]
 file = "kubejs/server_scripts/nation_shops.js"
@@ -715,6 +719,10 @@ hash = "ddfa6543b04b96086f8f0a18dacbe1775c29c1cffb1fa8a1cd8c280ea9de2f0d"
 [[files]]
 file = "kubejs/server_scripts/nation_treasury.js"
 hash = "b9a484f30f8dd234e055b6497301be54e5f91c1a7e1c998440267e3681278e52"
+
+[[files]]
+file = "kubejs/server_scripts/nation_ui.js"
+hash = "f6f45397558788bc72e4de696bc5eb9f37df46c04b612f84a18a3e9e050d3461"
 
 [[files]]
 file = "kubejs/server_scripts/peace_time.js"
@@ -1254,6 +1262,14 @@ metafile = true
 [[files]]
 file = "mods/sts_claim_fire_fix-1.0.0.jar"
 hash = "7f7c077431d25b3105286d5ff15cd4a3f3e0fc5c3b2cb26ccc9722778ab20cea"
+
+[[files]]
+file = "mods/sts_nation_map-1.0.0.jar"
+hash = "78d6b41a7aea0dde79ff438edca808873ca2fa001f307da7dbadedaa86a6357e"
+
+[[files]]
+file = "mods/sts_nation_ui-1.0.0.jar"
+hash = "37b4fe1a62ab356700de3617496716fe1b9bcc7e7c39b95a08596409fe6c0faa"
 
 [[files]]
 file = "mods/sts_numismatics_fix-1.0.0.jar"

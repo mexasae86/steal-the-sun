@@ -63,7 +63,7 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Researchd | 0.4 | progression | Дерево как в Factorio; одобрен в #129, пока только в `alpha1`: дерево ждет пунктов 1–3 из #129; только если spike пройдет с 2 командами и 4 игроками | `OFFLINE` | `берем` |
+| Researchd | 0.4 | progression | Дерево как в Factorio; одобрен в #129. Проверен на облачном сервере с двумя командами; с 4 игроками еще нет | `OFFLINE` | `берем` |
 | sts_researchd_sync | 0.4 | progression | Наш mixin-мод для Researchd 1.2.5, восемь исправлений: `docs/LOCAL-PATCHES.md` | raw jar | `берем` |
 | FTB Quests | 0.3 | progression | Альтернатива в D4, плюс сюжет и flavor text |  | `кандидат` |
 | ProgressiveStages | 0.3 | progression | Recipe stages для варианта с FTB Quests |  | `кандидат` |
@@ -309,7 +309,7 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `берем` |
-| Midgard | 0.3, 0.4 | foundation | Биомы и деревья, ставить до создания мира. Команда одобрила в #129. Пока только в `alpha1`: автор запретил сторонние загрузки, поэтому `packwiz-installer` не скачивает jar ни игрокам, ни в деплое (#175). Сборка 1.1 с CurseForge |  | `берем` |
+| Midgard | 0.3, 0.4 | foundation | Биомы и деревья, ставить до создания мира. Команда одобрила в #129. Сборка 1.1 с CurseForge лежит в репо как jar, потому что автор закрыл загрузку через API (#175, `docs/LOCAL-PATCHES.md`) |  | `берем` |
 | Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (`docs/REGIONS.md`). Oh The Trees You'll Grow — ровно 5.2.0: с 5.2.1 Midgard не запускается |  | `берем` |
 | Leaves Be Gone | 0.3, 0.4 | quality | Быстрое опадание листвы |  | `берем` |
 | Falling Leaves | 0.3, 0.4 | quality | Падающие листья |  | `позже` |
