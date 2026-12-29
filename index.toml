@@ -41,6 +41,10 @@ file = "config/reviveme/reviveme-items.json"
 hash = "269dae50ea0be56418c50d51259910d64bfb3145c14c6f1d51b9e4c27e66d19d"
 
 [[files]]
+file = "config/servercore/config.yml"
+hash = "37412d3c768ced3a6d9cff6fc929b30d6e394a5583822f6b4c1d51553b45195d"
+
+[[files]]
 file = "config/tacz-common.toml"
 hash = "cd287d880f541a790b433bb5fc18dbb411c97f5aa3bc9cecd04ff72cc2164ea9"
 
