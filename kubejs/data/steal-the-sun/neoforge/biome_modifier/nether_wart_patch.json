@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#steal-the-sun:region/swamp",
+  "features": "steal-the-sun:nether_wart_patch",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 24.0,
+  "amountMultiplierMin": 8.0,
+  "biomeWhitelist": "steal-the-sun:region/plains_forest",
+  "finite": "default",
+  "icon": {
+    "count": 1,
+    "id": "create:raw_zinc"
+  },
+  "name": "{\"translate\":\"item.create.raw_zinc\"}",
+  "placement": {
+    "salt": 1768524180,
+    "separation": 12,
+    "spacing": 44
+  },
+  "priority": 0
+}
