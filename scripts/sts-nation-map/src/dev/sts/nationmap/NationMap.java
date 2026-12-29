@@ -92,6 +92,13 @@ public class NationMap {
         @Override public Type<State> type() { return TYPE; }
     }
 
+    /** Xaero is ready to take tiles. mapId is kept in its map folder, so a deleted or new folder has another one. */
+    public record Ready(UUID mapId) implements CustomPacketPayload {
+        static final Type<Ready> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(MODID, "ready"));
+        static final StreamCodec<RegistryFriendlyByteBuf, Ready> CODEC = StreamCodec.of((b, p) -> b.writeUUID(p.mapId), b -> new Ready(b.readUUID()));
+        @Override public Type<Ready> type() { return TYPE; }
+    }
+
     /** The client has uploaded everything it explored before. */
     public record OldDone() implements CustomPacketPayload {
         static final Type<OldDone> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(MODID, "old_done"));
@@ -108,6 +115,7 @@ public class NationMap {
     private static final Set<UUID> GAVE_OLD = new HashSet<>();
     /** Online player -> the nation the client was told about. */
     private static final Map<UUID, Optional<UUID>> TOLD = new HashMap<>();
+    private static final Map<UUID, UUID> MAP_IDS = new HashMap<>();
     private static final Map<UUID, int[]> UPLOADS_LEFT = new HashMap<>();
     private static Path folder;
     /** Player -> tick of the batch that is not confirmed yet. */
@@ -128,6 +136,10 @@ public class NationMap {
         var r = event.registrar("1");
         r.playToServer(Upload.TYPE, Upload.CODEC, NationMap::onUpload);
         r.playToServer(Ack.TYPE, Ack.CODEC, NationMap::onAck);
+        r.playToServer(Ready.TYPE, Ready.CODEC, (p, c) -> {
+            forgetProgress(c.player().getUUID());
+            MAP_IDS.put(c.player().getUUID(), p.mapId);
+        });
         r.playToServer(OldDone.TYPE, OldDone.CODEC, NationMap::onOldDone);
         r.playToClient(State.TYPE, State.CODEC, (p, c) -> NationMapClient.state(p));
         r.playToClient(Batch.TYPE, Batch.CODEC, (p, c) -> NationMapClient.receive(p));
@@ -156,12 +168,18 @@ public class NationMap {
         TOLD.clear();
         WAITING.clear();
         UPLOADS_LEFT.clear();
+        MAP_IDS.clear();
     }
 
     private static void forget(UUID player) {
-        WAITING.remove(player);
         TOLD.remove(player);
         UPLOADS_LEFT.remove(player);
+        MAP_IDS.remove(player);
+        forgetProgress(player);
+    }
+
+    private static void forgetProgress(UUID player) {
+        WAITING.remove(player);
         NATIONS.values().forEach(s -> s.endSession(player));
     }
 
@@ -180,7 +198,8 @@ public class NationMap {
     private static void onAck(Ack p, IPayloadContext c) {
         UUID player = c.player().getUUID();
         if (!p.saved) WAITING.remove(player);
-        if (p.nation.equals(nationOf(player))) mapOf(p.nation).confirm(player, p.upTo, p.saved);
+        UUID mapId = MAP_IDS.get(player);
+        if (mapId != null && p.nation.equals(nationOf(player))) mapOf(p.nation).confirm(player, mapId, p.upTo, p.saved);
     }
 
     private static void onOldDone(OldDone p, IPayloadContext c) {
@@ -208,9 +227,10 @@ public class NationMap {
             }
             Integer since = WAITING.get(id);
             if (since != null && now - since < RESEND_TICKS || player.level().dimension() != Level.OVERWORLD) continue;
-            if (nation == null) continue;
+            UUID mapId = MAP_IDS.get(id);
+            if (nation == null || mapId == null) continue;
             SharedMap s = mapOf(nation);
-            long upTo = s.position(id);
+            long upTo = s.position(id, mapId);
             int bytes = 0;
             List<Tile> tiles = new ArrayList<>();
             for (SharedMap.Stored t : s.after(upTo)) {
@@ -221,7 +241,7 @@ public class NationMap {
                 bytes += t.tile().data.length;
             }
             if (tiles.isEmpty()) {
-                s.confirm(id, upTo, false);
+                s.confirm(id, mapId, upTo, false);
                 continue;
             }
             for (Tile t : tiles) stat(player.getGameProfile().getName(), 0, t.data.length);

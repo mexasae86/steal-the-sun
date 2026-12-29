@@ -1,6 +1,9 @@
 package dev.sts.nationmap;
 
 import com.mojang.logging.LogUtils;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -10,6 +13,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.UUID;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.chunk.status.ChunkStatus;
@@ -42,6 +46,7 @@ public final class NationMapClient {
     private static NationMap.Batch current;
     /** Null until the server has told. */
     private static Boolean inNation;
+    private static boolean ready;
     /** Tiles to upload, one per chunk, and when each chunk was last uploaded. */
     private static final Map<Long, NationMap.Upload> OUT = new LinkedHashMap<>();
     private static final Map<Long, Long> SENT_AT = new HashMap<>();
@@ -92,7 +97,7 @@ public final class NationMapClient {
 
     private static void clear() {
         KNOWN.clear(); OUT.clear(); SENT_AT.clear(); TODO.clear(); UNSAVED.clear(); TOUCHED.clear();
-        current = null; inNation = null; oldRegions = null;
+        current = null; inNation = null; ready = false; oldRegions = null;
     }
 
     /** At most UPLOADS_PER_TICK tiles, and a tile that was sent before waits: kelp and crops change a tile all the time. */
@@ -127,7 +132,7 @@ public final class NationMapClient {
 
     private static void frame() {
         reportSaved();
-        if (current == null && oldRegions == null) return;
+        if (current == null && oldRegions == null && (ready || inNation == null)) return;
         WorldMapSession session = WorldMapSession.getCurrentSession();
         if (session == null || !session.isUsable()) return;
         MapProcessor map = session.getMapProcessor();
@@ -138,8 +143,9 @@ public final class NationMapClient {
                 || !map.isCurrentMultiworldWritable() || map.getWorld() == null || map.isCurrentMapLocked() || map.getMapWorld().isCacheOnlyMode()
                 || map.getWorld() != Minecraft.getInstance().level || map.getWorld().dimension() != Level.OVERWORLD
                 || map.getMapWorld().getCurrentDimensionId() != Level.OVERWORLD) return;
+            if (!ready) sayReady(map);
             if (current == null) {
-                uploadOld(map, start);
+                if (oldRegions != null) uploadOld(map, start);
                 return;
             }
             for (int n = TODO.size(); n > 0 && System.nanoTime() - start < FRAME_BUDGET_NANOS; n--) {
@@ -185,6 +191,23 @@ public final class NationMapClient {
         }
         region.registerVisit();
         return region.isResting();
+    }
+
+    private static void sayReady(MapProcessor map) {
+        ready = true;
+        UUID id = UUID.randomUUID();
+        try {
+            Path file = map.getMapSaveLoad().getMWSubFolder(map.getCurrentWorldId(), map.getCurrentDimId(), map.getCurrentMWId()).resolve("sts_nation_map.id");
+            String old = Files.exists(file) ? Files.readString(file).trim() : "";
+            if (old.matches("[0-9a-f-]{36}")) id = UUID.fromString(old);
+            else {
+                Files.createDirectories(file.getParent());
+                Files.writeString(file, id.toString());
+            }
+        } catch (IOException e) {
+            LOG.warn("[sts_nation_map] cannot read the map id, the whole nation map is sent again", e);
+        }
+        PacketDistributor.sendToServer(new NationMap.Ready(id));
     }
 
     /** Goes through the player's own map region by region and queues its tiles. */

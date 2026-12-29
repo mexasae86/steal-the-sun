@@ -30,11 +30,15 @@ final class SharedMap {
 
     record Stored(long seq, UUID author, NationMap.Tile tile) {}
 
+    /** mapId names the map folder on the player's computer: after a reinstall it is a new one and everything is sent again. */
+    private record Progress(UUID mapId, long upTo) {}
+
     private final Path tilesFile, membersFile;
     private final Map<Long, Stored> byChunk = new HashMap<>();
     private final TreeMap<Long, Stored> bySeq = new TreeMap<>();
     /** What a member has on the disk, and what was put on the map in this session (lost if the game crashes). */
-    private final Map<UUID, Long> saved = new HashMap<>(), shown = new HashMap<>();
+    private final Map<UUID, Progress> saved = new HashMap<>();
+    private final Map<UUID, Long> shown = new HashMap<>();
     private final List<Stored> toWrite = new ArrayList<>();
     private long lastSeq;
     private boolean rewrite, membersChanged;
@@ -64,12 +68,17 @@ final class SharedMap {
 
     Iterable<Stored> after(long seq) { return bySeq.tailMap(seq, false).values(); }
 
-    long position(UUID player) { return Math.max(saved.getOrDefault(player, 0L), shown.getOrDefault(player, 0L)); }
+    long position(UUID player, UUID mapId) {
+        Progress p = saved.get(player);
+        return Math.max(p != null && p.mapId.equals(mapId) ? p.upTo : 0, shown.getOrDefault(player, 0L));
+    }
 
-    void confirm(UUID player, long upTo, boolean onDisk) {
+    void confirm(UUID player, UUID mapId, long upTo, boolean onDisk) {
         if (upTo > lastSeq) return;
-        (onDisk ? saved : shown).merge(player, upTo, Math::max);
-        membersChanged |= onDisk;
+        if (onDisk) {
+            saved.merge(player, new Progress(mapId, upTo), (a, b) -> a.mapId.equals(b.mapId) && a.upTo > b.upTo ? a : b);
+            membersChanged = true;
+        } else shown.merge(player, upTo, Math::max);
     }
 
     void endSession(UUID player) { shown.remove(player); }
@@ -98,7 +107,7 @@ final class SharedMap {
             }
             if (membersChanged) {
                 Path tmp = membersFile.resolveSibling(membersFile.getFileName() + ".tmp");
-                Files.write(tmp, saved.entrySet().stream().map(e -> e.getKey() + " " + e.getValue()).toList());
+                Files.write(tmp, saved.entrySet().stream().map(e -> e.getKey() + " " + e.getValue().mapId + " " + e.getValue().upTo).toList());
                 Files.move(tmp, membersFile, StandardCopyOption.REPLACE_EXISTING);
                 membersChanged = false;
             }
@@ -148,7 +157,7 @@ final class SharedMap {
         if (Files.exists(membersFile)) try {
             for (String line : Files.readAllLines(membersFile)) {
                 String[] p = line.split(" ");
-                saved.put(UUID.fromString(p[0]), Math.min(Long.parseLong(p[1]), lastSeq));
+                saved.put(UUID.fromString(p[0]), new Progress(UUID.fromString(p[1]), Math.min(Long.parseLong(p[2]), lastSeq)));
             }
         } catch (IOException | RuntimeException e) {
             LOG.warn("[sts_nation_map] cannot read {}, members get the whole map again", membersFile, e);
@@ -159,6 +168,6 @@ final class SharedMap {
 
     @Override public String toString() {
         return "tiles=" + byChunk.size() + " bytes=" + byChunk.values().stream().mapToLong(t -> t.tile.data().length).sum()
-            + " lastSeq=" + lastSeq + " saved=" + saved.values() + " shown=" + shown.values();
+            + " lastSeq=" + lastSeq + " saved=" + saved.values().stream().map(Progress::upTo).toList() + " shown=" + shown.values();
     }
 }
