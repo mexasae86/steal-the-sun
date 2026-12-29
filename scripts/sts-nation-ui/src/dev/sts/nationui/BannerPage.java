@@ -16,6 +16,8 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.function.Consumer;
+import java.util.function.Supplier;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.network.chat.Component;
@@ -57,6 +59,7 @@ final class BannerPage implements NationScreen.Page {
     private boolean stroke;
     private int lastX, lastY;
     private boolean designs;
+    private static volatile boolean fileWindow;
 
     BannerPage() {
         int[] own = Nations.own() == null ? null : Nations.own().customBanner();
@@ -99,8 +102,9 @@ final class BannerPage implements NationScreen.Page {
         int bottom = y + h - Ui.BUTTON;
         ui.button("Ready designs", right, bottom - 50, x + w - right, Style.NORMAL, () -> designs = true);
         int half = (x + w - right - 6) / 2;
-        ui.button("Open file", right, bottom - 25, half, Style.NORMAL, () -> load(screen));
-        ui.button("Save file", right + half + 6, bottom - 25, half, Style.NORMAL, () -> store(screen));
+        String choosing = fileWindow ? "A file window is already open." : null;
+        ui.button("Open file", right, bottom - 25, half, Style.NORMAL, choosing, () -> load(screen));
+        ui.button("Save file", right + half + 6, bottom - 25, half, Style.NORMAL, choosing, () -> store(screen));
         ui.button("Cancel", right, bottom, 62, Style.NORMAL, () -> screen.open(Tab.SETTINGS));
         ui.button("Save banner", right + 68, bottom, x + w - right - 68, Style.PRIMARY, () -> {
             Nations.sent();
@@ -331,9 +335,28 @@ final class BannerPage implements NationScreen.Page {
         for (int i = 0; i < pixels.length; i++) if (paintable(i % WIDTH, i / WIDTH)) pixels[i] = next[i];
     }
 
+    /** Окно выбора файла ждет игрока, поэтому живет в своем потоке: иначе игра замирает и сервер отключает игрока. */
+    private static void chooseFile(Supplier<String> window, Consumer<String> then) {
+        fileWindow = true;
+        Thread thread = new Thread(() -> {
+            String file = null;
+            try {
+                file = window.get();
+            } finally {
+                fileWindow = false;
+            }
+            String chosen = file;
+            if (chosen != null) Minecraft.getInstance().execute(() -> then.accept(chosen));
+        }, "sts_nation_ui file window");
+        thread.setDaemon(true);
+        thread.start();
+    }
+
     private void load(NationScreen screen) {
-        String file = TinyFileDialogs.tinyfd_openFileDialog("Open a 16x32 PNG", null, null, null, false);
-        if (file == null) return;
+        chooseFile(() -> TinyFileDialogs.tinyfd_openFileDialog("Open a 16x32 PNG", null, null, null, false), file -> read(screen, file));
+    }
+
+    private void read(NationScreen screen, String file) {
         try (InputStream in = java.nio.file.Files.newInputStream(Path.of(file)); NativeImage image = NativeImage.read(in)) {
             if (image.getWidth() != WIDTH || image.getHeight() != HEIGHT) {
                 screen.reply(Component.literal("The picture must be 16x32 pixels, this one is " + image.getWidth() + "x" + image.getHeight() + "."));
@@ -349,8 +372,10 @@ final class BannerPage implements NationScreen.Page {
     }
 
     private void store(NationScreen screen) {
-        String file = TinyFileDialogs.tinyfd_saveFileDialog("Save the banner", "banner.png", null, null);
-        if (file == null) return;
+        chooseFile(() -> TinyFileDialogs.tinyfd_saveFileDialog("Save the banner", "banner.png", null, null), file -> write(screen, file));
+    }
+
+    private void write(NationScreen screen, String file) {
         try (NativeImage image = new NativeImage(WIDTH, HEIGHT, true)) {
             for (int i = 0; i < pixels.length; i++) image.setPixelRGBA(i % WIDTH, i / WIDTH, WnBannerRenderer.toNativeImageFormat(pixels[i]));
             image.writeToFile(Path.of(file));

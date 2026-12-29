@@ -38,6 +38,7 @@ public final class NationUi {
                 event.setCanceled(true);
                 return;
             }
+            Nations.answerConfirm(event.getMessage().getString());
             if (!event.isOverlay() && Nations.awaitsReply() && Minecraft.getInstance().screen instanceof NationScreen screen) screen.reply(event.getMessage());
         });
         NeoForge.EVENT_BUS.addListener(ClientPlayerNetworkEvent.LoggingOut.class, event -> {

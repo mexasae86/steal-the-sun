@@ -41,7 +41,10 @@ final class SettingsPage implements NationScreen.Page {
             ui.button("Disband the nation", px, y + h - 20, pw, Style.DANGER, Nations.ownWars().isEmpty() ? null : "End your wars first.",
                 () -> screen.show(Modal.confirm("Disband " + own.name() + " forever?",
                     "All land becomes free, everyone loses the nation's research, and the treasury goes to you. Only an admin can make a new nation.",
-                    "Disband", () -> Nations.send("nation disband"))));
+                    "Disband", () -> {
+                        Nations.send("nation disband");
+                        Nations.send("nation disband confirm");
+                    })));
         }
     }
 
