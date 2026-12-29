@@ -63,8 +63,8 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Researchd | 0.4 | progression | Дерево как в Factorio; только если spike пройдет с 2 командами и 4 игроками | `OFFLINE` | `кандидат` |
-| sts_researchd_sync | 0.4 | progression | Наш mixin-мод для Researchd 1.2.5; raw jar, нужен `LOCAL-PATCHES.md` и OK design lead | raw jar | `кандидат` |
+| Researchd | 0.4 | progression | Дерево как в Factorio; одобрен в #129, пока только в `alpha1`: дерево ждет пунктов 1–3 из #129; только если spike пройдет с 2 командами и 4 игроками | `OFFLINE` | `берем` |
+| sts_researchd_sync | 0.4 | progression | Наш mixin-мод для Researchd 1.2.5; raw jar, нужен `LOCAL-PATCHES.md` и OK design lead | raw jar | `берем` |
 | FTB Quests | 0.3 | progression | Альтернатива в D4, плюс сюжет и flavor text |  | `кандидат` |
 | ProgressiveStages | 0.3 | progression | Recipe stages для варианта с FTB Quests |  | `кандидат` |
 | FTB Library | 0.3, 0.4 | lib | Для модов FTB |  | `по родителю` |
@@ -190,7 +190,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Corpse + Corpse x Curios compat | 0.3, 0.4 | war | Снаряжение остается на трупе (charter 6) |  | `берем` |
 | Saros Player Ragdoll | 0.4 | war | Ragdoll при смерти | `D9` | `нет` |
-| [Revive Me!](https://modrinth.com/mod/revive-me) | новый | war | Downed и revive, 50+ настроек; нужен Invocore. Проверяем первым в #92: на облачном сервере работает, нативных библиотек не просит, на exaroton еще не проверен | проверить на сервере | `кандидат` |
+| [Revive Me!](https://modrinth.com/mod/revive-me) | новый | war | Downed и revive, 50+ настроек; нужен Invocore. Стоит в паке (#92): на облачном сервере с двумя клиентами работает, нативных библиотек нет. Не проверен на exaroton | проверить на сервере | `берем` |
 | [Second Wind!](https://www.curseforge.com/minecraft/mc-mods/secondwind) | новый | war | Запасной вариант для #92. Страница говорит только о revive союзниками; есть самовосстановление за килл, которого нет в `docs/COMBAT.md` | проверить на сервере | `кандидат` |
 | [PlayerRevive](https://modrinth.com/mod/playerrevive) | новый | war | Downed с кровотечением (CreativeMD); вернемся, если первые два не пройдут spike | проверить на сервере | `нет` |
 | [Simple Revive](https://modrinth.com/mod/player-revive) | новый | war | Минимальный downed и revive; вернемся, если первые два не пройдут spike |  | `нет` |
@@ -309,8 +309,8 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `берем` |
-| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; решает #121 вместе с регионами, до создания мира |  | `кандидат` |
-| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (#121) |  | `кандидат` |
+| Midgard | 0.3, 0.4 | foundation | Биомы и деревья, ставить до создания мира. Команда одобрила в #129. Пока только в `alpha1`: автор запретил сторонние загрузки, поэтому `packwiz-installer` не скачивает jar ни игрокам, ни в деплое (#175) |  | `берем` |
+| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (#121) |  | `берем` |
 | Leaves Be Gone | 0.3, 0.4 | quality | Быстрое опадание листвы |  | `берем` |
 | Falling Leaves | 0.3, 0.4 | quality | Падающие листья |  | `позже` |
 | Vista | 0.4 | quality | Мониторы и камеры; не в Alpha 1 (`docs/TIERS.md`) | `D3` | `позже` |

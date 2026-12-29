@@ -9,6 +9,18 @@ file = "config/fml.toml"
 hash = "7954dd01ad42e110c9b881db58a99495824ef937ffe559d36d7337629dcc993a"
 
 [[files]]
+file = "config/numismatics-server.toml"
+hash = "1aa9b3aea014d765c49c6086434e2e2c07d3cca09098db9fbeee4626d9c150c5"
+
+[[files]]
+file = "config/reviveme/reviveme-common.toml"
+hash = "c4fa2f43577a2cf656245a015904526c39e703e963a16969aa0c83293ae707d8"
+
+[[files]]
+file = "config/reviveme/reviveme-items.json"
+hash = "269dae50ea0be56418c50d51259910d64bfb3145c14c6f1d51b9e4c27e66d19d"
+
+[[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
@@ -127,6 +139,10 @@ hash = "6646c89d15d5cc7e7a6826d2beb152ae2b1fecfba5a50961985d551e0ea0a5a2"
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/gui/logo.png"
 hash = "8076421df0b89fbcad8e989afe3a5c6a7f8fa4d97287177d35de1076f6507a4d"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/medkit.png"
+hash = "94a8f927d3787f5b68ff7e27d2b4c0f59470f4f2e55d6f862d67b49e45d8a000"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/science_pack/dark_top.png"
@@ -258,19 +274,31 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/server_scripts/claim_shops.js"
-hash = "ce639fc03e0bd69803041eef6be15a97272f4296a1861299a3c941d33309a93c"
+hash = "2f988076f8cf8aef4fc0de00b47556e88d68c53866d2fbb923e8c5c8ee50da4d"
 
 [[files]]
 file = "kubejs/server_scripts/design_rules.js"
 hash = "0051d8033478ceb9e1b27d21c10fd8fc4770f60cf3f08b9a34aafce62c8c6ebd"
 
 [[files]]
+file = "kubejs/server_scripts/downed.js"
+hash = "06fc1451ac9e99b016fe0b85664ce682f1eadf550a52d89af4a6198575499a22"
+
+[[files]]
 file = "kubejs/server_scripts/fix_tags.js"
 hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
 [[files]]
+file = "kubejs/server_scripts/gun_balance.js"
+hash = "248627b615c9d2b96a07fb9c856263a87ba1bf3d22c691650505712fa76a7f94"
+
+[[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
 hash = "fd7cb98d9583bc9f5638c5007cbdba31027f3306947c79779725071db6f5a28d"
+
+[[files]]
+file = "kubejs/server_scripts/respawn_timer.js"
+hash = "6fd554679f1fad4690257d70ec7922b31830baa977888ab90f6a475e4a0aaed6"
 
 [[files]]
 file = "kubejs/server_scripts/unify_materials.js"
@@ -293,12 +321,20 @@ file = "kubejs/startup_scripts/materials.js"
 hash = "6337d16fb5f3a7834a038ac352193c69b08be8ee7cc28e984ed0fa9a170173d9"
 
 [[files]]
+file = "kubejs/startup_scripts/medkit.js"
+hash = "fe154021c6af812719646b7bd06ad76a4d0061f181ee7690f334dbd6d62ca75a"
+
+[[files]]
 file = "kubejs/startup_scripts/menu_logo.js"
 hash = "9d3700a210c7058837cc949d2a44c646b4b40b0a55a3f0a8dc93b35c7ebd5ba2"
 
 [[files]]
 file = "kubejs/startup_scripts/science_packs.js"
 hash = "2e6b780f5b48894c26f36cab04a24cd6d9b7adb923e52237ac91cb7d77c54d68"
+
+[[files]]
+file = "kubejs/startup_scripts/shop_keepers.js"
+hash = "946727207544c0bbf842e5091ce27b19af79ac3cbb18d59a39dd006921b28405"
 
 [[files]]
 file = "mods/alternate-current.pw.toml"
@@ -511,6 +547,11 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/invocore-utility-mod.pw.toml"
+hash = "ea6933f4da94e3f5cd4979942de988fc4713d40cb938c88061b4d367d13c7d2c"
+metafile = true
+
+[[files]]
 file = "mods/iris-flw-compat.pw.toml"
 hash = "ed85b2ed42beb6523223eef6f0ae397ed29f8059b2bf5aa08d8598de04865614"
 metafile = true
@@ -641,6 +682,11 @@ hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
 metafile = true
 
 [[files]]
+file = "mods/revive-me.pw.toml"
+hash = "bf72a5da125b653457f91a85cf2a9cedd03e739935da444b578d996fef051986"
+metafile = true
+
+[[files]]
 file = "mods/rhino.pw.toml"
 hash = "2e8064e6ac6f707d6df65ee2738279ec31802ef70514584bb8c8a8ed2010f5f6"
 metafile = true
@@ -709,6 +755,10 @@ metafile = true
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
+
+[[files]]
+file = "mods/sts_numismatics_fix-1.0.0.jar"
+hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
 
 [[files]]
 file = "mods/tectonic.pw.toml"

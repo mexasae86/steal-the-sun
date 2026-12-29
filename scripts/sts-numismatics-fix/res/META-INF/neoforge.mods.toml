@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "sts_numismatics_fix"
+version = "1.0.0"
+displayName = "Steal the Sun: Numismatics Salepoint Fix"
+authors = "Steal the Sun"
+description = '''
+Stops a configured Numismatics 1.1.0 Salepoint from crashing a dedicated server.
+The Salepoint builds its goggles tooltip on the server. 1) The tooltip code asks the client for its font: the indent is now a fixed number of spaces.
+2) The full item tooltip runs client code of other mods (TaCZ): only the item name is used now. Clients are not changed.
+'''
+
+[[mixins]]
+config = "sts_numismatics_fix.mixins.json"
+
+[[dependencies.sts_numismatics_fix]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.sts_numismatics_fix]]
+modId = "numismatics"
+type = "required"
+versionRange = "[1.1.0,1.1.1)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.sts_numismatics_fix]]
+modId = "ponder"
+type = "required"
+versionRange = "[1.0.82,)"
+ordering = "AFTER"
+side = "BOTH"
