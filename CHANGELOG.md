@@ -4,9 +4,18 @@
 
 ## 0.1.0-dev (rebuild)
 
+- Убраны FastFurnace, FastWorkbench, FastSuite и их библиотека Placebo; Polymorph не берем: все четыре мода обходят блокировку рецептов Researchd (#90).
+- Проверены все рецепты полного набора модов (#128): список — в `docs/RECIPES.md`, `recipe_fixes.js` убирает бесконечный металл из провода, рецепты с одинаковой сеткой, оружие несуществующего пака и ингредиенты из Nether.
 - Docs: в `CONTRIBUTING.md` добавлена инструкция по локальному выделенному серверу и тесту вдвоем на одном компьютере (F3, #94). В `docs/DEPLOY.md` добавлено, на какой сервер идет деплой и как поставить tag в браузере (F4, #95).
 - Главное меню: вращающаяся панорама (завод у реки на фоне огромного солнца, снята в Minecraft) и логотип Steal the Sun вместо логотипа Minecraft. Желтые фразы (splash) убраны. Авторы построек указаны в README.
 - Скрипт правил дизайна (#98): нет зачарований, зелья только из белого списка, нет ender chest и других беспроводных хранилищ; списки — в `kubejs/startup_scripts/design_rules.js`.
+- Один владелец на каждый общий материал (#84, #128): `unify_materials.js` переводит 62 рецепта на вариант владельца и вырезает провода, генераторы и накопители TFMG; старые варианты скрыты в JEI (`hide_materials.js`). Списки — в `kubejs/startup_scripts/materials.js`.
+- Партия модов 6 (#137): Farmer's Delight, Sophisticated Backpacks и Storage, Design n' Decor, Copycats+, Tectonic, Jade, Iris и клиентские моды.
+- Партия модов 5 (#137): Steam 'n' Rails, Create Train Parts, Create Railways Navigator, Numismatics и Numismatics Utils; `claim_shops.js` пускает чужих к магазинам внутри claim.
+- Партия модов 4 (#137): Create Ore Excavation, Low-Heated, Ultimate Factory, Create Connected, Petrol's Parts и другие аддоны фабрик; `config/fml.toml` чинит падение KubeJS при старте.
+- Партия модов 3 (#137): TFMG Community Edition, Create: Power Grid, Create Metallurgy, Create Deco, KubeJS TFMG, LootJS; `fix_tags.js` чинит рецепты пластиковых труб TFMG.
+- Партия модов 2 (#137): TaCZ, Create: Immersive TaCZ Integration, манекен MmmMmmMmmMmm, Corpse и совместимость с Curios.
+- Партия модов 1 (#137): FTB Teams и Chunks, Warring Nations 4.0.0, Xaero's Minimap и World Map, Chunky; `war_protection.js` защищает приваты оффлайн-наций, до начала войны и от взрывов без автора.
 - Nether и End закрыты без мода: скрипт KubeJS не дает зажечь портал в Nether, strongholds больше не генерируются (только в новых чанках).
 - Docs: по итогам запуска всех модов `берем` в `docs/MODS.md` исправлены версии FTB для Warring Nations, убраны FTB Backups 3 (бэкапы делает exaroton) и NoDim, добавлены LootJS и KubeJS TFMG; у каждого общего материала один мод-владелец, Almost Unified убран (#84); в `docs/PITFALLS.md` добавлены найденные проблемы и исправление падения KubeJS.
 - Docs: документация приведена к текущему состоянию. В `docs/MODS.md` Polymorph, FastFurnace, FastWorkbench и FastSuite — `нет`, добавлены статус голосования (#129) и ссылки на скрипты; в `docs/FACTIONS.md`, `docs/COMBAT.md` и `docs/ECONOMY.md` записано, что показали тесты; в `docs/PLAN.md` и `CLAUDE.md` — деплой при merge и правило об одобрении модов.

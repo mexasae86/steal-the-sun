@@ -2,7 +2,7 @@
 
 Рабочий список для [#85](https://github.com/mexasae86/steal-the-sun/issues/85). Бюджет: около 80 модов, не считая библиотек.
 
-**Состояние:** Nikita просмотрел весь список, сейчас за него голосуют mexas и Aizen в [#129](https://github.com/mexasae86/steal-the-sun/issues/129#issuecomment-8066162281). До их OK ни один PR с модами (#138–#145) не вливаем. В `main` пока только первая партия (#130): Create, KubeJS, JEI и производительность. FastFurnace, FastWorkbench, FastSuite и Placebo еще лежат в `main`, их убирает #144. `кандидат` остался там, где выбор еще открыт: исследования (#90) и revive (#92). Midgard тоже `кандидат`, но уже входит в голосование.
+**Состояние:** mexas, Aizen и Nikita одобрили весь список в [#129](https://github.com/mexasae86/steal-the-sun/issues/129#issuecomment-8066162281). Моды из #138–#145 уже в `main`.
 
 **Как дать фидбек:** в #129, отдельным комментарием на каждый мод. Новый мод добавляйте строкой со статусом `кандидат` и причиной.
 
@@ -151,7 +151,7 @@
 | Paddle Wheels | 0.4 | progression | Гребные колеса |  | `позже` |
 | Create Treadmill | 0.4 | progression | Беговая дорожка |  | `нет` |
 | Create Quality of Life | 0.4 | quality | Удобства для Create | `D3` (shadow steel) | `позже` |
-| Create Fast Schematic Cannon | 0.4 | quality | Быстрая пушка схем |  | `берем` |
+| Create Fast Schematic Cannon | 0.4 | quality | Быстрая пушка схем | Пушка работает с обычной скоростью Create, поэтому мод не нужен (решение Nikita) | `нет` |
 | Schematic Checker, Blueprinted | 0.4 | quality | Схемы |  | `позже` |
 | Mech Trowel, Olaf's Relative Blocks | 0.4 | quality | Стройка | `D3` (шаблоны) | `позже` |
 | Create Factory Controller | 0.4 | progression | Один экран для всех factory gauge |  | `берем` |
