@@ -1074,9 +1074,8 @@ hash = "300d0f4c19cf41ec5e95c5b9c8f71b07721bdb4cd0375201a037755ddecd7113"
 metafile = true
 
 [[files]]
-file = "mods/midgardd.pw.toml"
-hash = "1982346573f60ab5b1188e1c91a2287392919ec5a7312a9cdc83f1de6a480d07"
-metafile = true
+file = "mods/midgard-1.1-1.21.1.jar"
+hash = "9a987d30abfca82a61e55bcc15ed81371f125cfe6ced660f601c1b02d03fa16b"
 
 [[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
