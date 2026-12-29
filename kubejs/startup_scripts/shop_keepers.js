@@ -10,6 +10,12 @@ NativeEvents.onEvent('highest', 'net.neoforged.neoforge.event.entity.player.Play
   if (player.getMainHandItem().getId() != 'create:shopping_list') return
   const ticker = $StockKeeper.getStockTickerPosition(event.getTarget())
   if (ticker == null) return
+  if (global.stsShopClosed(level.getServer(), player, level, ticker)) {
+    player.displayClientMessage(Text.red('This shop is closed to your nation during the war.'), true)
+    event.setCancellationResult('fail')
+    event.setCanceled(true)
+    return
+  }
   if ($StockKeeper.interactWithLogisticsManagerAt(player, level, ticker)) {
     event.setCancellationResult('success')
     event.setCanceled(true)
