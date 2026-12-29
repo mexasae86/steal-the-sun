@@ -23,6 +23,8 @@ const GUN_CALIBERS = {
 }
 
 // Берем файл оружия из пака TaCZ и меняем в нем только урон, пробитие и множитель в голову
+const SILENCERS = ['muzzle_silencer_knight_qd', 'muzzle_silencer_mirage', 'muzzle_silencer_phantom_s1', 'muzzle_silencer_ptilopsis', 'muzzle_silencer_sg', 'muzzle_silencer_socom_rc1', 'muzzle_silencer_ursus', 'muzzle_silencer_vulture', 'muzzle_silencer_wraith']
+
 ServerEvents.generateData('after_mods', event => {
   Object.keys(GUN_CALIBERS).forEach(caliber => {
     const balance = GUN_CALIBERS[caliber]
@@ -43,5 +45,12 @@ ServerEvents.generateData('after_mods', event => {
       extra.head_shot_multiplier = 1 // голову защищает шлем, отдельного множителя нет
       event.json('tacz:data/guns/' + name + '_data', gun)
     })
+  })
+  // Выстрел слышно на 256 блоков (config/tacz-common.toml) вместо 64. Глушитель вычитает блоки из этого числа,
+  // поэтому вычитаем еще 192: с глушителем слышно на те же 39-46 блоков, что и раньше
+  SILENCERS.forEach(name => {
+    const attachment = JsonIO.read('tacz/tacz_default_gun/data/tacz/data/attachments/' + name + '_data.json')
+    attachment.silence.distance_addend -= 192
+    event.json('tacz:data/attachments/' + name + '_data', attachment)
   })
 })

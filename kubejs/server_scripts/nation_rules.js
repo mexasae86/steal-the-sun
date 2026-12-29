@@ -3,11 +3,14 @@
 //  2. перемирие: отмена запускает срок уведомления, война раньше срока объявляется на весь сервер как нарушение;
 //  3. союзники не строят в чужом привате;
 //  4. админ создает нации командой /newnation <лидер> <название>;
-//  5. нет телепорта домой, отказа от PvP и вступления в нацию без админа.
+//  5. нет телепорта домой, отказа от PvP и вступления в нацию без админа;
+//  6. после войны те же две нации не могут объявить друг другу новую 48 часов;
+//     если одна сторона сдалась, другая может объявить сразу.
 // Настройки самого мода: config/warring-nations/wn-core-server.toml
 const NATION_RULES = {
   capitalHoldSeconds: 300,  // сколько держать чужую столицу без защитников в чанке
-  truceNoticeHours: 48      // срок уведомления после отмены перемирия, реальное время
+  truceNoticeHours: 48,     // срок уведомления после отмены перемирия, реальное время
+  warPauseHours: 48         // пауза между войнами одной пары наций, реальное время
 }
 
 const $WnSavedData = Java.loadClass('dev.tacyeet.warringnations.save.WnSavedDataIO')
@@ -35,10 +38,10 @@ function broadcast(server, text) {
   server.tell(Text.gold(text))
 }
 
-function tellNation(server, api, id, text, actionBar) {
+function tellNation(server, api, id, text) {
   api.nationById(UUID.fromString(id)).get().memberIds().forEach(member => {
     const player = server.playerList.getPlayer(member)
-    if (player) player.displayClientMessage(Text.gold(text), actionBar)
+    if (player) player.tell(Text.gold(text))
   })
 }
 
@@ -94,6 +97,8 @@ function capitalOf(server, api, id) {
   return home.reduce((best, claim) => distance(claim) < distance(best) ? claim : best)
 }
 
+const pairKey = (one, two) => [String(one), String(two)].sort().join('|')
+
 // Столица фиксируется в начале боев: перенести ее или снять приват посреди войны нельзя
 function startWar(server, api, war) {
   const capitals = {}
@@ -104,9 +109,9 @@ function startWar(server, api, war) {
     const place = `around ${capital.x * 16 + 8}, ${capital.z * 16 + 8}`
     tellNation(server, api, id, capital.chosen
       ? `The war has started. Your capital is the chunk ${place}. Lose it and you lose the war.`
-      : `The war has started. You have no capital, so the chunk ${place} counts as one. Lose it and you lose the war.`, false)
+      : `The war has started. You have no capital, so the chunk ${place} counts as one. Lose it and you lose the war.`)
   })
-  return { capitals: capitals, held: {} }
+  return { capitals: capitals, held: {}, contested: {}, pair: pairKey(war.attacker(), war.defender()) }
 }
 
 // Сколько бойцов этих наций стоит в чанке
@@ -134,8 +139,10 @@ function defendersOf(api, nationId, enemyId) {
   return defenders
 }
 
+// Счет и "contested" показывает на экране наш мод sts_nation_ui (nation_ui.js)
 function updateCapital(server, api, record, loser, winner) {
   const capital = record.capitals[loser]
+  delete record.contested[loser]
   if (!capital || isOffline(loser)) return false // isOffline: war_protection.js
   const held = record.held[loser] || 0
   const attackers = countInChunk(server, api, capital, [winner])
@@ -144,10 +151,8 @@ function updateCapital(server, api, record, loser, winner) {
     record.held[loser] = Math.max(0, held - 1)
     return false
   }
+  record.contested[loser] = defenders > 0
   if (!defenders) record.held[loser] = held + 1
-  const status = `Capital of ${nationName(api, loser)}: ${defenders ? 'contested' : 'being captured'}, ${record.held[loser] || 0}/${NATION_RULES.capitalHoldSeconds} s`
-  tellNation(server, api, loser, status, true)
-  tellNation(server, api, winner, status, true)
   return record.held[loser] >= NATION_RULES.capitalHoldSeconds
 }
 
@@ -171,6 +176,7 @@ function updateWars(server, api, state) {
     const attacker = String(war.attacker())
     const defender = String(war.defender())
     const record = state.wars[id] || startWar(server, api, war)
+    record.contested = record.contested || {} // война началась до появления этого поля
     wars[id] = record
     const winner = updateCapital(server, api, record, defender, attacker) ? attacker
       : updateCapital(server, api, record, attacker, defender) ? defender : null
@@ -180,6 +186,15 @@ function updateWars(server, api, state) {
     loseWar(server, api, loser, winner)
     delete wars[id]
   })
+  // Мирный договор мод в историю войн не пишет, поэтому конец войны запоминаем сами (пауза после войны)
+  const ended = state.ended || {}
+  Object.keys(state.wars).forEach(id => {
+    if (!wars[id] && state.wars[id].pair) ended[state.wars[id].pair] = { war: id, at: Date.now() }
+  })
+  Object.keys(ended).forEach(pair => {
+    if (ended[pair].at < Date.now() - NATION_RULES.warPauseHours * 3600000) delete ended[pair]
+  })
+  state.ended = ended
   state.wars = wars
 }
 
@@ -257,7 +272,8 @@ const CLOSED_COMMANDS = [
   [/^nation home go\b/, 'Teleports are disabled on this server.'],
   [/^nation allybuild (on|true|yes|enable)/, 'Allies can pass through your land but not build there.'],
   [/^nation (invite|accept|recruit)\b/, 'An admin assigns players to nations.'],
-  [/^pvp (nation )?opt-out\b/, 'You cannot opt out of PvP on this server.']
+  [/^pvp (nation )?opt-out\b/, 'You cannot opt out of PvP on this server.'],
+  [/^war bet\b/, 'War bets are disabled on this server.'] // заработали вместе с мостом к Numismatics (#124)
 ]
 
 function closeCommand(event) {
@@ -270,3 +286,72 @@ function closeCommand(event) {
 }
 ServerEvents.command('nation', closeCommand)
 ServerEvents.command('pvp', closeCommand)
+ServerEvents.command('war', closeCommand)
+
+// ---- Пауза после войны ----
+
+// Когда снова можно воевать этой паре, мс. Историю войн хранит сам мод (без мирных договоров, см. updateWars), поэтому рестарт паузу не сбрасывает
+function warPauseEnd(server, api, ownId, targetId) {
+  let last = null
+  api.warHistoryOf(ownId, 100).forEach(war => {
+    const sides = [String(war.attacker()), String(war.defender())]
+    if (sides.includes(String(targetId)) && (!last || war.endedAt() > last.endedAt())) last = war
+  })
+  const state = loadNationState(server)
+  const ended = (state.ended || {})[pairKey(ownId, targetId)]
+  if (ended && (!last || String(last.warId()) != ended.war && last.endedAt() < ended.at)) {
+    return ended.at + NATION_RULES.warPauseHours * 3600000 // закончилась мирным договором
+  }
+  if (!last) return 0
+  // Сдача бесплатна, поэтому она не дает сдавшемуся защиты: победитель не ждет
+  const surrendered = state.surrendered || {}
+  if (surrendered[String(last.warId())] && String(last.winner()) == String(ownId)) return 0
+  return Number(last.endedAt()) + NATION_RULES.warPauseHours * 3600000
+}
+
+// В истории мода сдача выглядит как обычное поражение, поэтому запоминаем такие войны сами
+function rememberSurrender(server, api, nationId) {
+  const state = loadNationState(server)
+  const surrendered = state.surrendered || {}
+  Object.keys(surrendered).forEach(id => {
+    if (surrendered[id] < Date.now() - NATION_RULES.warPauseHours * 3600000) delete surrendered[id]
+  })
+  api.warHistoryOf(nationId, 100).forEach(war => {
+    const justEnded = Number(war.endedAt()) > Date.now() - 5000
+    if (justEnded && String(war.loser()) == String(nationId)) surrendered[String(war.warId())] = Number(war.endedAt())
+  })
+  state.surrendered = surrendered
+  server.persistentData.putString('stsNations', JSON.stringify(state))
+}
+
+ServerEvents.command('war', event => {
+  const player = event.parseResults.context.source.player
+  const optional = $WnApi.get()
+  if (!player || player.fake) return // fake: столица захвачена, см. loseWar
+  if (!optional.isPresent() || !/^\/?war surrender\b/.test(String(event.input).trim())) return
+  const nation = optional.get().nationOf(player.uuid)
+  if (!nation.isPresent()) return
+  const server = event.server
+  // Команда выполнится после этого события
+  server.scheduleInTicks(2, () => rememberSurrender(server, optional.get(), nation.get().id()))
+})
+
+// Вступить в войну союзника (reinforce) — тоже новая война. Кнопка в меню отправляет эту же команду.
+// Проверяем первый шаг: без него "confirm" не работает
+ServerEvents.command('war', event => {
+  const declared = /^\/?war (?:declare|declare-as \S+|reinforce (?:"[^"]*"|\S+)) (.+)$/.exec(String(event.input).trim())
+  const player = event.parseResults.context.source.player
+  const optional = $WnApi.get() // $WnApi: war_protection.js
+  if (!declared || !player || !optional.isPresent()) return
+  const api = optional.get()
+  const own = api.nationOf(player.uuid)
+  // Мод сравнивает названия без учета регистра и считает "_" пробелом
+  const normal = name => String(name).trim().replace(/_/g, ' ').toLowerCase()
+  const target = api.allNations().stream().filter(nation => normal(nation.name()) == normal(declared[1])).findFirst()
+  if (!own.isPresent() || !target.isPresent()) return
+  const left = warPauseEnd(event.server, api, own.get().id(), target.get().id()) - Date.now()
+  if (left <= 0) return
+  const minutes = Math.ceil(left / 60000)
+  player.tell(Text.red(`Your last war with ${target.get().name()} ended recently. You can declare a new one in ${Math.floor(minutes / 60)} h ${minutes % 60} min.`))
+  event.cancel()
+})

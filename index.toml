@@ -9,8 +9,16 @@ file = "config/fml.toml"
 hash = "7954dd01ad42e110c9b881db58a99495824ef937ffe559d36d7337629dcc993a"
 
 [[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "643a218b73dcca0c35214dd1898edbee43d4b4f7620a9ffc7b6a0d2c7758f7d7"
+
+[[files]]
 file = "config/numismatics-server.toml"
 hash = "1aa9b3aea014d765c49c6086434e2e2c07d3cca09098db9fbeee4626d9c150c5"
+
+[[files]]
+file = "config/railways-server.toml"
+hash = "474f1c91e471843f7017b3d70c5fa1a5c1b3105477880af44abf01234deee2cc"
 
 [[files]]
 file = "config/researchd-client.toml"
@@ -33,12 +41,28 @@ file = "config/reviveme/reviveme-items.json"
 hash = "269dae50ea0be56418c50d51259910d64bfb3145c14c6f1d51b9e4c27e66d19d"
 
 [[files]]
+file = "config/servercore/config.yml"
+hash = "37412d3c768ced3a6d9cff6fc929b30d6e394a5583822f6b4c1d51553b45195d"
+
+[[files]]
+file = "config/tacz-common.toml"
+hash = "cd287d880f541a790b433bb5fc18dbb411c97f5aa3bc9cecd04ff72cc2164ea9"
+
+[[files]]
 file = "config/warring-nations/wn-core-server.toml"
-hash = "f8ad57e4db01abf295cc599220fdf273fbaa70cb5fd1514222b74eaefd5d72cb"
+hash = "19443fa91bf8df50deaef70d8d8fc48b194e60da657ad695d0ef2672d8a37633"
 
 [[files]]
 file = "config/warringnations/war_types/chunk_capture.json"
 hash = "ae8871f65a6f88910da87d5ff5c0fc9e4eb5009bd5e8397dcf1a96ea5399f7de"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "371e33fe00300910089d57cbfdb82687497150bbb89292c1ed0132ed8f3200fe"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/entity_radar_categories/default.cfg.json"
+hash = "6fac52c5214014cc03ce5a984dc0da17804899b658f65bc22931e91ed5d017a6"
 
 [[files]]
 file = "kubejs/assets/createmetallurgy/textures/block/wolframite_ore.png"
@@ -201,8 +225,44 @@ file = "kubejs/assets/steal-the-sun/textures/gui/logo.png"
 hash = "8076421df0b89fbcad8e989afe3a5c6a7f8fa4d97287177d35de1076f6507a4d"
 
 [[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/bolt_assembly.png"
+hash = "2b1692f1b82d417a2d57aaf22a52fef4c1cb3015882f202a3b1a5c3afd43655d"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/gas_operated_action.png"
+hash = "4fafbe0e52b9cb304ed698dbb53526bb8e8202b858bb1779001d222ab5cb4549"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/incomplete_bolt_assembly.png"
+hash = "dc86b9e4bf71b174e4e8fc523c7f672eece617737db33b89de438be42a4ee5c4"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/incomplete_gas_operated_action.png"
+hash = "cb3741c58754d26bb7375165dd1cdd4887b228e32706671f26bff623398ecd1b"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/incomplete_light_receiver.png"
+hash = "ff0dc5846955ca2bda70c45e8701dd1d8054793bed2229c0e40117ee6c8c5152"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/incomplete_rifled_barrel.png"
+hash = "81896e1f11453713fcadb0cb322472829085712be3fc09142895d7d9ba047448"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/light_receiver.png"
+hash = "54630116fa62799bf70be5fef3cbc917137d2f304bb923c08a640f7e9a38cb48"
+
+[[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/medkit.png"
 hash = "94a8f927d3787f5b68ff7e27d2b4c0f59470f4f2e55d6f862d67b49e45d8a000"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/pistol_frame.png"
+hash = "9e6c4113dab118fe2985c8334a93caf86051876fe75cb7c679fbbb01e627105a"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/rifled_barrel.png"
+hash = "2b50602362f5d368864c3f7b4321e1395ed233df328dd0139ae3bd5e8a15ba46"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/science_pack/dark_top.png"
@@ -293,6 +353,10 @@ file = "kubejs/assets/steal-the-sun/textures/item/science_pack/surface_yellow.pn
 hash = "36eabcbc6d66d388dc1b300fb64439db4c4483797d88f60890adf9e48efcb20a"
 
 [[files]]
+file = "kubejs/assets/steal-the-sun/textures/item/wooden_stock.png"
+hash = "46cbe08457b16b3ce9c9e243efa8363c2de93eb63ee3b54df8fbc7b1c691c921"
+
+[[files]]
 file = "kubejs/client_scripts/design_rules.js"
 hash = "969a25e8afd4f93057759a81d0604ada18ebe351b0774115a432c1b89ac89cfc"
 
@@ -301,8 +365,28 @@ file = "kubejs/client_scripts/hide_materials.js"
 hash = "1cdaf553eb6c7afc234a93e70ca995ab443fccee49dcf005210c7fde2907d7fc"
 
 [[files]]
+file = "kubejs/client_scripts/nation_ui.js"
+hash = "205c2f269fa6161c519b06dd26261d043812e1e4174cf28240d7d03283ef3aee"
+
+[[files]]
 file = "kubejs/data/create/worldgen/placed_feature/zinc_ore.json"
 hash = "465d8f4f25c65d828aee3181e6547ad8f26fa7853e86aa44a7bc6457b9c05719"
+
+[[files]]
+file = "kubejs/data/createimmersivetacz/recipe/ammo/pneumatic_pistol_casing_fill.json"
+hash = "ae5b5027bc43c7d39b7e143e61a74045fef4729554c6346e07a32bc1a1908365"
+
+[[files]]
+file = "kubejs/data/createimmersivetacz/recipe/ammo/rimmed_blunt_ap_casing_fill.json"
+hash = "ae5b5027bc43c7d39b7e143e61a74045fef4729554c6346e07a32bc1a1908365"
+
+[[files]]
+file = "kubejs/data/createimmersivetacz/recipe/ammo/slap_casing_fill.json"
+hash = "ae5b5027bc43c7d39b7e143e61a74045fef4729554c6346e07a32bc1a1908365"
+
+[[files]]
+file = "kubejs/data/createimmersivetacz/recipe/ammo/twelve_gauge_shell_fill.json"
+hash = "d580bd6697668a304ca5479750c876d6c32bd643d5163c1347ff6863b28368a3"
 
 [[files]]
 file = "kubejs/data/createmetallurgy/neoforge/biome_modifier/wolframite_ore.json"
@@ -605,6 +689,10 @@ file = "kubejs/data/tfmg/worldgen/placed_feature/sulfur.json"
 hash = "6ca6f1dc06c4af578d1d87a05b877ce50e94629312ed2cd60b8fa4a701b31186"
 
 [[files]]
+file = "kubejs/server_scripts/allowance.js"
+hash = "45501cb52048c10862f2abdbcd8b324f50acc7e43d5ab22169dd14329299f5b4"
+
+[[files]]
 file = "kubejs/server_scripts/claim_shops.js"
 hash = "2f988076f8cf8aef4fc0de00b47556e88d68c53866d2fbb923e8c5c8ee50da4d"
 
@@ -622,7 +710,15 @@ hash = "7a388508ba6acb37b4454844086bb2738433424cbe531cebeaca031842873e88"
 
 [[files]]
 file = "kubejs/server_scripts/gun_balance.js"
-hash = "248627b615c9d2b96a07fb9c856263a87ba1bf3d22c691650505712fa76a7f94"
+hash = "414f753ae2b15aa58796ee7426a6ebfd38debd3c51e648c3a6f74f3c1df5b440"
+
+[[files]]
+file = "kubejs/server_scripts/gun_recipes.js"
+hash = "4947e271829ea9593ca3d24e32efe4da989f3f691d8004a6ad6c1f9a42e7b37c"
+
+[[files]]
+file = "kubejs/server_scripts/gun_rules.js"
+hash = "e3178059805d2a4cda949ff1fabc0d47cd8b8b8f6efe2ab8caafdd505660b84d"
 
 [[files]]
 file = "kubejs/server_scripts/midgard_wood.js"
@@ -630,7 +726,19 @@ hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
 
 [[files]]
 file = "kubejs/server_scripts/nation_rules.js"
-hash = "bc5c9f56b10b04a57a87edd5f64c670a206c863ab5494b2a1c8f9b9fa234e2ec"
+hash = "aae8b4dfa7a5db1d08bc314bc987a7fe820920212aa482da5d8199226d288ff0"
+
+[[files]]
+file = "kubejs/server_scripts/nation_shops.js"
+hash = "ddfa6543b04b96086f8f0a18dacbe1775c29c1cffb1fa8a1cd8c280ea9de2f0d"
+
+[[files]]
+file = "kubejs/server_scripts/nation_treasury.js"
+hash = "b9a484f30f8dd234e055b6497301be54e5f91c1a7e1c998440267e3681278e52"
+
+[[files]]
+file = "kubejs/server_scripts/nation_ui.js"
+hash = "f6f45397558788bc72e4de696bc5eb9f37df46c04b612f84a18a3e9e050d3461"
 
 [[files]]
 file = "kubejs/server_scripts/peace_time.js"
@@ -646,15 +754,15 @@ hash = "a9ffe33390c4a1a2b97588e52d1d988d7fac6602bf26a8717b9301a086d29e4d"
 
 [[files]]
 file = "kubejs/server_scripts/research_recipes.js"
-hash = "dbd5614aa12d5ecf3032638d2d5c3dd3d571d5b0e955548f2c1c54c0951d04c4"
+hash = "d5f57cb262d501eef5bd38145306a757f721e5e347b3f85f707846adaadc181f"
 
 [[files]]
 file = "kubejs/server_scripts/research_team_sync.js"
-hash = "21cc366c5949f8a35326fa1979a6b72310f93c989f97bdf37c8e8617fb396d20"
+hash = "50d53eaddbb86f20db288eb9621366a9bb18298b785cea09062f3abed3373db1"
 
 [[files]]
 file = "kubejs/server_scripts/research_tree.js"
-hash = "38a2f155d4598b9208bffca5e03542989c90739b5ff6151da35b28fd5495e0fa"
+hash = "3ad041524272ffc51041f09b6989ff78a097ed5b8e2cbca68e78f1cbb3610158"
 
 [[files]]
 file = "kubejs/server_scripts/respawn_timer.js"
@@ -663,6 +771,10 @@ hash = "6fd554679f1fad4690257d70ec7922b31830baa977888ab90f6a475e4a0aaed6"
 [[files]]
 file = "kubejs/server_scripts/science_pack_recipes.js"
 hash = "a747fb70590de7073393a5a62f9492cc7341bb231e2a81091a19e15d4f3a0b22"
+
+[[files]]
+file = "kubejs/server_scripts/server_rules.js"
+hash = "03cff03e68ce229a99e5cf3db51d085d26ff88823afc2e6343f1728810f0f44f"
 
 [[files]]
 file = "kubejs/server_scripts/unify_materials.js"
@@ -685,6 +797,10 @@ file = "kubejs/startup_scripts/design_rules.js"
 hash = "734b9933b9fb13d29c4f015268187bcdd6057c8b498c62d345371694af281631"
 
 [[files]]
+file = "kubejs/startup_scripts/gun_parts.js"
+hash = "a99813491b371ebf85c32deae27444a66828734ac966278eb654338f97c1df59"
+
+[[files]]
 file = "kubejs/startup_scripts/materials.js"
 hash = "6337d16fb5f3a7834a038ac352193c69b08be8ee7cc28e984ed0fa9a170173d9"
 
@@ -695,6 +811,10 @@ hash = "fe154021c6af812719646b7bd06ad76a4d0061f181ee7690f334dbd6d62ca75a"
 [[files]]
 file = "kubejs/startup_scripts/menu_logo.js"
 hash = "9d3700a210c7058837cc949d2a44c646b4b40b0a55a3f0a8dc93b35c7ebd5ba2"
+
+[[files]]
+file = "kubejs/startup_scripts/nation_shops_rule.js"
+hash = "b59eb2bd89ceac16c9c18fbc9c9d7402b987e415fc3b8ae61f0285a968f5dd93"
 
 [[files]]
 file = "kubejs/startup_scripts/ores.js"
@@ -710,7 +830,11 @@ hash = "d13073b82438d23f4662b63b73ddeb9868c78af1a15e441f71eff56f2c434753"
 
 [[files]]
 file = "kubejs/startup_scripts/shop_keepers.js"
-hash = "946727207544c0bbf842e5091ce27b19af79ac3cbb18d59a39dd006921b28405"
+hash = "9b9dca147041adf52d3595eb855a527690f16af53a71889eca6db3d8c5a13bbf"
+
+[[files]]
+file = "kubejs/startup_scripts/treasury_bridge.js"
+hash = "9dd8076f4f0b8108010a956fad21673cc70d19ad5b5ab6994ed23cdb4d9cf265"
 
 [[files]]
 file = "mods/alternate-current.pw.toml"
@@ -1150,6 +1274,18 @@ metafile = true
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
+
+[[files]]
+file = "mods/sts_claim_fire_fix-1.0.0.jar"
+hash = "7f7c077431d25b3105286d5ff15cd4a3f3e0fc5c3b2cb26ccc9722778ab20cea"
+
+[[files]]
+file = "mods/sts_nation_map-1.0.0.jar"
+hash = "3918b2af2645da398f864db340ef9b96c0a91293eaa665389e98f42ca65b5063"
+
+[[files]]
+file = "mods/sts_nation_ui-1.1.1.jar"
+hash = "7b628911ebf6cabb82821b95596e9cb84c9c9e9e67b9715661217b8e889061f2"
 
 [[files]]
 file = "mods/sts_numismatics_fix-1.0.0.jar"

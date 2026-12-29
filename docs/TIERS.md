@@ -168,7 +168,7 @@
 | Super glue | нет | Resource gathering | |
 | Transmitter, elevator pulley | нет | Automation 2 | |
 | Арматура (rebar), дробление limestone | Concrete | Steel processing | нужны для стали |
-| Верстаки TaCZ (`gun_smith_table`, `ammo_workbench`) | нет | Firearms I | оружие и патроны пока делаются на них; крафт через Create (`docs/COMBAT.md`) ждет одобрения команды |
+| Верстаки TaCZ | нет | после Alpha 1 | оружие и патроны делает Create (`docs/COMBAT.md`), верстак понадобится для обвесов |
 | Переключатели и намотка TFMG | нет | после Alpha 1 | |
 | Empty Blaze Burner, Blaze Cake | нет | после Alpha 1 | блейзов в Alpha 1 нет, греет Basic Burner |
 
