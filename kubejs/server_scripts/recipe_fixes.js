@@ -70,6 +70,9 @@ ServerEvents.recipes(event => {
   ;['tacz:attachments/scope_reap_ir', 'tacz:attachments/scope_xl50', 'tacz:attachments/sight_infitac_fmp13']
     .forEach(id => swap(id, 'minecraft:shroomlight', 'minecraft:glowstone'))
 
+  // --- Vendor открывается на red (#129, пункт 3), а brass casing есть только на green ---
+  event.shaped('numismatics:vendor', ['o', '#', 'I'], { o: 'create:framed_glass', '#': 'create:andesite_casing', I: 'create:electron_tube' }).id('numismatics:crafting/vendor')
+
   // --- Мертвые рецепты: для них нужен Create Big Cannons, которого в паке нет ---
   ;['nitropowder_fluid', 'nitropowder_item_from_fluid', 'primer_from_nitropowder']
     .forEach(name => event.remove({ id: 'createimmersivetacz:' + name }))
