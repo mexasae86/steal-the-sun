@@ -38,10 +38,10 @@ function broadcast(server, text) {
   server.tell(Text.gold(text))
 }
 
-function tellNation(server, api, id, text, actionBar) {
+function tellNation(server, api, id, text) {
   api.nationById(UUID.fromString(id)).get().memberIds().forEach(member => {
     const player = server.playerList.getPlayer(member)
-    if (player) player.displayClientMessage(Text.gold(text), actionBar)
+    if (player) player.tell(Text.gold(text))
   })
 }
 
@@ -97,6 +97,8 @@ function capitalOf(server, api, id) {
   return home.reduce((best, claim) => distance(claim) < distance(best) ? claim : best)
 }
 
+const pairKey = (one, two) => [String(one), String(two)].sort().join('|')
+
 // Столица фиксируется в начале боев: перенести ее или снять приват посреди войны нельзя
 function startWar(server, api, war) {
   const capitals = {}
@@ -107,9 +109,9 @@ function startWar(server, api, war) {
     const place = `around ${capital.x * 16 + 8}, ${capital.z * 16 + 8}`
     tellNation(server, api, id, capital.chosen
       ? `The war has started. Your capital is the chunk ${place}. Lose it and you lose the war.`
-      : `The war has started. You have no capital, so the chunk ${place} counts as one. Lose it and you lose the war.`, false)
+      : `The war has started. You have no capital, so the chunk ${place} counts as one. Lose it and you lose the war.`)
   })
-  return { capitals: capitals, held: {} }
+  return { capitals: capitals, held: {}, contested: {}, pair: pairKey(war.attacker(), war.defender()) }
 }
 
 // Сколько бойцов этих наций стоит в чанке
@@ -137,8 +139,10 @@ function defendersOf(api, nationId, enemyId) {
   return defenders
 }
 
+// Счет и "contested" показывает на экране наш мод sts_nation_ui (nation_ui.js)
 function updateCapital(server, api, record, loser, winner) {
   const capital = record.capitals[loser]
+  delete record.contested[loser]
   if (!capital || isOffline(loser)) return false // isOffline: war_protection.js
   const held = record.held[loser] || 0
   const attackers = countInChunk(server, api, capital, [winner])
@@ -147,10 +151,8 @@ function updateCapital(server, api, record, loser, winner) {
     record.held[loser] = Math.max(0, held - 1)
     return false
   }
+  record.contested[loser] = defenders > 0
   if (!defenders) record.held[loser] = held + 1
-  const status = `Capital of ${nationName(api, loser)}: ${defenders ? 'contested' : 'being captured'}, ${record.held[loser] || 0}/${NATION_RULES.capitalHoldSeconds} s`
-  tellNation(server, api, loser, status, true)
-  tellNation(server, api, winner, status, true)
   return record.held[loser] >= NATION_RULES.capitalHoldSeconds
 }
 
@@ -174,6 +176,7 @@ function updateWars(server, api, state) {
     const attacker = String(war.attacker())
     const defender = String(war.defender())
     const record = state.wars[id] || startWar(server, api, war)
+    record.contested = record.contested || {} // война началась до появления этого поля
     wars[id] = record
     const winner = updateCapital(server, api, record, defender, attacker) ? attacker
       : updateCapital(server, api, record, attacker, defender) ? defender : null
@@ -183,6 +186,15 @@ function updateWars(server, api, state) {
     loseWar(server, api, loser, winner)
     delete wars[id]
   })
+  // Мирный договор мод в историю войн не пишет, поэтому конец войны запоминаем сами (пауза после войны)
+  const ended = state.ended || {}
+  Object.keys(state.wars).forEach(id => {
+    if (!wars[id] && state.wars[id].pair) ended[state.wars[id].pair] = { war: id, at: Date.now() }
+  })
+  Object.keys(ended).forEach(pair => {
+    if (ended[pair].at < Date.now() - NATION_RULES.warPauseHours * 3600000) delete ended[pair]
+  })
+  state.ended = ended
   state.wars = wars
 }
 
@@ -278,16 +290,21 @@ ServerEvents.command('war', closeCommand)
 
 // ---- Пауза после войны ----
 
-// Когда снова можно воевать этой паре, мс. Историю войн хранит сам мод, поэтому рестарт паузу не сбрасывает
+// Когда снова можно воевать этой паре, мс. Историю войн хранит сам мод (без мирных договоров, см. updateWars), поэтому рестарт паузу не сбрасывает
 function warPauseEnd(server, api, ownId, targetId) {
   let last = null
   api.warHistoryOf(ownId, 100).forEach(war => {
     const sides = [String(war.attacker()), String(war.defender())]
     if (sides.includes(String(targetId)) && (!last || war.endedAt() > last.endedAt())) last = war
   })
+  const state = loadNationState(server)
+  const ended = (state.ended || {})[pairKey(ownId, targetId)]
+  if (ended && (!last || String(last.warId()) != ended.war && last.endedAt() < ended.at)) {
+    return ended.at + NATION_RULES.warPauseHours * 3600000 // закончилась мирным договором
+  }
   if (!last) return 0
   // Сдача бесплатна, поэтому она не дает сдавшемуся защиты: победитель не ждет
-  const surrendered = loadNationState(server).surrendered || {}
+  const surrendered = state.surrendered || {}
   if (surrendered[String(last.warId())] && String(last.winner()) == String(ownId)) return 0
   return Number(last.endedAt()) + NATION_RULES.warPauseHours * 3600000
 }
