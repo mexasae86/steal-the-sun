@@ -1,0 +1,13 @@
+name = "Create: Pipe Connector"
+filename = "createpipeconnector-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/M1DHa9hR/versions/S19ImOFz/createpipeconnector-neoforge-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "ec582781a4fcc6932e862aec56478f5b4ea9ee0d602f5788667c8af82a368f3c1b45a532c6ef594785d3c89730f536c665d5488893a76bf765889d243e0cd45e"
+
+[update]
+[update.modrinth]
+mod-id = "M1DHa9hR"
+version = "S19ImOFz"

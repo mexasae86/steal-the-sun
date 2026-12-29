@@ -35,5 +35,6 @@ Steal the Sun — модпак для Minecraft 1.21.1 / NeoForge под упр�
 ## Тестирование
 
 - Локально: `packwiz serve`, затем инстанс Prism Launcher с packwiz-installer-bootstrap, направленный на `http://localhost:8080/pack.toml`.
+- Локальный выделенный сервер и второй игрок на одном компьютере: `CONTRIBUTING.md`, раздел 5.
 - Перезагружай KubeJS через `/kubejs reload startup_scripts` (некоторые изменения требуют рестарта) или `/reload` для серверных скриптов и data.
 - Прежде чем назвать что-то готовым, проверь `logs/kubejs/server.log` и `logs/latest.log` на новые ошибки, а все, что связано с мультиплеером, проверь на выделенном сервере.
