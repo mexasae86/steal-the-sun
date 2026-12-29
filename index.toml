@@ -305,6 +305,22 @@ file = "kubejs/data/create/worldgen/placed_feature/zinc_ore.json"
 hash = "465d8f4f25c65d828aee3181e6547ad8f26fa7853e86aa44a7bc6457b9c05719"
 
 [[files]]
+file = "kubejs/data/createimmersivetacz/recipe/ammo/pneumatic_pistol_casing_fill.json"
+hash = "ae5b5027bc43c7d39b7e143e61a74045fef4729554c6346e07a32bc1a1908365"
+
+[[files]]
+file = "kubejs/data/createimmersivetacz/recipe/ammo/rimmed_blunt_ap_casing_fill.json"
+hash = "ae5b5027bc43c7d39b7e143e61a74045fef4729554c6346e07a32bc1a1908365"
+
+[[files]]
+file = "kubejs/data/createimmersivetacz/recipe/ammo/slap_casing_fill.json"
+hash = "ae5b5027bc43c7d39b7e143e61a74045fef4729554c6346e07a32bc1a1908365"
+
+[[files]]
+file = "kubejs/data/createimmersivetacz/recipe/ammo/twelve_gauge_shell_fill.json"
+hash = "d580bd6697668a304ca5479750c876d6c32bd643d5163c1347ff6863b28368a3"
+
+[[files]]
 file = "kubejs/data/createmetallurgy/neoforge/biome_modifier/wolframite_ore.json"
 hash = "724361aafa4b08e07b9ec9097b0c6503d580aaec63342bd4f5556dc6bcc2d959"
 
