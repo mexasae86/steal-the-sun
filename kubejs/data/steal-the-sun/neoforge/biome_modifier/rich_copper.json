@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#steal-the-sun:region/desert",
+  "features": "steal-the-sun:rich_copper",
+  "step": "underground_ores"
+}
