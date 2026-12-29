@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:badlands"
+  ],
+  "features": "steal-the-sun:rich_gold",
+  "step": "underground_ores"
+}

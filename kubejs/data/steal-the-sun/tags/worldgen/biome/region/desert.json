@@ -1,0 +1,13 @@
+{
+  "values": [
+    "minecraft:desert",
+    {
+      "id": "midgard:dunes",
+      "required": false
+    },
+    {
+      "id": "midgard:xeric_shrubland",
+      "required": false
+    }
+  ]
+}
