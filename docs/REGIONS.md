@@ -139,6 +139,7 @@
 
 ## Не в Alpha 1
 
+- Карта больше 6000 блоков или без границы: план — в `docs/OPEN-MAP.md`.
 - Netherite upgrade template: нужен только для netherite-экипировки.
 - Nature's Compass, Explorer's Compass: карта небольшая, хватает карты Xaero.
 - King of the Hill, привязанный к регионам: сам King of the Hill и так позже (`docs/FACTIONS.md`).
