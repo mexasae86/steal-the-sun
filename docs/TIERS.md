@@ -70,6 +70,7 @@
 | **Resource gathering** | дрель, пила, harvester, plough, encased fan, sandpaper, катализаторы вентилятора (Create Connected) | Automation |
 | **Storage 1** | Sophisticated Storage: бочки, сундуки, апгрейды; item vault, toolbox | Logistics |
 | **Military + Firearms I** | Firearms I (`docs/COMBAT.md`: пистолеты, двустволки, переломные ружья) и патроны через Create; target dummy | Automation |
+| **Trade 1** | **Vendor** из Numismatics: простой магазин (решение по #129, пункт 3). В рецепте andesite casing вместо brass casing, потому что brass casing открывается на green | Electronics |
 | **Logistic science pack** | рецепт green pack (см. «Пакеты») | Logistics, Electronics |
 
 - Brass на red: Basic Burner дает нагрев для heated mixing (Nether закрыт, блейзов нет, D3). Если альтернатива Nether из D3 вернет блейзов — пересмотрим.
@@ -114,7 +115,7 @@
 | **Railway** | рельсы, станция, детали поезда (Create, Create Train Parts, Steam 'n' Rails) | Logistics 2, Steel processing |
 | **Rail signals** | расписание, сигналы, навигация | Railway |
 | **Logistics network 1** | пакеты Create 6: packager, stock link, **stock ticker**, postbox, frogport; display link | Logistics 2 |
-| **Trade** | Numismatics: Vendor, Depositor, Bank Terminal, Salepoint (`docs/ECONOMY.md`) | Automation 2 (Salepoint — еще Fluid handling, магазины Table Cloth — Logistics network 1) |
+| **Trade 2** | Numismatics: Depositor, Bank Terminal, Salepoint (`docs/ECONOMY.md`) | Trade 1, Automation 2 (Salepoint — еще Fluid handling, магазины Table Cloth — Logistics network 1) |
 | **Storage 2** | тиры Sophisticated Storage, controller, медные и железные сундуки (**без shulker boxes**, пока End закрыт) | Storage 1, Logistic science pack |
 | **Toolbelt** | апгрейды Sophisticated Backpacks | Storage 1, Logistic science pack |
 | **Agriculture** | tree fertilizer, Create Integrated Farming (сеть, насест, vacuum harvester) — **без Create Buzzy Beez** | Automation 2 |
@@ -130,8 +131,8 @@
 
 Числа стоят в `kubejs/server_scripts/research_tree.js`, их проверяет плейтест:
 
-- **Red:** 10 → 75 пакетов за исследование, всего 225.
-- **Green:** 10 → 45 каждого цвета, всего 475 (около 1500 железа). Сталь, Trade, Firearms II и Railway со всем, что им нужно, — 150 (около 500 железа): 2 часа на 8 рядах железа, это цель третьей сессии. Остальное — еще около 4 часов на тех же 8 рядах, то есть пара сессий.
+- **Red:** 10 → 75 пакетов за исследование, всего 245.
+- **Green:** 10 → 45 каждого цвета, всего 475 (около 1500 железа). Сталь, Trade 2, Firearms II и Railway со всем, что им нужно, — 150 (около 500 железа): 2 часа на 8 рядах железа, это цель третьей сессии. Остальное — еще около 4 часов на тех же 8 рядах, то есть пара сессий.
 - **Темп считаем от измеренных ферм** (см. «Пакеты»): 4 ряда железа во второй сессии, 8 в третьей. Промывку gravel не усиливаем (решение Nikita), подстраиваем стоимость исследований.
 
 Форма:
@@ -153,7 +154,7 @@
 
 ## Что построено (Researchd, ветка `alpha1`)
 
-33 исследования и около 4 600 закрытых рецептов: `kubejs/server_scripts/research_tree.js` (дерево, стоимость) и `research_recipes.js` (списки рецептов). Экран исследований — клавиша R.
+34 исследования и около 4 600 закрытых рецептов: `kubejs/server_scripts/research_tree.js` (дерево, стоимость) и `research_recipes.js` (списки рецептов). Экран исследований — клавиша R.
 
 **Первые шаги:** иметь water wheel → рецепт red pack; иметь 32 andesite alloy → первые red-исследования. Предметы не тратятся, но исследование надо выбрать и нажать Start.
 
@@ -194,8 +195,8 @@
 | Redstone programmer | Kinetic energy 2 | Circuit network |
 | Friction heater | Kinetic energy 2 | Electric energy 1 |
 | Generator clutch | Electric energy 1 | Kinetic energy 1 |
-| Portable Bank Terminal | Trade | Circuit network |
-| Bank meter | Logistics network 1 | Trade |
+| Portable Bank Terminal | Trade 2 | Circuit network |
+| Bank meter | Logistics network 1 | Trade 2 |
 
 Netherrack, blackstone и soul sand в Alpha 1 можно найти только в структурах, поэтому millstone и crushing wheel из них, haunting и smoking catalyst, haunted bell и cinder flour block — редкость.
 
