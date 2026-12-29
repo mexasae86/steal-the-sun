@@ -11,7 +11,10 @@
 //    no party      -> only in a research team they own (created if missing)
 //  If the party gets a new owner, the research team passes to them, so the old
 //  owner can't leave with the party's research.
-//  After a fix the player is told to relog so the client reloads recipe locks.
+//  The client gets the new team at once, so no relog is needed. A team made on the fly
+//  must go out as AddTeamPayload: SyncTeamPayload ignores teams the client doesn't know.
+//  Researchd also never tells the rest of the team that someone changed the queue:
+//  their tree and the Nation tab show the old one. Checked once a second.
 //
 //  KubeJS shares one scope between server scripts: var + sts* names only.
 // ============================================================
@@ -21,8 +24,10 @@ var $StsRdApi = Java.loadClass('com.portingdeadmods.researchd.api.ResearchdApi')
 var $StsRdHelper = Java.loadClass('com.portingdeadmods.researchd.utils.researches.ResearchTeamHelperServer')
 var $StsRdRole = Java.loadClass('com.portingdeadmods.researchd.api.team.ResearchTeamRole')
 var $StsSyncTeam = Java.loadClass('com.portingdeadmods.researchd.networking.team.manager.SyncTeamPayload')
+var $StsAddTeam = Java.loadClass('com.portingdeadmods.researchd.networking.team.manager.AddTeamPayload')
 var $StsRemoveTeam = Java.loadClass('com.portingdeadmods.researchd.networking.team.manager.RemoveTeamPayload')
 var $StsClearCache = Java.loadClass('com.portingdeadmods.researchd.networking.cache.ClearGraphCachePayload')
+var $StsRefreshScreen = Java.loadClass('com.portingdeadmods.researchd.networking.client.RefreshResearchScreenData')
 var $StsPackets = Java.loadClass('net.neoforged.neoforge.network.PacketDistributor')
 
 var STS_RTS_INTERVAL = 100 // ticks between checks (100 = 5 s)
@@ -111,6 +116,7 @@ function stsRtsCheck(stsPlayer) {
   if (stsTarget == null) {
     stsTarget = stsMgr.createDefaultTeam(stsMe, stsLevel)
     stsMgr.addTeam(stsTarget)
+    try { $StsPackets.sendToAllPlayers(new $StsAddTeam(stsTarget)) } catch (e) { console.warn('[sts-rts] add: ' + e) }
     stsChanged = true
   } else if (!stsTarget.hasMember(stsMe)) {
     stsTarget.addMember(stsMe, $StsRdRole.MEMBER)
@@ -122,8 +128,30 @@ function stsRtsCheck(stsPlayer) {
   stsRtsSync(stsTarget)
   try { $StsRdHelper.refreshPlayerManagement(stsTarget, stsLevel) } catch (e) {}
   try { $StsPackets.sendToPlayer(stsPlayer, $StsClearCache.INSTANCE) } catch (e) {}
+  try { $StsPackets.sendToPlayer(stsPlayer, $StsRefreshScreen.ALL) } catch (e) {} // an open research tree shows the new team
   console.info('[sts-rts] ' + stsPlayer.getName().getString() + ' -> research team "' + stsTarget.getName() + '"')
-  stsPlayer.tell(Text.gold('Your research team was updated to "' + stsTarget.getName() + '". Relog to refresh recipes.'))
+  stsPlayer.tell(Text.gold(stsParty != null ? 'You now share research with your nation.' : 'You now research on your own.'))
+}
+
+var stsRtsQueues = {} // team id -> its queue as text, as last sent
+
+function stsRtsCheckQueues(stsServer) {
+  var stsMgr = $StsRdApi.getTeamManager(stsServer.overworld())
+  if (stsMgr == null) return
+  stsMgr.getTeams().forEach(function (stsT) {
+    var stsQueue = stsT.getQueue()
+    var stsNow = ''
+    for (var stsI = 0; stsI < stsQueue.size(); stsI++) stsNow += stsQueue.get(stsI).location() + ' '
+    var stsId = String(stsT.getId())
+    var stsBefore = stsRtsQueues[stsId]
+    stsRtsQueues[stsId] = stsNow
+    if (stsBefore === undefined || stsBefore === stsNow) return // everyone gets all teams at login
+    stsRtsSync(stsT)
+    stsT.getMembers().forEach(function (stsM) {
+      var stsP = stsServer.getPlayerList().getPlayer(stsM.player())
+      if (stsP != null) $StsPackets.sendToPlayer(stsP, $StsRefreshScreen.ALL)
+    })
+  })
 }
 
 function stsRtsSafe(stsPlayer) {
@@ -131,6 +159,9 @@ function stsRtsSafe(stsPlayer) {
 }
 
 ServerEvents.tick(event => {
+  if (stsRtsTick % 20 === 0) {
+    try { stsRtsCheckQueues(event.server) } catch (e) { console.warn('[sts-rts] queue: ' + e) }
+  }
   if (++stsRtsTick < STS_RTS_INTERVAL) return
   stsRtsTick = 0
   event.server.getPlayerList().getPlayers().forEach(stsP => stsRtsSafe(stsP))

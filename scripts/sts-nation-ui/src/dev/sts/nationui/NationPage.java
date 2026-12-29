@@ -19,6 +19,10 @@ final class NationPage implements NationScreen.Page {
         land(ui, x + third + 6, y, third);
         war(screen, ui, x + 2 * (third + 6), y, w - 2 * (third + 6));
         y += 60;
+        if (Research.INSTALLED) {
+            research(ui, x, y, w);
+            y += 36;
+        }
         int cards = bottom - y - 26;
         int half = (w - 6) / 2;
         treasury(screen, ui, x, y, half, cards);
@@ -83,6 +87,25 @@ final class NationPage implements NationScreen.Page {
         ui.text(wars.size() == 1 ? Nations.enemyName(first) : wars.size() + " wars", x + 8, y + 23, w - 16, Ui.RED);
         ui.text((Nations.fighting(first) ? "Ends in " : "Starts in ") + Ui.clock(war.left()), x + 8, y + 37, w - 16, Ui.MUTED);
         ui.onClick(x, y, w, 54, () -> screen.open(Tab.WAR));
+    }
+
+    /** Исследования у нации общие: research_team_sync.js держит команду Researchd равной нации. */
+    private void research(Ui ui, int x, int y, int w) {
+        Research.Current current = Research.current();
+        ui.card(x, y, w, 30);
+        ui.label(Icon.FLASK, "Research", x + 8, y + 11);
+        int button = x + w - 98;
+        ui.button("Research tree", button, y + 5, 90, Style.NORMAL, Research::openTree);
+        int left = x + 78;
+        int width = button - left - 10;
+        if (current.name() == null) {
+            ui.text("Nothing chosen. Pick one in the tree.", left, y + 11, width, Ui.ORANGE);
+            return;
+        }
+        String percent = Math.round(current.progress() * 100) + "%";
+        ui.text(current.name() + (current.queued() > 0 ? ", then " + current.queued() + " more" : ""), left, y + 6, width - ui.font.width(percent) - 6, Ui.INK);
+        ui.right(percent, left + width, y + 6, Ui.MUTED);
+        ui.bar(left, y + 18, width, 6, current.progress(), Ui.GOLD);
     }
 
     private void treasury(NationScreen screen, Ui ui, int x, int y, int w, int h) {

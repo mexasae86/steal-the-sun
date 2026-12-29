@@ -19,6 +19,7 @@ import net.neoforged.neoforge.common.NeoForge;
 @Mod(value = "sts_nation_ui", dist = Dist.CLIENT)
 public final class NationUi {
     private static final String WN = "dev.tacyeet.warringnations.client.screen.";
+    private static final String RESEARCH_TEAM = "com.portingdeadmods.researchd.client.screens.team.";
     private static final String FTB = "dev.ftb.mods.ftbteams.client.gui.";
 
     public NationUi(IEventBus bus) {
@@ -47,6 +48,10 @@ public final class NationUi {
         if (next instanceof IScreenWrapper wrapper) {
             String name = wrapper.getGui().getClass().getName();
             if (name.equals(FTB + "MyTeamScreen") || name.equals(FTB + "CreatePartyScreen")) event.setNewScreen(NationScreen.reopened());
+            return;
+        }
+        if (next != null && next.getClass().getName().startsWith(RESEARCH_TEAM)) {
+            event.setNewScreen(new NationScreen(Tab.MEMBERS)); // команда исследований — это нация, отдельно в нее не вступают
             return;
         }
         if (next == null || !next.getClass().getName().startsWith(WN)) return;

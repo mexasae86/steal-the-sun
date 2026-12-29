@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
 modId = "sts_nation_ui"
-version = "1.0.0"
+version = "1.1.0"
 displayName = "Steal the Sun: Nation Screens"
 authors = "Steal the Sun"
 description = '''
@@ -32,5 +32,12 @@ side = "BOTH"
 modId = "ftbteams"
 type = "required"
 versionRange = "[2101.1.11,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.sts_nation_ui]]
+modId = "researchd"
+type = "optional"
+versionRange = "[1.2.5,)"
 ordering = "AFTER"
 side = "BOTH"
