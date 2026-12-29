@@ -2,7 +2,7 @@
 
 Рабочий список для [#85](https://github.com/mexasae86/steal-the-sun/issues/85). Бюджет: около 80 модов, не считая библиотек.
 
-**Состояние:** Nikita просмотрел весь список, сейчас за него голосуют mexas и Aizen в [#129](https://github.com/mexasae86/steal-the-sun/issues/129#issuecomment-8066162281). До их OK ни один PR с модами (#138–#145) не вливаем. В `main` пока только первая партия (#130): Create, KubeJS, JEI и производительность. FastFurnace, FastWorkbench, FastSuite и Placebo еще лежат в `main`, их убирает #144. `кандидат` остался там, где выбор еще открыт: исследования (#90) и revive (#92). Midgard тоже `кандидат`, но уже входит в голосование.
+**Состояние:** mexas, Aizen и Nikita одобрили весь список в [#129](https://github.com/mexasae86/steal-the-sun/issues/129#issuecomment-8066162281). Моды из #138–#145 уже в `main`.
 
 **Как дать фидбек:** в #129, отдельным комментарием на каждый мод. Новый мод добавляйте строкой со статусом `кандидат` и причиной.
 
@@ -63,8 +63,8 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Researchd | 0.4 | progression | Дерево как в Factorio; только если spike пройдет с 2 командами и 4 игроками | `OFFLINE` | `кандидат` (стоит в `alpha1`) |
-| sts_researchd_sync | 0.4 | progression | Наш mixin-мод для Researchd 1.2.5, восемь исправлений: `docs/LOCAL-PATCHES.md`; нужен OK design lead | raw jar | `кандидат` (стоит в `alpha1`) |
+| Researchd | 0.4 | progression | Дерево как в Factorio; одобрен в #129, пока только в `alpha1`: дерево ждет пунктов 1–3 из #129; только если spike пройдет с 2 командами и 4 игроками | `OFFLINE` | `берем` |
+| sts_researchd_sync | 0.4 | progression | Наш mixin-мод для Researchd 1.2.5, восемь исправлений: `docs/LOCAL-PATCHES.md` | raw jar | `берем` |
 | FTB Quests | 0.3 | progression | Альтернатива в D4, плюс сюжет и flavor text |  | `кандидат` |
 | ProgressiveStages | 0.3 | progression | Recipe stages для варианта с FTB Quests |  | `кандидат` |
 | FTB Library | 0.3, 0.4 | lib | Для модов FTB |  | `по родителю` |
@@ -190,7 +190,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Corpse + Corpse x Curios compat | 0.3, 0.4 | war | Снаряжение остается на трупе (charter 6) |  | `берем` |
 | Saros Player Ragdoll | 0.4 | war | Ragdoll при смерти | `D9` | `нет` |
-| [Revive Me!](https://modrinth.com/mod/revive-me) | новый | war | Downed и revive, 50+ настроек; нужен Invocore. Собран в `alpha1` (#92): на облачном сервере с двумя клиентами работает, нативных библиотек нет. Не проверен на exaroton | проверить на сервере | `кандидат` |
+| [Revive Me!](https://modrinth.com/mod/revive-me) | новый | war | Downed и revive, 50+ настроек; нужен Invocore. Стоит в паке (#92): на облачном сервере с двумя клиентами работает, нативных библиотек нет. Не проверен на exaroton | проверить на сервере | `берем` |
 | [Second Wind!](https://www.curseforge.com/minecraft/mc-mods/secondwind) | новый | war | Запасной вариант для #92, не проверяли: Revive Me! подошел. Страница говорит только о revive союзниками; есть самовосстановление за килл, которого нет в `docs/COMBAT.md` | проверить на сервере | `кандидат` |
 | [PlayerRevive](https://modrinth.com/mod/playerrevive) | новый | war | Downed с кровотечением (CreativeMD); вернемся, если первые два не пройдут spike | проверить на сервере | `нет` |
 | [Simple Revive](https://modrinth.com/mod/player-revive) | новый | war | Минимальный downed и revive; вернемся, если первые два не пройдут spike |  | `нет` |
@@ -309,8 +309,8 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `берем` |
-| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; выбор Nikita (`docs/REGIONS.md`), ждет голосования команды в #129; ставить до создания мира. Сборка 1.1 с CurseForge, пока только в ветке `alpha1` |  | `кандидат` |
-| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (`docs/REGIONS.md`). Oh The Trees You'll Grow — ровно 5.2.0: с 5.2.1 Midgard не запускается |  | `кандидат` |
+| Midgard | 0.3, 0.4 | foundation | Биомы и деревья, ставить до создания мира. Команда одобрила в #129. Пока только в `alpha1`: автор запретил сторонние загрузки, поэтому `packwiz-installer` не скачивает jar ни игрокам, ни в деплое (#175). Сборка 1.1 с CurseForge |  | `берем` |
+| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (`docs/REGIONS.md`). Oh The Trees You'll Grow — ровно 5.2.0: с 5.2.1 Midgard не запускается |  | `берем` |
 | Leaves Be Gone | 0.3, 0.4 | quality | Быстрое опадание листвы |  | `берем` |
 | Falling Leaves | 0.3, 0.4 | quality | Падающие листья |  | `позже` |
 | Vista | 0.4 | quality | Мониторы и камеры; не в Alpha 1 (`docs/TIERS.md`) | `D3` | `позже` |
