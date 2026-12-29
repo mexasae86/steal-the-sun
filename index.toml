@@ -50,7 +50,7 @@ hash = "cd287d880f541a790b433bb5fc18dbb411c97f5aa3bc9cecd04ff72cc2164ea9"
 
 [[files]]
 file = "config/warring-nations/wn-core-server.toml"
-hash = "e626e6713908d11335725c3dd9bbe56d2368cbbdc40ffa5b2d5c1054e3bc2140"
+hash = "1ee238d402ecf3fa18ccdce2325336a7f54e3e970cb37fed44fd740dcb183bc1"
 
 [[files]]
 file = "config/warringnations/war_types/chunk_capture.json"
@@ -706,7 +706,11 @@ hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
 
 [[files]]
 file = "kubejs/server_scripts/nation_rules.js"
-hash = "2b5ad3f62cc2fe24a673eda1bfa3da7b37df9843a24bb8ad6aaa525b929e0f81"
+hash = "064003711574d14fa4d8a3573f0e8709d09061342ba9edef077791e03a34c382"
+
+[[files]]
+file = "kubejs/server_scripts/nation_treasury.js"
+hash = "ff5a4bc70950a81159aa4e109c90475a3fb7069eebe59c597e6e662929d7bf3a"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
@@ -791,6 +795,10 @@ hash = "d13073b82438d23f4662b63b73ddeb9868c78af1a15e441f71eff56f2c434753"
 [[files]]
 file = "kubejs/startup_scripts/shop_keepers.js"
 hash = "946727207544c0bbf842e5091ce27b19af79ac3cbb18d59a39dd006921b28405"
+
+[[files]]
+file = "kubejs/startup_scripts/treasury_bridge.js"
+hash = "9dd8076f4f0b8108010a956fad21673cc70d19ad5b5ab6994ed23cdb4d9cf265"
 
 [[files]]
 file = "mods/alternate-current.pw.toml"
