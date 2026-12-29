@@ -33,3 +33,14 @@ ServerEvents.tick(event => {
   const optional = $WnApi.get() // $WnApi: war_protection.js
   if (event.server.tickCount % 20 == 0 && optional.isPresent()) updateTreasuries(event.server, optional.get())
 })
+
+// Снимают деньги только лидер и co-leaders. В самом моде это может и обычная роль Member
+ServerEvents.command('nation', event => {
+  const player = event.parseResults.context.source.player
+  const optional = $WnApi.get()
+  if (!player || !optional.isPresent() || !/^\/?nation treasury withdraw\b/.test(String(event.input))) return
+  const nation = optional.get().nationOf(player.uuid)
+  if (!nation.isPresent() || nation.get().isAnyLeader(player.uuid)) return
+  player.tell(Text.red('Only the leader or a co-leader can withdraw from the treasury.'))
+  event.cancel()
+})
