@@ -306,7 +306,7 @@ hash = "a524de8635d5990610e7745840030390a53b858158928aceec9a205eea567238"
 
 [[files]]
 file = "kubejs/server_scripts/war_protection.js"
-hash = "43ec4925e38869ad11d0a2089f14168f220bd7a3a289da7b3a99029323cd7bbf"
+hash = "46679250a1fd363153ca75daa4bfd7dface8cd48eaef9edd2504041082b313c3"
 
 [[files]]
 file = "kubejs/startup_scripts/close_dimensions.js"
