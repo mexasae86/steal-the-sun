@@ -2,6 +2,8 @@
 
 На exaroton нельзя запустить свой стартовый скрипт, поэтому `packwiz-installer` работает не на сервере, а в GitHub Actions. Workflow `.github/workflows/deploy-exaroton.yml` собирает серверный пак, кладет сверху `server-overrides/` и заливает изменения на сервер через [API exaroton](https://developers.exaroton.com/). Скрипт: `scripts/exaroton-deploy/deploy.mjs` (npm `exaroton`).
 
+Деплой идет на общий тестовый сервер `stealthesunsmp` (`stealthesunsmp.exaroton.me`), его владелец — mexas. На сервер попадают только серверные моды, поэтому в папке `mods/` их меньше, чем в репо. Если пак не менялся, план показывает «залить 0 файлов», это нормально.
+
 Проверено 16 дек 2026 (#93, M4): API заливает файлы на **выключенный** сервер, в том числе jar 18 MB и файл 60 MB. Ключ работает и через Share Access, владелец сервера для этого не нужен.
 
 ## Настройка один раз (mexas, владелец репо)
@@ -27,7 +29,7 @@
    ```
    git tag v0.1.1 && git push origin v0.1.1
    ```
-   Или запусти workflow вручную с выключенным `dry_run`.
+   Без клона репо то же самое делается в браузере: [новый release](https://github.com/mexasae86/steal-the-sun/releases/new) → впиши новый tag → **Create new tag**, Target `main` → **Set as a pre-release** → **Publish release**. Или запусти workflow вручную с выключенным `dry_run`.
 4. **Не запускай сервер, пока workflow не стал зеленым.** Запуск закрывает доступ к файлам, и деплой обрывается на середине (так было 16 дек с v0.1.0: сервер упал без половины модов).
 5. Запусти сервер в панели и пройди smoke test: `docs/SMOKE-TEST.md`.
 

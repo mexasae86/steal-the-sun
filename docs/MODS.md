@@ -2,7 +2,7 @@
 
 Рабочий список для [#85](https://github.com/mexasae86/steal-the-sun/issues/85). Бюджет: около 80 модов, не считая библиотек.
 
-**Состояние:** Nikita просмотрел весь список 25 дек 2026. `кандидат` остался только там, где выбор ждет spike или #121.
+**Состояние:** mexas, Aizen и Nikita одобрили весь список в [#129](https://github.com/mexasae86/steal-the-sun/issues/129#issuecomment-8066162281). Моды из #138–#145 уже в `main`.
 
 **Как дать фидбек:** в #129, отдельным комментарием на каждый мод. Новый мод добавляйте строкой со статусом `кандидат` и причиной.
 
@@ -52,7 +52,7 @@
 | JEI | 0.3, 0.4 | progression | Выбран в D5 |  | `берем` |
 | EMI | 0.3, 0.4 | progression | D5: только JEI | `D5` | `нет` |
 | Jade + Jade Addons | 0.3, 0.4 | quality | Подсказка о блоке под прицелом |  | `берем` |
-| Polymorph | 0.3, 0.4 | quality | Выбор при конфликте рецептов |  | `берем` |
+| Polymorph | 0.3, 0.4 | quality | Обходит блокировку рецептов Researchd; конфликты рецептов исправляем в KubeJS (#128) (решение Nikita, 26 дек 2026) |  | `нет` |
 | Better Advanced Tooltips | 0.4 | quality | Подробные подсказки |  | `позже` |
 | Controlling | 0.3, 0.4 | quality | Поиск по клавишам |  | `берем` |
 | Searchables | 0.3, 0.4 | lib | Нужен Controlling |  | `по родителю` |
@@ -63,8 +63,8 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Researchd | 0.4 | progression | Дерево как в Factorio; только если spike пройдет с 2 командами и 4 игроками | `OFFLINE` | `кандидат` |
-| sts_researchd_sync | 0.4 | progression | Наш mixin-мод для Researchd 1.2.5; raw jar, нужен `LOCAL-PATCHES.md` и OK design lead | raw jar | `кандидат` |
+| Researchd | 0.4 | progression | Дерево как в Factorio; одобрен в #129, пока только в `alpha1`: дерево ждет пунктов 1–3 из #129; только если spike пройдет с 2 командами и 4 игроками | `OFFLINE` | `берем` |
+| sts_researchd_sync | 0.4 | progression | Наш mixin-мод для Researchd 1.2.5; raw jar, нужен `LOCAL-PATCHES.md` и OK design lead | raw jar | `берем` |
 | FTB Quests | 0.3 | progression | Альтернатива в D4, плюс сюжет и flavor text |  | `кандидат` |
 | ProgressiveStages | 0.3 | progression | Recipe stages для варианта с FTB Quests |  | `кандидат` |
 | FTB Library | 0.3, 0.4 | lib | Для модов FTB |  | `по родителю` |
@@ -75,10 +75,10 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | [Create: TFMG Community Edition](https://modrinth.com/mod/tfmg-community-edition) | 0.4 (в 0.3 — оригинальный TFMG) | progression | Сталь, нефть, бетон и электрические машины; свои провода и генераторы вырезаны, см. ниже. Берем Community Edition: у оригинального TFMG последняя версия — январь 2026 | `D6` `D7` `D12` (нефть) | `берем` |
-| [Create: Power Grid](https://modrinth.com/mod/power-grid) | 0.4 | progression | Единственная электросеть пака: провода и генераторы (решение Nikita, 25 дек 2026). Ускоренный солвер требует нативных библиотек; в 0.4 на Linux-сервере работал медленный | `D6` `D9` | `берем` |
+| [Create: Power Grid](https://modrinth.com/mod/power-grid) | 0.4 | progression | Единственная электросеть пака: провода и генераторы (решение Nikita). Ускоренный солвер требует нативных библиотек; в 0.4 на Linux-сервере работал медленный | `D6` `D9` | `берем` |
 | Create: Power Loader | 0.3, 0.4 | foundation | Чанклоадеры; рецепт требует Respawn Anchor и живого гаста, и они обходят лимит 3 чанка на нацию из `docs/FACTIONS.md` | `D3` `C7` | `позже` |
 
-**Одна электросеть (D6).** Сеть — Power Grid. Правило Nikita (25 дек 2026): электрические части TFMG остаются, только если работают с Power Grid и его коннекторами. **Device Connector** ставится вплотную к блоку TFMG и передает ток в одну сторону, из Power Grid в TFMG. Соприкасающиеся блоки TFMG делятся током без проводов.
+**Одна электросеть (D6).** Сеть — Power Grid. Правило Nikita: электрические части TFMG остаются, только если работают с Power Grid и его коннекторами. **Device Connector** ставится вплотную к блоку TFMG и передает ток в одну сторону, из Power Grid в TFMG. Соприкасающиеся блоки TFMG делятся током без проводов.
 
 | Часть TFMG | Работает через Device Connector? | Решение |
 | --- | --- | --- |
@@ -92,13 +92,13 @@
 | Accumulator | Нет, забрать ток можно только проводом TFMG | Вырезаем |
 | Resistor | Только сжигает ток | Вырезаем; в рецепте circuit board заменяем резистором Power Grid |
 
-Основа для скриптов — `kubejs/server_scripts/tfmg_powergrid.js` и `kubejs/client_scripts/hide_tfmg_electricity.js` из инстанса 0.4 (в игре не проверялись). Они вырезают больше, чем нужно: переключатели, потенциометры, диоды, трансформаторы и приборы надо вернуть.
+Скрипты по этой таблице — в #140: списки в `kubejs/startup_scripts/materials.js`, замены рецептов в `unify_materials.js`, скрытие в JEI в `hide_materials.js`.
 
 - **Мощность:** один коннектор дает до 10 kW (`TFMGConnectorPower` в `powergrid-server.toml`), несколько складываются. Heavy electric motor на полной скорости просит около 30 kW.
 - **Версии:** Power Grid 0.6.2 принимает TFMG от 1.3.0 до 1.4.0 (не включая). TFMG 1.4 не ставим, пока Power Grid его не поддержит.
 - **Проверить на Linux-сервере:** polarizer, мотор и vat с медными электродами, каждый на одном коннекторе; может ли Power Grid дать 1500 V для графитовых электродов; `/spark tps` с большой сетью на медленном солвере.
 
-Столбец «Работает» взят из кода Power Grid 0.6.2 и TFMG 1.3.1, в игре не проверялось.
+Столбец «Работает» взят из кода Power Grid 0.6.2 и TFMG 1.3.1. В игре проверен только мотор TFMG от Device Connector: крутится.
 
 ## 5. Материалы, руды, унификация (D7)
 
@@ -115,7 +115,7 @@
 | Create Low-Heated | 0.3, 0.4 | progression | Basic Burner: нагрев без блейзов | помогает с `D3` | `берем` |
 | Create Liquid Fuel | 0.4 | progression | Жидкое топливо для Blaze Burner; у нас Basic Burner |  | `нет` |
 
-**Владельцы материалов (D7).** Решение Nikita, 26 дек 2026. Рецепты не удаляем: в каждом рецепте дубликат заменяется на вариант владельца.
+**Владельцы материалов (D7).** Решение Nikita. Рецепты не удаляем: в каждом рецепте дубликат заменяется на вариант владельца.
 
 | Материал | Оставляем | Заменяем |
 | --- | --- | --- |
@@ -130,7 +130,7 @@
 - У остальных материалов владелец один: цинк и латунь — Create; свинец, никель, литий и алюминий — TFMG; вольфрам — Create Metallurgy. Ни одна руда не добавлена дважды.
 - Coke из обычной печи (рецепт Create Metallurgy) остается, но открывается вместе с Coal coke production.
 - Оба casting basin остаются: это разные машины, и TFMG нужен раньше, для стали. Декоративные монеты Create Deco тоже остаются.
-- Скрипт и его проверка — в #128. Новый мод с металлами: сначала проверить на дубликаты и дополнить таблицу.
+- Скрипт — в #140, остальные изменения рецептов — в #128 и #145. Новый мод с металлами: сначала проверить на дубликаты и дополнить таблицу.
 
 ## 6. Контент для фабрик
 
@@ -151,7 +151,7 @@
 | Paddle Wheels | 0.4 | progression | Гребные колеса |  | `позже` |
 | Create Treadmill | 0.4 | progression | Беговая дорожка |  | `нет` |
 | Create Quality of Life | 0.4 | quality | Удобства для Create | `D3` (shadow steel) | `позже` |
-| Create Fast Schematic Cannon | 0.4 | quality | Быстрая пушка схем |  | `берем` |
+| Create Fast Schematic Cannon | 0.4 | quality | Быстрая пушка схем | Пушка работает с обычной скоростью Create, поэтому мод не нужен (решение Nikita) | `нет` |
 | Schematic Checker, Blueprinted | 0.4 | quality | Схемы |  | `позже` |
 | Mech Trowel, Olaf's Relative Blocks | 0.4 | quality | Стройка | `D3` (шаблоны) | `позже` |
 | Create Factory Controller | 0.4 | progression | Один экран для всех factory gauge |  | `берем` |
@@ -190,7 +190,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Corpse + Corpse x Curios compat | 0.3, 0.4 | war | Снаряжение остается на трупе (charter 6) |  | `берем` |
 | Saros Player Ragdoll | 0.4 | war | Ragdoll при смерти | `D9` | `нет` |
-| [Revive Me!](https://modrinth.com/mod/revive-me) | новый | war | Downed и revive, 50+ настроек; нужен Invocore. Проверяем первым в #92 | проверить на сервере | `кандидат` |
+| [Revive Me!](https://modrinth.com/mod/revive-me) | новый | war | Downed и revive, 50+ настроек; нужен Invocore. Стоит в паке (#92): на облачном сервере с двумя клиентами работает, нативных библиотек нет. Не проверен на exaroton | проверить на сервере | `берем` |
 | [Second Wind!](https://www.curseforge.com/minecraft/mc-mods/secondwind) | новый | war | Запасной вариант для #92. Страница говорит только о revive союзниками; есть самовосстановление за килл, которого нет в `docs/COMBAT.md` | проверить на сервере | `кандидат` |
 | [PlayerRevive](https://modrinth.com/mod/playerrevive) | новый | war | Downed с кровотечением (CreativeMD); вернемся, если первые два не пройдут spike | проверить на сервере | `нет` |
 | [Simple Revive](https://modrinth.com/mod/player-revive) | новый | war | Минимальный downed и revive; вернемся, если первые два не пройдут spike |  | `нет` |
@@ -280,7 +280,7 @@
 
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
-| Sophisticated Backpacks / Storage / Core + Create integrations | 0.4 | progression | Рюкзаки и хранилища; убрать Ender Linker и беспроводные апгрейды | `D3` `R8` | `берем` |
+| Sophisticated Backpacks / Storage / Core + Create integrations | 0.4 | progression | Рюкзаки и хранилища; Ender Linker, Storage Link и Storage Tool убирает скрипт `design_rules.js` | `D3` `R8` | `берем` |
 | Traveler's Backpack | 0.3 | progression | Дублирует Sophisticated Backpacks | `D3` | `нет` |
 | Curios API | 0.3, 0.4 | lib | Слоты снаряжения |  | `по родителю` |
 
@@ -309,8 +309,8 @@
 | Мод | Был в | Столп | Зачем | Флаги | Статус |
 | --- | --- | --- | --- | --- | --- |
 | Tectonic + Lithostitched | 0.3, 0.4 | foundation | Рельеф |  | `берем` |
-| Midgard | 0.3, 0.4 | foundation | Биомы и деревья; решает #121 вместе с регионами, до создания мира |  | `кандидат` |
-| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (#121) |  | `кандидат` |
+| Midgard | 0.3, 0.4 | foundation | Биомы и деревья, ставить до создания мира. Команда одобрила в #129. Пока только в `alpha1`: автор запретил сторонние загрузки, поэтому `packwiz-installer` не скачивает jar ни игрокам, ни в деплое (#175) |  | `берем` |
+| Oh The Trees You'll Grow, Treeplacer | 0.3, 0.4 | quality | Деревья; идут вместе с Midgard (#121) |  | `берем` |
 | Leaves Be Gone | 0.3, 0.4 | quality | Быстрое опадание листвы |  | `берем` |
 | Falling Leaves | 0.3, 0.4 | quality | Падающие листья |  | `позже` |
 | Vista | 0.4 | quality | Мониторы и камеры; не в Alpha 1 (`docs/TIERS.md`) | `D3` | `позже` |
@@ -333,7 +333,7 @@
 | ServerCore, Lithium, FerriteCore, ModernFix | 0.3, 0.4 | quality | Производительность сервера |  | `берем` |
 | Saturn | 0.3, 0.4 | quality | Экономию памяти уже дают FerriteCore и ModernFix |  | `нет` |
 | Clumps, Alternate Current, Packet Fixer | 0.3, 0.4 | quality | Производительность и сеть |  | `берем` |
-| FastFurnace, FastWorkbench, FastSuite | 0.3, 0.4 | quality | Быстрые рецепты |  | `берем` |
+| FastFurnace, FastWorkbench, FastSuite | 0.3, 0.4 | quality | Обходят блокировку рецептов Researchd: игрок может скрафтить неисследованное (решение Nikita, 26 дек 2026) |  | `нет` |
 | spark | 0.3, 0.4 | quality | Нужен для критерия TPS |  | `берем` |
 | FTB Backups 3 | 0.3 | foundation | Не нужен: бэкапы делает система exaroton (решение Nikita, 26 дек 2026) |  | `нет` |
 | I Have Slept | 0.3, 0.4 | quality | Хватает ванильного gamerule `playersSleepingPercentage` |  | `нет` |
@@ -375,7 +375,7 @@
 | Modern GUI | 0.3/0.4 | lib |  |  | `по родителю` |
 | Moonlight/Selene | 0.3/0.4 | lib |  |  | `по родителю` |
 | owo-lib | 0.3/0.4 | lib |  |  | `по родителю` |
-| Placebo | 0.3/0.4 | lib |  |  | `по родителю` |
+| Placebo | 0.3/0.4 | lib | Была нужна только Fast-модам, ушла вместе с ними |  | `нет` |
 | Player Animation Lib | 0.3/0.4 | lib |  |  | `по родителю` |
 | Porting Dead Libs | 0.3/0.4 | lib |  |  | `по родителю` |
 | Puzzles Lib | 0.3/0.4 | lib |  |  | `по родителю` |

@@ -1,0 +1,13 @@
+name = "Create: Numismatics Utils"
+filename = "numismaticsutils-2.4-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8kRKVjUw/versions/m1OImld3/numismaticsutils-2.4-1.21.1.jar"
+hash-format = "sha512"
+hash = "dd0ce8e07697efeadc952f72b8a69b5354e2c21b5f69e587aed38f232201773914db6ecaddc25c3878c97b1addfda1b42238a1c9c3edb09d2e80697ef0def467"
+
+[update]
+[update.modrinth]
+mod-id = "8kRKVjUw"
+version = "m1OImld3"

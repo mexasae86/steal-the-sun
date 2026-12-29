@@ -1,0 +1,13 @@
+name = "Create: Integrated Farming"
+filename = "create-integrated-farming-1.4.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9k1pAsfR/versions/uNiiTscR/create-integrated-farming-1.4.5.jar"
+hash-format = "sha512"
+hash = "d7cb351ae47444f5d967ccbe5374ed530afcbbb50746fa208ef8edf18e26d2f809f0560a20a86bafe0d47e38739aa7b0d3fce127aca24267a6e49f9ae46a569d"
+
+[update]
+[update.modrinth]
+mod-id = "9k1pAsfR"
+version = "uNiiTscR"
