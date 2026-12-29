@@ -1,0 +1,18 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 24.0,
+  "amountMultiplierMin": 8.0,
+  "biomeWhitelist": "steal-the-sun:region/north",
+  "finite": "default",
+  "icon": {
+    "count": 1,
+    "id": "tfmg:raw_nickel"
+  },
+  "name": "{\"translate\":\"item.tfmg.raw_nickel\"}",
+  "placement": {
+    "salt": 900128920,
+    "separation": 8,
+    "spacing": 32
+  },
+  "priority": 0
+}

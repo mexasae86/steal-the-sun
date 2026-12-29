@@ -95,11 +95,14 @@ Pre-launch command для `main`:
    Для другой ветки замени `main` на ее название. Для локального репо запусти в нем `packwiz serve` и укажи `http://localhost:8080/pack.toml`. Повторяй эту команду перед каждым тестом: она обновляет моды.
 4. Если в [`server-overrides/`](server-overrides/) есть файлы кроме README, скопируй их поверх папки сервера.
 5. Запусти сервер первый раз: `.\run.bat nogui`. Он создаст `eula.txt` и остановится. Прочитай [EULA](https://aka.ms/MinecraftEULA) и, если согласен, поставь `eula=true`.
-6. Создай рядом файл `server.properties` с двумя строками (остальное сервер допишет сам):
+6. Создай рядом файл `server.properties` с четырьмя строками (остальное сервер допишет сам):
    ```properties
    online-mode=false
    server-ip=127.0.0.1
+   level-type=midgard\:midgard
+   level-seed=1102
    ```
+   `level-type` и `level-seed` нужны до первого запуска мира: без них не будет ни биомов Midgard, ни нашей карты (`docs/REGIONS.md`). Старую папку `world` удали.
    `online-mode=false` — как на нашем exaroton. В этом режиме сервер не проверяет аккаунты, поэтому `server-ip` пускает только игроков с твоего компьютера. Если зовешь друга по локальной сети, убери `server-ip`.
 7. Память задается в `user_jvm_args.txt`: добавь в конец файла **с новой строки** `-Xmx6G`.
 8. Запусти `.\run.bat nogui` еще раз и дождись строки `Done (...)! For help, type "help"`.
@@ -108,13 +111,6 @@ Pre-launch command для `main`:
 11. Останавливай сервер командой `stop`.
 
 **Два игрока на одном компьютере.** Сделай копию инстанса в Prism и запусти вторую через **Launch Offline** с другим ником. Обоим клиентам и серверу нужна память, поэтому на 16 GB может быть тесно.
-
-**Ветка `alpha1`.** Сделай для нее отдельную папку сервера. Midgard скачивается сам. До первого запуска мира добавь в `server.properties`:
-
-```properties
-level-type=midgard\:midgard
-level-seed=1102
-```
 
 После теста проверь `logs/latest.log` и `logs/kubejs/server.log` на новые ошибки.
 

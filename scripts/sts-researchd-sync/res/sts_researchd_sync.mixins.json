@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.sts.researchdsync.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TeamResearchEffectDataMapMixin",
+    "ResearchTeamHelperServerMixin",
+    "ResearchTeamMapMixin",
+    "ResearchLabControllerBEMixin",
+    "ResearchProgressTaskMixin",
+    "GunSmithTableMenuMixin",
+    "CraftingUpgradeContainerMixin",
+    "CrafterBlockMixin",
+    "CrafterMenuMixin",
+    "SyncTeamPayloadMixin",
+    "SyncTeamDataPayloadMixin",
+    "SyncTeamEffectDataPayloadMixin",
+    "SyncEffectDataPayloadMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "ResearchTeamScreenMixin",
+    "GunSmithTableScreenMixin"
+  ]
+}

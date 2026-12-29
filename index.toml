@@ -13,6 +13,18 @@ file = "config/numismatics-server.toml"
 hash = "1aa9b3aea014d765c49c6086434e2e2c07d3cca09098db9fbeee4626d9c150c5"
 
 [[files]]
+file = "config/researchd-client.toml"
+hash = "5ce93cd3cea5245280406ec722f5b49f95ad6d277a9015ba1ad387386d64ac62"
+
+[[files]]
+file = "config/researchd-common.toml"
+hash = "f6d76c67d35e2080ff7797eaba64d559b88d0bec182185e30ad85f84b69f9ee4"
+
+[[files]]
+file = "config/researchd-server.toml"
+hash = "6532ce0e09bfe10ebd4edaa488ff3d8c2dc6ca0cf2a77484c96bb7a5ddba57ad"
+
+[[files]]
 file = "config/reviveme/reviveme-common.toml"
 hash = "c4fa2f43577a2cf656245a015904526c39e703e963a16969aa0c83293ae707d8"
 
@@ -21,8 +33,32 @@ file = "config/reviveme/reviveme-items.json"
 hash = "269dae50ea0be56418c50d51259910d64bfb3145c14c6f1d51b9e4c27e66d19d"
 
 [[files]]
+file = "config/warring-nations/wn-core-server.toml"
+hash = "f8ad57e4db01abf295cc599220fdf273fbaa70cb5fd1514222b74eaefd5d72cb"
+
+[[files]]
+file = "config/warringnations/war_types/chunk_capture.json"
+hash = "ae8871f65a6f88910da87d5ff5c0fc9e4eb5009bd5e8397dcf1a96ea5399f7de"
+
+[[files]]
+file = "kubejs/assets/createmetallurgy/textures/block/wolframite_ore.png"
+hash = "cdaf5a6dbd44915e32ef783e2ceb97fda2ae9cac3f84fb4f96be48aeedfa8890"
+
+[[files]]
+file = "kubejs/assets/minecraft/lang/en_us.json"
+hash = "f5edb29c7b913aded2ae492a7532e2350436bb39550d806e1971da8b6c22553e"
+
+[[files]]
+file = "kubejs/assets/minecraft/lang/ru_ru.json"
+hash = "ed2ce3d7938733ccbbf339e9a2d4a8408e240c5522013552225332bd9f089de0"
+
+[[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/block/nether_quartz_ore.png"
+hash = "720d27b9558d1e0d13c14b23e733f06d724bbab57874a8bce417c58e25d2b1d9"
 
 [[files]]
 file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_0.png"
@@ -65,8 +101,24 @@ file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png"
 hash = "dde53b4cf911c773848d93d929baea95eb7e15c396ab680bf12b24e2ccbbc772"
 
 [[files]]
+file = "kubejs/assets/researchd/lang/en_us.json"
+hash = "fe7437196cb159b6f9a4a8cf9d45dd2fb010313882d1b8c1a68df97604f7ef96"
+
+[[files]]
+file = "kubejs/assets/researchd/lang/ru_ru.json"
+hash = "89cb5deb511ac7f907a02cbb5139821a1103b830e118012b1efab667249c4382"
+
+[[files]]
+file = "kubejs/assets/researchd/models/item/research_pack.json"
+hash = "e935d252da1b7db08926391faf56724e3775532aae91a4cd811facaa1490e70d"
+
+[[files]]
 file = "kubejs/assets/steal-the-sun/lang/en_us.json"
-hash = "ce809d62b0deec8b51b98281e1c77defc2ba5d28a935d764bf94ed1fc073d3c0"
+hash = "4cc00978e18d797e39c11c8553560a0aa718e36657c84aab5b545de115f40507"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/lang/ru_ru.json"
+hash = "24759b6b81f6750366433c30c35b5673743a94ece8544dbb2d78b37c52dad67c"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/black_science.json"
@@ -135,6 +187,14 @@ hash = "71da349f111fe4a506a28b7b513bc5b46a7bf8821332c428c2c5615180ddf47e"
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/yellow_science.json"
 hash = "6646c89d15d5cc7e7a6826d2beb152ae2b1fecfba5a50961985d551e0ea0a5a2"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/block/deepslate_quartz_ore.png"
+hash = "ef55b59a63f1e43dfa63cf82a19b8cf73e13bab3bb1ceee9eb86d435786a5358"
+
+[[files]]
+file = "kubejs/assets/steal-the-sun/textures/block/deepslate_wolframite_ore.png"
+hash = "f893dfd84a230ef3be046c12288b8bc67fa7f63df3fdca507e13bc1c8b6944f4"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/gui/logo.png"
@@ -241,6 +301,50 @@ file = "kubejs/client_scripts/hide_materials.js"
 hash = "1cdaf553eb6c7afc234a93e70ca995ab443fccee49dcf005210c7fde2907d7fc"
 
 [[files]]
+file = "kubejs/data/create/worldgen/placed_feature/zinc_ore.json"
+hash = "465d8f4f25c65d828aee3181e6547ad8f26fa7853e86aa44a7bc6457b9c05719"
+
+[[files]]
+file = "kubejs/data/createmetallurgy/neoforge/biome_modifier/wolframite_ore.json"
+hash = "724361aafa4b08e07b9ec9097b0c6503d580aaec63342bd4f5556dc6bcc2d959"
+
+[[files]]
+file = "kubejs/data/createmetallurgy/worldgen/configured_feature/wolframite_ore.json"
+hash = "a1f0c679b2c17a87fee4de08a170a8ac1846397741a371f84f95eceb570cba52"
+
+[[files]]
+file = "kubejs/data/createmetallurgy/worldgen/placed_feature/wolframite_ore.json"
+hash = "8ff1940a9e18eaf3def69c5d33de0fe13d5f449ca5d9065341ee94c223ab0e25"
+
+[[files]]
+file = "kubejs/data/createoreexcavation/recipe/ore_vein_type/coal.json"
+hash = "691e10f3ee377eb401b15609dfe9b04cd7396ea1877c9101640f271a51b267be"
+
+[[files]]
+file = "kubejs/data/createoreexcavation/recipe/ore_vein_type/copper.json"
+hash = "e7a5ba9ac47c802f7f43a79e973424b330fb5e22a45da9ea81cfe6d2c36b7f18"
+
+[[files]]
+file = "kubejs/data/createoreexcavation/recipe/ore_vein_type/gold.json"
+hash = "7a40ac67efecebcb365beea32a157f1c557839632e3621e9ad1929c0de661bbb"
+
+[[files]]
+file = "kubejs/data/createoreexcavation/recipe/ore_vein_type/iron.json"
+hash = "59e51cbff0d05611890bf678d437482dd2515954da4859415f1fd2257abfe200"
+
+[[files]]
+file = "kubejs/data/createoreexcavation/recipe/ore_vein_type/quartz.json"
+hash = "fa21fef77977ed0504af2d05809377338c4662a74a4b32dc22094c5156c9c321"
+
+[[files]]
+file = "kubejs/data/createoreexcavation/recipe/ore_vein_type/redstone.json"
+hash = "41cb9ad30b897216fb0ef0f70c29afe444fb61180a7cc63bd8c21ceedc2300fd"
+
+[[files]]
+file = "kubejs/data/createoreexcavation/recipe/ore_vein_type/zinc.json"
+hash = "e566e9449d10709c01c9a10af102d6720699e07ae375d97965e516c8350cc1b7"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
@@ -273,6 +377,234 @@ file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/stronghold.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_coal_lower.json"
+hash = "eb6a73b7228e7784bb3aa6d80ae30efdb6145d3d36e3f313d03d823aa3851728"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_coal_upper.json"
+hash = "07d13ff692999e0b7c537dabed695f87377e5c3e6d3576d6e08cdc68bcd22310"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_copper.json"
+hash = "b9d9f18ba0c5b07d2981dd524e35403440a4e457d82d4181a06fdbbdf56e0763"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_copper_large.json"
+hash = "3965672ce2c719ac9ece55100e7d570e3b38f67ce11d913913435f1a42fd14f2"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/loot_table/blocks/deepslate_quartz_ore.json"
+hash = "7a1e750d4d83a6c13897ab3e247c3869da563c3451deb903c33fa7ff8a502936"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/loot_table/blocks/deepslate_wolframite_ore.json"
+hash = "ef94db28648c598b4e1078f07ddfa30024c7fa12efdccaadbd9f2ec5185ada86"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/0_midgard_ores_0_add.json"
+hash = "d885115a1a64cf61ae38efdd9464c4ab7f8c28bd70cd9ed2bc39bbb5f9f169f5"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/0_midgard_ores_0_remove.json"
+hash = "3fe121f86196a6d2da311e6e703b3bf15428551a2ebbd46e4ac4194287832393"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/0_midgard_ores_1_add.json"
+hash = "9db4c7862040e3186da055727751615f930b3e0e7d9046828e6c19c9183b7c32"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/0_midgard_ores_1_remove.json"
+hash = "79d4e833cbfb1244c795bb0c0fd85c52e04dfb4ad3bccf3853e061c834f6fde8"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/0_midgard_ores_2_add.json"
+hash = "4dd6704df78a92fdb2bb3a798c03a06b4e009dff4b8f5b8ab201fdc17f92106e"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/0_midgard_ores_2_remove.json"
+hash = "98118d677bf37041ad85558b148268ef12d7082c2160748a165dd243bb1ea74b"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/0_midgard_ores_3_add.json"
+hash = "b9445ed94de9d3d72a40fdb62c1059026be9869d24676e583c7f62252b5ee7a2"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/0_midgard_ores_3_remove.json"
+hash = "23064846f38caa63416561172a059313300a1488735484f39b7344360c51d8ec"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/nether_wart_patch.json"
+hash = "c6701f99f5e2bb0d89101874bd90635bf516a47b76bc2b1055ee7965a143383b"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/quartz_ore.json"
+hash = "f3b9fe7b81ffdb71c13401b25e2fccbbf90215f358e3e623eab806d5b71d953e"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/rich_coal.json"
+hash = "e98c8c378dac894d00410c553ebd830f14e32fea48f7d9b6f4b98ec734df9913"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/rich_copper.json"
+hash = "c4166ae0d7518c41c4e7bbba526b27f48c97d4250f49a166412e2c5fb2626519"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/rich_gold.json"
+hash = "1dd1fdeb31134e3af24cc31addf8fdf46ae96a7a74ec869bab5c17fc0417b469"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/rich_quartz.json"
+hash = "2f6890d35e27e62646b6bbdde5eed2a4b1cc7b9d167c31685cf88bb3f800afc5"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/neoforge/biome_modifier/rich_zinc.json"
+hash = "21171a6a50ad60de19f8a1543145a2e47bedc0c7934fd414bbe870df5cf67adb"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/recipe/drilling/lead.json"
+hash = "d6b11b484f01b3ecc32b2160b3844a62e21097c79ace217bbeda33269cc0e997"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/recipe/drilling/nickel.json"
+hash = "25fbd0274195a1d81a94e9da7a03c2a972f9c09967451e9da75d2c54baf33cae"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/recipe/drilling/sulfur.json"
+hash = "a456e400fa7d9cd04a171aae2e07b7f9bc21780b4b8a8ebb3d66e4f7ceae368d"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/recipe/drilling/tungsten.json"
+hash = "613c123ca62127d6934e8c31a21e786c05f5aff9ee5393d92c06b0364df310bd"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/recipe/ore_vein_type/lead.json"
+hash = "ffca0d2597a2d85b97c155afbd6f461f6ce289fd3cbb02e188642de2e97c1d88"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/recipe/ore_vein_type/nickel.json"
+hash = "7047488d28eacb51007648d61e57485d8e16e160e623c3c0996a6a36b54d3d07"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/recipe/ore_vein_type/sulfur.json"
+hash = "b2c10ec7c0446a055e2b3c91f059c16dc26fc320e07d9c7b3996939e84ce3bd0"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/recipe/ore_vein_type/tungsten.json"
+hash = "a256babe228c82349eff2a502da5cdbaaaaa72a6c39924f452c1d0af74886107"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/tags/worldgen/biome/region/badlands.json"
+hash = "46619b9d17b3b61fef1dae2cfbacbc359879eb949313d4033d0d286ccf388682"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/tags/worldgen/biome/region/desert.json"
+hash = "8beaa606aee507ac0795b42b09490e80dc1c672c14cce3d7b19ae8e851dd41fc"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/tags/worldgen/biome/region/mountains.json"
+hash = "0f8d1097e4f325d983ffaa893204915d2b6d406fdbb86e6e55bcd835396c3215"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/tags/worldgen/biome/region/north.json"
+hash = "5f94d3c3dd7d7fc0b171e7ee4e41937154c7927dd3697ba658d5453dbcfe149d"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/tags/worldgen/biome/region/plains_forest.json"
+hash = "4fd50969fa15c3fc3c72322c2ad79f760ef754e7dd706bf4f1f1731b5a4962ae"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/tags/worldgen/biome/region/swamp.json"
+hash = "fecf183fe63e18a56da673340d7cde962adc4e7d06a6c7e71ad1dbd381e0983b"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/configured_feature/nether_wart_patch.json"
+hash = "be64421e73d5fef1f5aacaad7ff192259a3198665a90fd571211d3f6f2628c0f"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/configured_feature/quartz_ore.json"
+hash = "85f924f6468e70d36fa37770e5d1c659fa8f1d707d162fa67f39b548a979feeb"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/placed_feature/nether_wart_patch.json"
+hash = "fef23261f09d41c0ed9c4b6af7d54d47d70cc30699103688d8d36e16e4034d56"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/placed_feature/quartz_ore.json"
+hash = "64238a5f028165b364428aba8c85e19b5215ab928413318e283e7cb1ea1b1c7c"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/placed_feature/rich_coal.json"
+hash = "85a10f7525a869cb1c9fcca867df61205b7040c4ee13f8bf0f812a4fe23cfd0f"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/placed_feature/rich_copper.json"
+hash = "44a0a1a7fb2e8bbfb003518c6fd9cdb70ab61f860be7143162433932971bc0e1"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/placed_feature/rich_gold.json"
+hash = "8f44475770537813ffa98b038386b7452012f6bab9b38506c6db3abb1cf352d0"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/placed_feature/rich_quartz.json"
+hash = "42231f212d421fa730e04130354be20552af00ef2c4a9bc5559c4d18d42f56e5"
+
+[[files]]
+file = "kubejs/data/steal-the-sun/worldgen/placed_feature/rich_zinc.json"
+hash = "67c3f99b64bdfc0c823991645485b0638ea0167218839ed3f231f3b7ec80fd8b"
+
+[[files]]
+file = "kubejs/data/tfmg/neoforge/biome_modifier/galena.json"
+hash = "8d252841886d7c686912e87ea44c2b08b7a1ef6c600181d06d31626deaac8572"
+
+[[files]]
+file = "kubejs/data/tfmg/neoforge/biome_modifier/lead_ore.json"
+hash = "8ee21be73dfeef0a7f5d29df3e52ab8ff3042386e9df4f741af78273a6bbf416"
+
+[[files]]
+file = "kubejs/data/tfmg/neoforge/biome_modifier/nickel_ore.json"
+hash = "8daf46ba66db570f297b3a2b11bb8c82269aba50d01e75f56a2fbf9c49d35801"
+
+[[files]]
+file = "kubejs/data/tfmg/neoforge/biome_modifier/oil_deposit.json"
+hash = "07853715118325f877d4b30f928132141bbc41d3c471ffe49482fefd8925e4ad"
+
+[[files]]
+file = "kubejs/data/tfmg/neoforge/biome_modifier/oil_well.json"
+hash = "95790aa2d13c33d9e0e03edc4c7326b5a20f972879804491bd0888a20144dd18"
+
+[[files]]
+file = "kubejs/data/tfmg/neoforge/biome_modifier/sulfur.json"
+hash = "770dc69f73df885acb7e0fefb99ade192aba1c9090b78eaee53abac26e04726f"
+
+[[files]]
+file = "kubejs/data/tfmg/worldgen/configured_feature/sulfur.json"
+hash = "6491acb0667d8e5265495ba869d57db263909120b485373ded742383f19efe32"
+
+[[files]]
+file = "kubejs/data/tfmg/worldgen/placed_feature/galena.json"
+hash = "277c4000f01b954887e9ae73f253f99e66c2b95be581b8bd2413cedcb3c52dba"
+
+[[files]]
+file = "kubejs/data/tfmg/worldgen/placed_feature/lead_ore.json"
+hash = "abac334380158d04e3ad3df01f08b4da422d573a7bc1aad1a4960c3d698e0490"
+
+[[files]]
+file = "kubejs/data/tfmg/worldgen/placed_feature/nickel_ore.json"
+hash = "ad43eab62d2e588c3d43323da94bcdea4e1d99e00698e90ae920db781b8a5d73"
+
+[[files]]
+file = "kubejs/data/tfmg/worldgen/placed_feature/oil_deposit.json"
+hash = "f9c6dcea8c9d80cb2f65865f50058a2140894c6101fcf86715dd039d4820e2ff"
+
+[[files]]
+file = "kubejs/data/tfmg/worldgen/placed_feature/oil_well.json"
+hash = "0ac233d7a22c3a8a97c840631487e86a3efb9c4ac561dfdb06eed5630862df87"
+
+[[files]]
+file = "kubejs/data/tfmg/worldgen/placed_feature/sulfur.json"
+hash = "6ca6f1dc06c4af578d1d87a05b877ce50e94629312ed2cd60b8fa4a701b31186"
+
+[[files]]
 file = "kubejs/server_scripts/claim_shops.js"
 hash = "2f988076f8cf8aef4fc0de00b47556e88d68c53866d2fbb923e8c5c8ee50da4d"
 
@@ -293,12 +625,44 @@ file = "kubejs/server_scripts/gun_balance.js"
 hash = "248627b615c9d2b96a07fb9c856263a87ba1bf3d22c691650505712fa76a7f94"
 
 [[files]]
+file = "kubejs/server_scripts/midgard_wood.js"
+hash = "5542261b85bb6f0ef8695a6e44a2f2a0864889fabf0de2767899358308786ae6"
+
+[[files]]
+file = "kubejs/server_scripts/nation_rules.js"
+hash = "bc5c9f56b10b04a57a87edd5f64c670a206c863ab5494b2a1c8f9b9fa234e2ec"
+
+[[files]]
+file = "kubejs/server_scripts/peace_time.js"
+hash = "74a393ef760ed561f808a4e092cb44076d6f35d55184d1ca4d568b9da5bf252f"
+
+[[files]]
 file = "kubejs/server_scripts/recipe_fixes.js"
-hash = "fd7cb98d9583bc9f5638c5007cbdba31027f3306947c79779725071db6f5a28d"
+hash = "bb8ebe585dd8535eb97547bc033a4219b5b15f908bc0537342f8f10b0f5915dc"
+
+[[files]]
+file = "kubejs/server_scripts/research_machine_cache.js"
+hash = "a9ffe33390c4a1a2b97588e52d1d988d7fac6602bf26a8717b9301a086d29e4d"
+
+[[files]]
+file = "kubejs/server_scripts/research_recipes.js"
+hash = "dbd5614aa12d5ecf3032638d2d5c3dd3d571d5b0e955548f2c1c54c0951d04c4"
+
+[[files]]
+file = "kubejs/server_scripts/research_team_sync.js"
+hash = "21cc366c5949f8a35326fa1979a6b72310f93c989f97bdf37c8e8617fb396d20"
+
+[[files]]
+file = "kubejs/server_scripts/research_tree.js"
+hash = "38a2f155d4598b9208bffca5e03542989c90739b5ff6151da35b28fd5495e0fa"
 
 [[files]]
 file = "kubejs/server_scripts/respawn_timer.js"
 hash = "6fd554679f1fad4690257d70ec7922b31830baa977888ab90f6a475e4a0aaed6"
+
+[[files]]
+file = "kubejs/server_scripts/science_pack_recipes.js"
+hash = "a747fb70590de7073393a5a62f9492cc7341bb231e2a81091a19e15d4f3a0b22"
 
 [[files]]
 file = "kubejs/server_scripts/unify_materials.js"
@@ -306,7 +670,11 @@ hash = "a524de8635d5990610e7745840030390a53b858158928aceec9a205eea567238"
 
 [[files]]
 file = "kubejs/server_scripts/war_protection.js"
-hash = "43ec4925e38869ad11d0a2089f14168f220bd7a3a289da7b3a99029323cd7bbf"
+hash = "46679250a1fd363153ca75daa4bfd7dface8cd48eaef9edd2504041082b313c3"
+
+[[files]]
+file = "kubejs/server_scripts/world_start.js"
+hash = "0bf01c0ea13e7260794e0441fb75abdd0be7fd2329febd87877d4a433558bd7a"
 
 [[files]]
 file = "kubejs/startup_scripts/close_dimensions.js"
@@ -329,8 +697,16 @@ file = "kubejs/startup_scripts/menu_logo.js"
 hash = "9d3700a210c7058837cc949d2a44c646b4b40b0a55a3f0a8dc93b35c7ebd5ba2"
 
 [[files]]
+file = "kubejs/startup_scripts/ores.js"
+hash = "66d4713a1ca3ee257533573ff794d20b54606056cadd491f26c0d056d7faaea0"
+
+[[files]]
+file = "kubejs/startup_scripts/research_pack_models.js"
+hash = "70d3dfffd937fa9b61551595f92fedc6a8b4dfedec1f759fb2d80cb3056e3fc4"
+
+[[files]]
 file = "kubejs/startup_scripts/science_packs.js"
-hash = "2e6b780f5b48894c26f36cab04a24cd6d9b7adb923e52237ac91cb7d77c54d68"
+hash = "d13073b82438d23f4662b63b73ddeb9868c78af1a15e441f71eff56f2c434753"
 
 [[files]]
 file = "kubejs/startup_scripts/shop_keepers.js"
@@ -622,6 +998,10 @@ hash = "300d0f4c19cf41ec5e95c5b9c8f71b07721bdb4cd0375201a037755ddecd7113"
 metafile = true
 
 [[files]]
+file = "mods/midgard-1.1-1.21.1.jar"
+hash = "9a987d30abfca82a61e55bcc15ed81371f125cfe6ced660f601c1b02d03fa16b"
+
+[[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
 hash = "616a78e83977651454abca863e6ec9766ea4ce8d559269cd4a7d9aa8bf0223aa"
 metafile = true
@@ -647,6 +1027,11 @@ hash = "840eb517a83c586b9f543ab9781d4c8529b6fedf2d679f411577c7a583e50fe5"
 metafile = true
 
 [[files]]
+file = "mods/oh-the-trees-youll-grow.pw.toml"
+hash = "a50655001b949eb799fb0e4870da2ac1dc9f77511761038c8b6bce59171b8af9"
+metafile = true
+
+[[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
 metafile = true
@@ -667,6 +1052,11 @@ hash = "97ecac620b7fec18787204383a14f41605f526bb6847e166bfc8439febc49e15"
 metafile = true
 
 [[files]]
+file = "mods/porting-dead-libs.pw.toml"
+hash = "d61c90584238aa0cbe411c8e532b6efc7f3b335f172bcd6e7fbae604d61fdf0e"
+metafile = true
+
+[[files]]
 file = "mods/power-grid.pw.toml"
 hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
@@ -679,6 +1069,11 @@ metafile = true
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+metafile = true
+
+[[files]]
+file = "mods/researchd.pw.toml"
+hash = "9369a4b6f4a176572f6749bd75e212c209455ed12288c50ef396f52eeb8f445d"
 metafile = true
 
 [[files]]
@@ -761,6 +1156,10 @@ file = "mods/sts_numismatics_fix-1.0.0.jar"
 hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
 
 [[files]]
+file = "mods/sts_researchd_sync-1.4.0.jar"
+hash = "9307a9bce90f28b318ff8842d02185cc1511e4a3b41204fb9c2824cecabd6904"
+
+[[files]]
 file = "mods/tectonic.pw.toml"
 hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
 metafile = true
@@ -778,6 +1177,11 @@ metafile = true
 [[files]]
 file = "mods/torchmaster.pw.toml"
 hash = "08aa1a2574bde997cb575648a6ff67b630b68f3783849579b8399ffb3a3829dc"
+metafile = true
+
+[[files]]
+file = "mods/treeplacer.pw.toml"
+hash = "41e96a1b8f41a18fce986d64aed9c826fa6e7a9fd239943b2766ae815c9c3483"
 metafile = true
 
 [[files]]
