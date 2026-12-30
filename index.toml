@@ -126,11 +126,11 @@ hash = "dde53b4cf911c773848d93d929baea95eb7e15c396ab680bf12b24e2ccbbc772"
 
 [[files]]
 file = "kubejs/assets/researchd/lang/en_us.json"
-hash = "fe7437196cb159b6f9a4a8cf9d45dd2fb010313882d1b8c1a68df97604f7ef96"
+hash = "6e29a5307b6776fa5e817153aa10126dbd211fca406febe46a20d21a07a6456f"
 
 [[files]]
 file = "kubejs/assets/researchd/lang/ru_ru.json"
-hash = "89cb5deb511ac7f907a02cbb5139821a1103b830e118012b1efab667249c4382"
+hash = "18357aab0165f1211968aca241c25e7e5b3a8a721fa3c82388cbb8eee703765c"
 
 [[files]]
 file = "kubejs/assets/researchd/models/item/research_pack.json"
@@ -1292,8 +1292,8 @@ file = "mods/sts_numismatics_fix-1.0.0.jar"
 hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
 
 [[files]]
-file = "mods/sts_researchd_sync-1.4.0.jar"
-hash = "9307a9bce90f28b318ff8842d02185cc1511e4a3b41204fb9c2824cecabd6904"
+file = "mods/sts_researchd_sync-1.5.0.jar"
+hash = "2161feb465a15d50f3d40b540021a297f9a9e1114dc733b7beb1ae144bcbee34"
 
 [[files]]
 file = "mods/tectonic.pw.toml"
