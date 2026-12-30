@@ -4,16 +4,18 @@ license = "MIT"
 
 [[mods]]
 modId = "sts_researchd_sync"
-version = "1.4.0"
+version = "1.5.0"
 displayName = "Steal the Sun: Researchd Sync Fix"
 authors = "Steal the Sun"
 description = '''
-Fixes six Researchd 1.2.5 problems. 1) Stops it sending one packet per research per team to every player on each login and /reload.
+Fixes eight Researchd 1.2.5 problems. 1) Stops it sending one packet per research per team to every player on each login and /reload.
 It already sends the full team effect map right after, so nothing is lost. 2) Stops the research team screen crashing the client (NullPointerException in onClose).
 3) Gives every new research team its own queue, progress and invites. Researchd shares one object between all teams created since the server start.
 4) Makes the TaCZ gun smith tables and the Sophisticated Core crafting upgrade respect the research locks.
 5) Sends a copy of the team data, so players no longer get kicked with a ConcurrentModificationException when two join at once.
 6) Burns the last pack in a research lab; before, a lab with exactly enough packs stopped one pack short.
+7) Places the research tree so that lines no longer run through other researches.
+8) Shows every item a research unlocks: as icons in its tooltip in the tree, and in its panel with the name on hover and the recipe on click.
 '''
 
 [[mixins]]

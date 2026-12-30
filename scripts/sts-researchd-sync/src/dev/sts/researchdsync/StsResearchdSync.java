@@ -1,5 +1,8 @@
 package dev.sts.researchdsync;
 
+import dev.sts.researchdsync.client.ClientSetup;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 
 /**
@@ -16,8 +19,9 @@ public class StsResearchdSync {
     public static final String MODID = "sts_researchd_sync";
     public static int suppressed = 0;
 
-    public StsResearchdSync() {
+    public StsResearchdSync(IEventBus bus, Dist dist) {
         System.out.println("[sts_researchd_sync] loaded: per-effect syncs during team re-init will be skipped");
+        if (dist == Dist.CLIENT) ClientSetup.register(bus);
     }
 
     /** True if the current call is inside ResearchTeamHelperServer.reinitializeAllTeamEffects. */

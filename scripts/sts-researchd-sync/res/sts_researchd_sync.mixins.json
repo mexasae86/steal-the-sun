@@ -23,6 +23,10 @@
   },
   "client": [
     "ResearchTeamScreenMixin",
-    "GunSmithTableScreenMixin"
+    "GunSmithTableScreenMixin",
+    "AbstractResearchScreenMixin",
+    "ResearchGraphWidgetMixin",
+    "ResearchNodeMixin",
+    "RecipeUnlockEffectWidgetMixin"
   ]
 }
