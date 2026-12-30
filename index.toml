@@ -194,15 +194,15 @@ hash = "cd8ed0b66b4a46bfa1b19ef8792a4631b44f3d9f283eb8d9cfbd40d2b23c7da5"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/science_pack/tube.json"
-hash = "994863b307f5020ae5b502dd5dad3f57c88870127a1af7c371fabfec719f8b61"
+hash = "309d04e80a6e23087a37566d992e5afa8d256f9990f60a78e97d3d1fc5cc5eb4"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/science_pack/tube_open.json"
-hash = "6768892f2cafcdfaac72fdd721b5cf618016cb08f3796cd7fe0dd1c993e5e36f"
+hash = "2ef8518ceb0adf7c0ed06d96146fa41f876ce562cf366ed64001024d15d870cf"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/science_pack/tube_parts.json"
-hash = "292137791bcebc53017dea1eadfcf743eff43a2a35690c035667821276aec717"
+hash = "1c5cb768a91e8dcbc52726e7191530dfd0ff47d69dd57b38559c2210591184f0"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/white_science.json"
@@ -270,7 +270,7 @@ hash = "d5ff22b75243232e01487f068124db2bc9b4b4eb2bd9696f465ecacf8c0ea7f3"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/science_pack/glass.png"
-hash = "84f435f934d5f4bc42197f2058e70836f052735dc305b28b69a029eb1be1faf2"
+hash = "708a14240b2cff91929fc4a541bf0c45dcf831419b3aa372a1d8980b3ac87fbe"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/science_pack/iron.png"
