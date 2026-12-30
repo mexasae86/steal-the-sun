@@ -27,6 +27,7 @@
     "AbstractResearchScreenMixin",
     "ResearchGraphWidgetMixin",
     "ResearchNodeMixin",
-    "RecipeUnlockEffectWidgetMixin"
+    "RecipeUnlockEffectWidgetMixin",
+    "ConsumePackResearchMethodWidgetMixin"
   ]
 }

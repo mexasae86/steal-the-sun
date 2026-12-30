@@ -138,11 +138,11 @@ hash = "e935d252da1b7db08926391faf56724e3775532aae91a4cd811facaa1490e70d"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/lang/en_us.json"
-hash = "4cc00978e18d797e39c11c8553560a0aa718e36657c84aab5b545de115f40507"
+hash = "1f4b4edf67e30be3b1c6ecd19d9ee666d289cf6095d73300db4c054c62df7ced"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/lang/ru_ru.json"
-hash = "24759b6b81f6750366433c30c35b5673743a94ece8544dbb2d78b37c52dad67c"
+hash = "c16694959eefe513d87d54c2b1170ee7f2b78d30a78b205deccaa9788c499334"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/black_science.json"
@@ -754,7 +754,7 @@ hash = "a9ffe33390c4a1a2b97588e52d1d988d7fac6602bf26a8717b9301a086d29e4d"
 
 [[files]]
 file = "kubejs/server_scripts/research_recipes.js"
-hash = "d5f57cb262d501eef5bd38145306a757f721e5e347b3f85f707846adaadc181f"
+hash = "dbe99972bd9e0cc7fd5e43273b9d0af10fb9dc5cf9249a0bc78b1396a1b2a488"
 
 [[files]]
 file = "kubejs/server_scripts/research_team_sync.js"
@@ -1292,8 +1292,8 @@ file = "mods/sts_numismatics_fix-1.0.0.jar"
 hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
 
 [[files]]
-file = "mods/sts_researchd_sync-1.5.0.jar"
-hash = "2161feb465a15d50f3d40b540021a297f9a9e1114dc733b7beb1ae144bcbee34"
+file = "mods/sts_researchd_sync-1.6.0.jar"
+hash = "5f1adcbde8fe5594daf14f9da9f5789009035a23bab37278fc7f2fb8d49b5067"
 
 [[files]]
 file = "mods/tectonic.pw.toml"
