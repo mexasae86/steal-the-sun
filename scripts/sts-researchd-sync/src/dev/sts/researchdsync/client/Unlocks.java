@@ -25,7 +25,7 @@ public final class Unlocks {
 
     private Unlocks() {}
 
-    /** Every item once. Decorative variants go last, the rest in registry order, which keeps each mod together. */
+    /** Every item once. Fan catalysts and decorative variants go last, the rest in registry order, which keeps each mod together. */
     public static List<ItemStack> of(RecipeUnlockEffect effect) {
         if (effect == lastEffect) return lastItems;
         var level = Minecraft.getInstance().level;
@@ -34,7 +34,7 @@ public final class Unlocks {
             ItemStack result = recipe.value().getResultItem(level.registryAccess());
             if (!result.isEmpty() && items.stream().noneMatch(s -> same(s, result))) items.add(result.copyWithCount(1));
         }
-        items.sort(Comparator.<ItemStack>comparingInt(s -> BuiltInRegistries.ITEM.getKey(s.getItem()).getNamespace().equals("dndecor") ? 1 : 0)
+        items.sort(Comparator.<ItemStack>comparingInt(Unlocks::rank)
                 .thenComparingInt(s -> BuiltInRegistries.ITEM.getId(s.getItem()))
                 .thenComparing(s -> s.getHoverName().getString()));
         lastEffect = effect;
@@ -48,6 +48,14 @@ public final class Unlocks {
     private static boolean same(ItemStack a, ItemStack b) {
         return BuiltInRegistries.ITEM.getKey(a.getItem()).getNamespace().equals("tacz")
                 ? ItemStack.isSameItemSameComponents(a, b) : ItemStack.isSameItem(a, b);
+    }
+
+    /** Some researches unlock dozens of near-identical variants: keep them behind the machines. */
+    private static int rank(ItemStack stack) {
+        var id = BuiltInRegistries.ITEM.getKey(stack.getItem());
+        if (id.getNamespace().equals("dndecor")) return 3;
+        if (id.getPath().contains("dyeing_catalyst")) return 2;
+        return id.getPath().endsWith("_catalyst") ? 1 : 0;
     }
 
     public record Icons(List<ItemStack> items) implements TooltipComponent {}
