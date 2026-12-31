@@ -1292,8 +1292,8 @@ file = "mods/sts_numismatics_fix-1.0.0.jar"
 hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
 
 [[files]]
-file = "mods/sts_researchd_sync-1.6.0.jar"
-hash = "5f1adcbde8fe5594daf14f9da9f5789009035a23bab37278fc7f2fb8d49b5067"
+file = "mods/sts_researchd_sync-1.6.1.jar"
+hash = "91dab13cec9cf6eaccfb2da97c033f0c5a4618bf3bb63e1120a8f73a0013c175"
 
 [[files]]
 file = "mods/tectonic.pw.toml"
