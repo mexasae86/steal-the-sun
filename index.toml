@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "76ff980df8910a6e3116cbe63ef51399020d0be6818157d070b6cfbae1d8d16c"
+
+[[files]]
 file = "config/createimmersivetacz-client.toml"
 hash = "e3800962f91e80dddef2f7e541d22bce1bca936ecce8389481fd7cb145fcf7a4"
 
@@ -994,6 +998,11 @@ metafile = true
 [[files]]
 file = "mods/customskinloader.pw.toml"
 hash = "5b08d4d22442cb4ff3b6b6027e8fbf5967d55ddfda249dd94319a0beb267f2f4"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "1245f1f432f9fa551447b71851e632e294c6ee30e5df1c946d2d534002f8f513"
 metafile = true
 
 [[files]]

@@ -1,0 +1,15 @@
+_version = 6
+
+[common.worldGenerator]
+	generatorPlan = "CHUNKS_ONLY"
+	chunkGeneratorMode = "PRE_EXISTING_ONLY"
+
+[common.logging.warning]
+	showGarbageCollectorWarning = false
+	showModCompatibilityWarningsOnStartup = false
+
+[client.advanced.autoUpdater]
+	enableAutoUpdater = false
+
+[client.advanced.graphics.quality]
+	lodChunkRenderDistanceRadius = 128
