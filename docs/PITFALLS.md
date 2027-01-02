@@ -49,7 +49,7 @@
 ## Другие моды
 
 - Distant Horizons 3.3.3 вместе с Chunky крашится при promotion чанков (`Chunky is not loaded`). В 3.5.0 краша нет: несколько тысяч чанков созданы на сервере с обоими модами.
-- Distant Horizons на сервере показывает игрокам чужие базы издалека. Выключить `generatorPlan` мало: при включенном `enableRealTimeUpdates` игрок увидел башню, построенную в 800 блоках от него. Поэтому мод стоит только у игроков (`side = "client"`). Packwiz сам ставит ему `side = "both"`, после `packwiz update` проверь эту строку.
+- Distant Horizons: не ставь игрокам `chunkGeneratorMode = "PRE_EXISTING_ONLY"`. С ним клиент после входа не просит у сервера дальнюю землю, и горизонт остается пустым.
 - Mixin выхлопа TFMG из Advanced Chimneys не работает на TFMG 1.3.1 ("Invalid descriptor").
 - Встроенный мост Power Grid к TFMG поддерживает только определенные диапазоны версий TFMG; проверяй это перед обновлением любого из них.
 - Warring Nations нужен провайдер экономики для стоимости войны и содержания; если стоимость задана, а рабочего моста нет, ни одна нация не может объявить войну. Мост к Numismatics — `treasury_bridge.js` (#124). Казну нации нужно привязать к счету командой `/nation treasury bindtreasury`, это делает `nation_treasury.js`.

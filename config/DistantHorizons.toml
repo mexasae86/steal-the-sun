@@ -1,8 +1,10 @@
 _version = 6
 
-[common.worldGenerator]
-	generatorPlan = "CHUNKS_ONLY"
-	chunkGeneratorMode = "PRE_EXISTING_ONLY"
+[server]
+	savedLodsOnly = true
+	maxGenerationRequestDistance = 128
+	maxSyncOnLoadRequestDistance = 128
+	realTimeUpdateDistanceRadiusInChunks = 128
 
 [common.logging.warning]
 	showGarbageCollectorWarning = false

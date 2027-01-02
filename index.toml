@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "76ff980df8910a6e3116cbe63ef51399020d0be6818157d070b6cfbae1d8d16c"
+hash = "f533181769713ce6777a0f75ec96312115ee4d7f5dfdb72f7a33ea4f32c9701e"
 
 [[files]]
 file = "config/createimmersivetacz-client.toml"
@@ -1002,7 +1002,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "1245f1f432f9fa551447b71851e632e294c6ee30e5df1c946d2d534002f8f513"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
