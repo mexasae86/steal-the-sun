@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "f533181769713ce6777a0f75ec96312115ee4d7f5dfdb72f7a33ea4f32c9701e"
+hash = "bd282bfc0c8da546d1f9357c58f42a9a2112ce98eec540fea28e699fa87a4288"
 
 [[files]]
 file = "config/createimmersivetacz-client.toml"
@@ -371,6 +371,10 @@ hash = "1cdaf553eb6c7afc234a93e70ca995ab443fccee49dcf005210c7fde2907d7fc"
 [[files]]
 file = "kubejs/client_scripts/nation_ui.js"
 hash = "205c2f269fa6161c519b06dd26261d043812e1e4174cf28240d7d03283ef3aee"
+
+[[files]]
+file = "kubejs/config/web_server.json"
+hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
 file = "kubejs/data/create/worldgen/placed_feature/zinc_ore.json"
