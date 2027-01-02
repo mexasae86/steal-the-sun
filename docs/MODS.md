@@ -250,7 +250,7 @@
 | Chunky Border | 0.3 | foundation | Хватает ванильной границы | `C7` | `нет` |
 | [FlexBorder](https://modrinth.com/mod/flexborder) | новый | war | Граница по расписанию и режим battle royale; хватает ванильной границы | `C7` | `нет` |
 | [BattleGround Worldborder](https://modrinth.com/mod/battleground-worldborder-blue-zone) | новый | war | Сужение зоны до 100 этапов; 52 скачивания, известный баг | `C7` | `нет` |
-| Distant Horizons | 0.4 | quality | Дальняя прорисовка; в 0.4 зависала и крашилась вместе с Chunky | `C7` | `позже` |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | 0.4 | quality | Дальняя прорисовка. Версия 3.5.0 работает вместе с Chunky. Стоит и на сервере, чужие базы видно издалека, это нормально (решение Nikita). Без мода у игрока зайти на сервер можно | `C7` | `берем` |
 
 ## 13. Экономика (D11)
 
