@@ -369,6 +369,10 @@ file = "kubejs/client_scripts/nation_ui.js"
 hash = "205c2f269fa6161c519b06dd26261d043812e1e4174cf28240d7d03283ef3aee"
 
 [[files]]
+file = "kubejs/config/web_server.json"
+hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
+
+[[files]]
 file = "kubejs/data/create/worldgen/placed_feature/zinc_ore.json"
 hash = "465d8f4f25c65d828aee3181e6547ad8f26fa7853e86aa44a7bc6457b9c05719"
 
