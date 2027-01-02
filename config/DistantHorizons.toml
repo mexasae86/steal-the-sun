@@ -14,4 +14,17 @@ _version = 6
 	enableAutoUpdater = false
 
 [client.advanced.graphics.quality]
+	verticalQuality = "LOW"
+	grassSideRendering = "FADE_TO_DIRT"
+	horizontalQuality = "LOW"
+	transparency = "DISABLED"
+	lodBiomeBlending = 1
+	vanillaFadeMode = "SINGLE_PASS"
 	lodChunkRenderDistanceRadius = 128
+
+[client.advanced.graphics]
+	enableSsao = false
+
+[client.advanced.graphics.model]
+	enableBlockModels = false
+	enableNonCollidingBlockModels = false
