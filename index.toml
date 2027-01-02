@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "bd282bfc0c8da546d1f9357c58f42a9a2112ce98eec540fea28e699fa87a4288"
+hash = "75718c0ab1ce5e1a49a1cc9bb08526e15bac95d569f8d3394df5c9e66c692b0e"
 
 [[files]]
 file = "config/createimmersivetacz-client.toml"
@@ -363,6 +363,10 @@ hash = "46cbe08457b16b3ce9c9e243efa8363c2de93eb63ee3b54df8fbc7b1c691c921"
 [[files]]
 file = "kubejs/client_scripts/design_rules.js"
 hash = "969a25e8afd4f93057759a81d0604ada18ebe351b0774115a432c1b89ac89cfc"
+
+[[files]]
+file = "kubejs/client_scripts/distant_horizons.js"
+hash = "10c68ccadb436d61d0d6c8cba8a692a0d2ac4f1b8b7d42e24319a4d6781d51d8"
 
 [[files]]
 file = "kubejs/client_scripts/hide_materials.js"
