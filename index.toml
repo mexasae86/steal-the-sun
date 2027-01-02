@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "bd282bfc0c8da546d1f9357c58f42a9a2112ce98eec540fea28e699fa87a4288"
+
+[[files]]
 file = "config/createimmersivetacz-client.toml"
 hash = "e3800962f91e80dddef2f7e541d22bce1bca936ecce8389481fd7cb145fcf7a4"
 
@@ -126,11 +130,11 @@ hash = "dde53b4cf911c773848d93d929baea95eb7e15c396ab680bf12b24e2ccbbc772"
 
 [[files]]
 file = "kubejs/assets/researchd/lang/en_us.json"
-hash = "fe7437196cb159b6f9a4a8cf9d45dd2fb010313882d1b8c1a68df97604f7ef96"
+hash = "6e29a5307b6776fa5e817153aa10126dbd211fca406febe46a20d21a07a6456f"
 
 [[files]]
 file = "kubejs/assets/researchd/lang/ru_ru.json"
-hash = "89cb5deb511ac7f907a02cbb5139821a1103b830e118012b1efab667249c4382"
+hash = "18357aab0165f1211968aca241c25e7e5b3a8a721fa3c82388cbb8eee703765c"
 
 [[files]]
 file = "kubejs/assets/researchd/models/item/research_pack.json"
@@ -138,11 +142,11 @@ hash = "e935d252da1b7db08926391faf56724e3775532aae91a4cd811facaa1490e70d"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/lang/en_us.json"
-hash = "4cc00978e18d797e39c11c8553560a0aa718e36657c84aab5b545de115f40507"
+hash = "1f4b4edf67e30be3b1c6ecd19d9ee666d289cf6095d73300db4c054c62df7ced"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/lang/ru_ru.json"
-hash = "24759b6b81f6750366433c30c35b5673743a94ece8544dbb2d78b37c52dad67c"
+hash = "c16694959eefe513d87d54c2b1170ee7f2b78d30a78b205deccaa9788c499334"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/black_science.json"
@@ -194,15 +198,15 @@ hash = "cd8ed0b66b4a46bfa1b19ef8792a4631b44f3d9f283eb8d9cfbd40d2b23c7da5"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/science_pack/tube.json"
-hash = "994863b307f5020ae5b502dd5dad3f57c88870127a1af7c371fabfec719f8b61"
+hash = "309d04e80a6e23087a37566d992e5afa8d256f9990f60a78e97d3d1fc5cc5eb4"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/science_pack/tube_open.json"
-hash = "6768892f2cafcdfaac72fdd721b5cf618016cb08f3796cd7fe0dd1c993e5e36f"
+hash = "2ef8518ceb0adf7c0ed06d96146fa41f876ce562cf366ed64001024d15d870cf"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/science_pack/tube_parts.json"
-hash = "292137791bcebc53017dea1eadfcf743eff43a2a35690c035667821276aec717"
+hash = "1c5cb768a91e8dcbc52726e7191530dfd0ff47d69dd57b38559c2210591184f0"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/models/item/white_science.json"
@@ -270,7 +274,7 @@ hash = "d5ff22b75243232e01487f068124db2bc9b4b4eb2bd9696f465ecacf8c0ea7f3"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/science_pack/glass.png"
-hash = "84f435f934d5f4bc42197f2058e70836f052735dc305b28b69a029eb1be1faf2"
+hash = "708a14240b2cff91929fc4a541bf0c45dcf831419b3aa372a1d8980b3ac87fbe"
 
 [[files]]
 file = "kubejs/assets/steal-the-sun/textures/item/science_pack/iron.png"
@@ -367,6 +371,10 @@ hash = "1cdaf553eb6c7afc234a93e70ca995ab443fccee49dcf005210c7fde2907d7fc"
 [[files]]
 file = "kubejs/client_scripts/nation_ui.js"
 hash = "205c2f269fa6161c519b06dd26261d043812e1e4174cf28240d7d03283ef3aee"
+
+[[files]]
+file = "kubejs/config/web_server.json"
+hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
 file = "kubejs/data/create/worldgen/placed_feature/zinc_ore.json"
@@ -754,7 +762,7 @@ hash = "a9ffe33390c4a1a2b97588e52d1d988d7fac6602bf26a8717b9301a086d29e4d"
 
 [[files]]
 file = "kubejs/server_scripts/research_recipes.js"
-hash = "d5f57cb262d501eef5bd38145306a757f721e5e347b3f85f707846adaadc181f"
+hash = "dbe99972bd9e0cc7fd5e43273b9d0af10fb9dc5cf9249a0bc78b1396a1b2a488"
 
 [[files]]
 file = "kubejs/server_scripts/research_team_sync.js"
@@ -994,6 +1002,11 @@ metafile = true
 [[files]]
 file = "mods/customskinloader.pw.toml"
 hash = "5b08d4d22442cb4ff3b6b6027e8fbf5967d55ddfda249dd94319a0beb267f2f4"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
@@ -1292,8 +1305,8 @@ file = "mods/sts_numismatics_fix-1.0.0.jar"
 hash = "937f91efc60ee79363694dd7414a61ba230a12926346b64b94047c8528485dc6"
 
 [[files]]
-file = "mods/sts_researchd_sync-1.4.0.jar"
-hash = "9307a9bce90f28b318ff8842d02185cc1511e4a3b41204fb9c2824cecabd6904"
+file = "mods/sts_researchd_sync-1.6.1.jar"
+hash = "91dab13cec9cf6eaccfb2da97c033f0c5a4618bf3bb63e1120a8f73a0013c175"
 
 [[files]]
 file = "mods/tectonic.pw.toml"
