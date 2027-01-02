@@ -58,6 +58,7 @@
 | Searchables | 0.3, 0.4 | lib | Нужен Controlling |  | `по родителю` |
 | Mouse Tweaks | 0.4 | quality | Удобство инвентаря |  | `берем` |
 | Inventory Essentials | 0.3, 0.4 | quality | Почти то же, что Mouse Tweaks |  | `нет` |
+| [Client Sort](https://modrinth.com/mod/clientsort) | новый | quality | Сортирует инвентарь и сундуки средней кнопкой мыши или кнопкой в окне. Библиотека: Cloth Config. Просьба Nikita после playtest |  | `кандидат` |
 
 ## 3. Исследования и квесты (D4)
 
