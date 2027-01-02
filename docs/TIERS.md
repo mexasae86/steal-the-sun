@@ -163,6 +163,7 @@
 | Что | Где на карте | Где в игре | Почему |
 | --- | --- | --- | --- |
 | Encased fan, propeller | Resource gathering | Automation | Basic Burner дает нагрев для brass только с вентилятором |
+| Катализаторы вентилятора | Resource gathering | Automation | решение Nikita: открываются вместе с вентилятором, пустой катализатор стоит 4 brass и 4 iron bars |
 | Sandpaper | Resource gathering | Electronics | electron tube нужен polished rose quartz |
 | Clutch и chain drive, которым нужны electron tube или железные листы Create Connected, параллельные и brass gearbox | Kinetic energy 1 | Kinetic energy 2 | материалы открываются позже |
 | Super glue | нет | Resource gathering | |
